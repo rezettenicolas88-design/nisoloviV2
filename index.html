@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nisolovi — Studio de création web</title>
+  <meta name="description" content="Nisolovi, studio de création web dans les Vosges : sites sur mesure, refonte et accompagnement de proximité.">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-accueil">
+
+  <main class="hero" aria-label="Accueil Nisolovi">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="image/hero.jpeg" alt="">
+    </div>
+
+    <header class="topbar">
+      <div class="top-menu-wrap">
+        <button class="icon-menu-btn" type="button" id="top-menu-btn" aria-expanded="false" aria-controls="top-dropdown" aria-label="Ouvrir le menu secondaire">
+          <span class="burger-lines" aria-hidden="true">
+            <i></i>
+            <i></i>
+            <i></i>
+          </span>
+        </button>
+
+        <ul class="top-dropdown" id="top-dropdown" role="menu">
+          <li role="none"><a role="menuitem" href="qui-sommes-nous.html"><span>Qui sommes-nous</span><span aria-hidden="true">↗</span></a></li>
+          <li role="none"><a role="menuitem" href="contact.html"><span>Me contacter</span><span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </header>
+
+    <a class="logo" href="index.html" aria-label="Nisolovi — Accueil">
+      <span>Ni</span><span>So</span><span>Lo</span><span>Vi</span>
+    </a>
+
+    <div class="hero-tagline-wrap">
+      <p class="hero-kicker">Hautes-Vosges • Création web</p>
+      <h1 class="hero-tagline">
+        <span class="step-line step-line--1">L’essentiel,</span>
+        <span class="step-line step-line--2">sans</span>
+        <span class="step-line step-line--3">le</span>
+        <span class="step-line step-line--4"><em>superflu</em><span class="dot">.</span></span>
+      </h1>
+    </div>
+
+    <div class="hero-main">
+      <nav class="direct-nav" aria-label="Accès direct aux pages">
+        <a class="direct-link" href="services.html">
+          <span class="direct-link__label">Mes <em>services</em></span>
+          <span class="direct-link__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="direct-link" href="creations.html">
+          <span class="direct-link__label">Mes <em>créations</em></span>
+          <span class="direct-link__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="direct-link direct-link--accent" href="contact.html">
+          <span class="direct-link__label">Me <em>contacter</em></span>
+          <span class="direct-link__arrow" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('top-menu-btn');
+      const dropdown = document.getElementById('top-dropdown');
+
+      function setMenu(open) {
+        btn.setAttribute('aria-expanded', String(open));
+        dropdown.classList.toggle('is-open', open);
+      }
+
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const isOpen = btn.getAttribute('aria-expanded') === 'true';
+        setMenu(!isOpen);
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('.top-menu-wrap')) {
+          setMenu(false);
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          setMenu(false);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

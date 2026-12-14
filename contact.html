@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Me contacter — Nisolovi</title>
+  <meta name="description" content="Contactez Nisolovi dans les Vosges (secteur Remiremont) pour un site vitrine, une refonte ou une page événementielle avec QR code.">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-interne">
+
+  <div class="subpage-bg" aria-hidden="true">
+    <img src="image/hero.jpeg" alt="">
+  </div>
+
+  <div class="subpage-shell">
+    <header class="subpage-header">
+      <a class="logo logo--compact" href="./index.html" aria-label="Nisolovi — Accueil">
+        <span>Ni</span><span>So</span><span>Lo</span><span>Vi</span>
+      </a>
+
+      <nav class="subpage-nav" aria-label="Navigation principale">
+        <a class="subpage-nav__link" href="./services.html">Mes <em>services</em></a>
+        <a class="subpage-nav__link" href="./creations.html">Mes <em>créations</em></a>
+        <a class="subpage-nav__link is-active" href="./contact.html">Me <em>contacter</em></a>
+      </nav>
+
+      <div class="top-menu-wrap">
+        <button class="icon-menu-btn" type="button" id="top-menu-btn" aria-expanded="false" aria-controls="top-dropdown" aria-label="Ouvrir le menu secondaire">
+          <span class="burger-lines" aria-hidden="true">
+            <i></i>
+            <i></i>
+            <i></i>
+          </span>
+        </button>
+
+        <ul class="top-dropdown" id="top-dropdown" role="menu">
+          <li role="none"><a role="menuitem" href="./index.html"><span>Accueil</span><span aria-hidden="true">↗</span></a></li>
+          <li role="none"><a role="menuitem" href="./qui-sommes-nous.html"><span>Qui sommes-nous</span><span aria-hidden="true">↗</span></a></li>
+          <li role="none"><a role="menuitem" href="./services.html"><span>Mes services</span><span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="subpage-main">
+      <section class="page-head" aria-labelledby="titre-contact">
+        <p class="hero-kicker">Hautes-Vosges • Échange direct</p>
+        <h1 class="page-title" id="titre-contact">
+          Me <em>contacter</em><span class="dot">.</span>
+        </h1>
+        <p class="page-lead">
+          Un projet de site vitrine, une refonte à envisager ou une page événementielle avec QR code ? Écrivez-moi simplement pour que nous voyions ensemble ce qui correspond le mieux à votre besoin.
+        </p>
+      </section>
+
+      <section class="subpage-section" aria-labelledby="titre-formulaire">
+        <div class="contact-layout">
+          <form class="studio-card contact-form" id="contact-form" action="mailto:contact@nisolovi-web.fr" method="post" enctype="text/plain">
+            <div class="form-row">
+              <div class="form-field">
+                <label class="form-label" for="nom">Votre nom ou activité</label>
+                <input class="form-input" type="text" id="nom" name="nom" required placeholder="Ex. Atelier Valmont ou Camille R.">
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="email">Votre adresse e-mail</label>
+                <input class="form-input" type="email" id="email" name="email" required placeholder="vous@exemple.fr">
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="prestation">Type de demande</label>
+              <select class="form-select" id="prestation" name="prestation">
+                <option value="Site vitrine">Site vitrine (à partir de 150 €)</option>
+                <option value="Refonte de site">Refonte de site (à partir de 100 €)</option>
+                <option value="Événementiel & QR code">Événementiel &amp; QR code (à partir de 50 €)</option>
+                <option value="Autre question / échange">Autre question ou échange</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="message">Votre message</label>
+              <textarea class="form-textarea" id="message" name="message" rows="5" required placeholder="Décrivez brièvement votre activité, votre idée ou votre échéance..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button class="cta-pill" type="submit">
+                Préparer le <em>message</em> <span aria-hidden="true">↗</span>
+              </button>
+              <p class="form-helper" id="form-feedback" role="status" aria-live="polite">
+                Ouvre votre messagerie avec un résumé prêt à envoyer.
+              </p>
+            </div>
+          </form>
+
+          <aside class="contact-aside" aria-label="Coordonnées et repères">
+            <article class="studio-card">
+              <span class="studio-card__tag">Coordonnées</span>
+              <h2 class="studio-card__title">En <em>direct</em></h2>
+              <p class="studio-card__text">
+                Pas d’intermédiaire ni de jargon technique : vous échangez directement sur votre projet.
+              </p>
+
+              <div class="contact-details">
+                <div class="contact-item">
+                  <span class="contact-item__label">Adresse e-mail</span>
+                  <div class="contact-item__value-row">
+                    <a class="contact-item__link" href="mailto:contact@nisolovi-web.fr">contact@nisolovi-web.fr</a>
+                    <button class="copy-btn" type="button" id="copy-email-btn">Copier</button>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-item__label">Zone d’intervention</span>
+                  <p class="contact-item__value">Remiremont et secteur des Vosges</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="studio-card">
+              <span class="studio-card__tag">Comment ça se passe</span>
+              <h2 class="studio-card__title">Trois étapes <em>simples</em></h2>
+              <ul class="tariff-list">
+                <li>Premier échange pour cerner votre besoin réel</li>
+                <li>Proposition claire et devis transparent avant démarrage</li>
+                <li>Création, ajustements et mise en ligne accompagnée</li>
+              </ul>
+            </article>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="subpage-footer">
+      <p>© 2026 Nisolovi — Studio de création web, Hautes-Vosges.</p>
+      <a href="./index.html">Retour à l’accueil ↗</a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('top-menu-btn');
+      const dropdown = document.getElementById('top-dropdown');
+
+      function setMenu(open) {
+        btn.setAttribute('aria-expanded', String(open));
+        dropdown.classList.toggle('is-open', open);
+      }
+
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const isOpen = btn.getAttribute('aria-expanded') === 'true';
+        setMenu(!isOpen);
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('.top-menu-wrap')) {
+          setMenu(false);
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          setMenu(false);
+        }
+      });
+
+      const form = document.getElementById('contact-form');
+      const feedback = document.getElementById('form-feedback');
+
+      if (form && feedback) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const nom = document.getElementById('nom').value.trim();
+          const email = document.getElementById('email').value.trim();
+          const prestation = document.getElementById('prestation').value;
+          const message = document.getElementById('message').value.trim();
+
+          const subject = encodeURIComponent('Nisolovi — ' + prestation + (nom ? ' (' + nom + ')' : ''));
+          const body = encodeURIComponent(
+            'Nom / activité : ' + nom + '\n' +
+            'E-mail : ' + email + '\n' +
+            'Prestation : ' + prestation + '\n\n' +
+            'Message :\n' + message
+          );
+
+          feedback.textContent = 'Ouverture de votre messagerie vers contact@nisolovi-web.fr...';
+          window.location.href = 'mailto:contact@nisolovi-web.fr?subject=' + subject + '&body=' + body;
+        });
+      }
+
+      const copyBtn = document.getElementById('copy-email-btn');
+      if (copyBtn && feedback) {
+        copyBtn.addEventListener('click', function () {
+          const emailAddress = 'contact@nisolovi-web.fr';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(emailAddress).then(function () {
+              feedback.textContent = 'Adresse contact@nisolovi-web.fr copiée dans le presse-papiers.';
+            }).catch(function () {
+              feedback.textContent = 'Adresse : ' + emailAddress;
+            });
+          } else {
+            feedback.textContent = 'Adresse : ' + emailAddress;
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
