@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L'atelier — Atelier Valmont</title>
+  <meta name="description" content="Découvrez l'Atelier Valmont dans les Vosges : son histoire, son approche du travail du bois et les essences travaillées au quotidien.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="modele-artisan.css">
+</head>
+<!-- Bouton retour en haut -->
+  <button type="button" class="btn-haut-page" id="btn-haut-page" aria-label="Remonter en haut de la page" title="Remonter en haut">
+    ↑
+  </button>
+
+  <script>
+    (function () {
+      const btnHaut = document.getElementById('btn-haut-page');
+      if (!btnHaut) return;
+
+      function basculerBoutonHaut() {
+        if (window.scrollY > 350) {
+          btnHaut.classList.add('is-visible');
+        } else {
+          btnHaut.classList.remove('is-visible');
+        }
+      }
+
+      window.addEventListener('scroll', basculerBoutonHaut, { passive: true });
+      basculerBoutonHaut();
+
+      btnHaut.addEventListener('click', function () {
+        const reduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({
+          top: 0,
+          behavior: reduit ? 'auto' : 'smooth'
+        });
+      });
+    })();
+  </script>
+<body>
+
+  <!-- En-tête commun -->
+  <header class="banniere-artisan">
+    <div class="bandeau-superieur">
+      <div class="wrap bandeau-inner">
+        <span>Menuiserie • Ébénisterie • Agencement sur mesure</span>
+        <a class="lien-retour-demo" href="index.html">← Retour à l'accueil</a>
+      </div>
+    </div>
+
+    <div class="banniere-principale">
+      <div class="wrap identite-artisan">
+        <a class="bloc-marque" href="index.html" aria-label="Atelier Valmont — Accueil">
+          <img class="logo-banniere" src="image/logo-atelier-valmont.png" alt="Atelier Valmont">
+        </a>
+      </div>
+    </div>
+
+  <nav class="nav-artisan" aria-label="Navigation principale">
+  <div class="wrap nav-artisan-inner">
+    <a href="index.html">Accueil</a>
+    <a href="atelier.html">L'Atelier</a>
+    <a href="savoir-faire.html">Savoir-faire</a>
+    <a href="realisations.html">Chantiers &amp; créations</a>
+    <a href="estimation.html">Estimation</a>
+    <a href="coordonnees.html">Coordonnées</a>
+    <a class="nav-cta" href="devis.html">Demander un devis</a>
+  </div>
+</nav>
+  </header>
+
+  <!-- Corps avec colonne latérale et contenu principal -->
+  <div class="corps-avec-menu">
+    <aside class="menu-gauche-sombre" aria-label="Repères de la page L'atelier">
+      <span class="menu-gauche-tag">Rubriques</span>
+      <p class="menu-gauche-titre">Atelier Valmont</p>
+
+      <ul class="menu-gauche-liste">
+        <li>
+          <a class="menu-gauche-btn is-actif" href="#presentation-atelier">
+            <span class="menu-gauche-label">L'atelier &amp; son histoire</span>
+            <span class="menu-gauche-desc">Ancrage vosgien &amp; exigence du geste</span>
+          </a>
+        </li>
+        <li>
+          <a class="menu-gauche-btn" href="#essences">
+            <span class="menu-gauche-label">Les essences de bois</span>
+            <span class="menu-gauche-desc">Chêne, hêtre, frêne, sapin, noyer</span>
+          </a>
+        </li>
+        <li>
+          <a class="menu-gauche-btn" href="savoir-faire.html">
+            <span class="menu-gauche-label">Nos 4 savoir-faire</span>
+            <span class="menu-gauche-desc">Découvrir nos spécialités</span>
+          </a>
+        </li>
+      </ul>
+
+      <div id="infos-atelier" class="bloc-infos-atelier">
+        <p class="bloc-infos-titre">L'atelier</p>
+        <div class="info-ligne">
+          <span class="info-intitule">Adresse</span>
+          <p class="info-valeur">14 route de la Scierie<br>88200 Remiremont</p>
+        </div>
+        <div class="info-ligne">
+          <span class="info-intitule">Téléphone</span>
+          <p class="info-valeur"><a href="tel:0329620000">03 29 62 •• ••</a></p>
+        </div>
+        <div class="info-ligne">
+          <span class="info-intitule">E-mail</span>
+          <p class="info-valeur"><a href="mailto:contact@atelier-valmont.fr">contact@atelier-valmont.fr</a></p>
+        </div>
+        <div class="info-ligne">
+          <span class="info-intitule">Horaires</span>
+          <p class="info-valeur">Lun – Ven : 8h00 – 18h00<br>Sam : sur rendez-vous</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="contenu-principal-droite">
+
+      <!-- PRÉSENTATION DE L'ATELIER -->
+      <section class="hero" id="presentation-atelier">
+        <div class="wrap">
+          <div class="hero-intro-grid">
+            <div>
+              <span class="eyebrow">L'atelier • Vosges</span>
+              <h1>Un atelier à taille humaine, tourné vers la matière.</h1>
+              <p class="hero-chapo">
+                Installé au cœur des Vosges, l'Atelier Valmont conçoit et façonne des ouvrages en bois pensé pour durer. Chaque projet part d'une écoute attentive des lieux, du choix juste de la matière et d'une exécution soignée de l'établi jusqu'à la pose.
+              </p>
+              <div class="hero-valeurs">
+                <div class="valeur-item">
+                  <strong>Matière choisie</strong>
+                  <span>Bois sélectionnés selon l'usage et l'espace.</span>
+                </div>
+                <div class="valeur-item">
+                  <strong>Gestes précis</strong>
+                  <span>Travail artisanal et finitions soignées.</span>
+                </div>
+                <div class="valeur-item">
+                  <strong>Durabilité</strong>
+                  <span>Assemblages solides et pièces pérennes.</span>
+                </div>
+              </div>
+            </div>
+
+            <figure class="hero-visuel">
+              <img class="hero-photo" src="image/plan.jpg" alt="Étude d'un plan d'atelier sur l'établi avec crayon et pièces en bois">
+              <figcaption class="hero-legende">Chaque création commence par l'étude des cotes, des proportions et de la matière.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- LES ESSENCES DE BOIS -->
+      <section id="essences" class="essences">
+        <div class="wrap">
+          <span class="eyebrow">La matière vivante</span>
+          <h2>Les essences de bois travaillées à l'atelier</h2>
+          <p>
+            Chêne, hêtre, frêne, sapin et noyer : chaque essence possède sa teinte, son veinage et sa tenue mécanique selon l'ouvrage et son usage.
+          </p>
+
+          <div class="essences-liste">
+            <article class="essence-ligne">
+              <figure class="essence-visuel">
+                <img class="essence-photo" src="image/chene.jpg" alt="Texture et veinage du bois de chêne">
+              </figure>
+              <div class="essence-corps">
+                <h3>Chêne</h3>
+                <p>
+                  <strong>Aspect :</strong> Veinage marqué, nuances blond doré à brun soutenu.
+                  <strong>Usages :</strong> Robuste et durable, idéal pour les escaliers, tables massives, plans de travail et agencements de caractère.
+                </p>
+              </div>
+            </article>
+
+            <article class="essence-ligne">
+              <figure class="essence-visuel">
+                <img class="essence-photo" src="image/hetre.jpg" alt="Texture et grain fin du bois de hêtre">
+              </figure>
+              <div class="essence-corps">
+                <h3>Hêtre</h3>
+                <p>
+                  <strong>Aspect :</strong> Teinte claire rosée à beige chaud, grain fin et homogène.
+                  <strong>Usages :</strong> Régulier et facile à usiner, parfait pour le mobilier intérieur, les assises et les rangements.
+                </p>
+              </div>
+            </article>
+
+            <article class="essence-ligne">
+              <figure class="essence-visuel">
+                <img class="essence-photo" src="image/frene.jpg" alt="Texture et fil naturel du bois de frêne">
+              </figure>
+              <div class="essence-corps">
+                <h3>Frêne</h3>
+                <p>
+                  <strong>Aspect :</strong> Couleur crème à sable chaud avec des cernes bien dessinés.
+                  <strong>Usages :</strong> Souple et résistant aux chocs, apprécié pour le mobilier épuré, les rampes et les lignes contemporaines.
+                </p>
+              </div>
+            </article>
+
+            <article class="essence-ligne">
+              <figure class="essence-visuel">
+                <img class="essence-photo" src="image/sapin.jpg" alt="Texture et veinage droit du bois de sapin">
+              </figure>
+              <div class="essence-corps">
+                <h3>Sapin</h3>
+                <p>
+                  <strong>Aspect :</strong> Bois clair, léger, au fil droit et chaleureux.
+                  <strong>Usages :</strong> Adapté aux habillages muraux, plafonds, aménagements sous combles et structures intérieures.
+                </p>
+              </div>
+            </article>
+
+            <article class="essence-ligne">
+              <figure class="essence-visuel">
+                <img class="essence-photo" src="image/noyer.jpg" alt="Texture et grain profond du bois de noyer">
+              </figure>
+              <div class="essence-corps">
+                <h3>Noyer</h3>
+                <p>
+                  <strong>Aspect :</strong> Brun profond nuancé de reflets sombres, fil parfois ondé.
+                  <strong>Usages :</strong> Noble et expressif, privilégié pour les meubles de réception, buffets, bureaux et pièces singulières.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Atelier Valmont — Menuiserie &amp; ébénisterie sur mesure dans les Vosges.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

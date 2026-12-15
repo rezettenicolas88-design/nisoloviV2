@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coordonnées &amp; contact — Atelier Valmont</title>
+  <meta name="description" content="Retrouvez les coordonnées de l'Atelier Valmont à Remiremont : téléphone, e-mail, horaires et formulaire de prise de contact.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="modele-artisan.css">
+</head>
+<!-- Bouton retour en haut -->
+  <button type="button" class="btn-haut-page" id="btn-haut-page" aria-label="Remonter en haut de la page" title="Remonter en haut">
+    ↑
+  </button>
+
+  <script>
+    (function () {
+      const btnHaut = document.getElementById('btn-haut-page');
+      if (!btnHaut) return;
+
+      function basculerBoutonHaut() {
+        if (window.scrollY > 350) {
+          btnHaut.classList.add('is-visible');
+        } else {
+          btnHaut.classList.remove('is-visible');
+        }
+      }
+
+      window.addEventListener('scroll', basculerBoutonHaut, { passive: true });
+      basculerBoutonHaut();
+
+      btnHaut.addEventListener('click', function () {
+        const reduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({
+          top: 0,
+          behavior: reduit ? 'auto' : 'smooth'
+        });
+      });
+    })();
+  </script>
+<body>
+
+  <!-- En-tête commun -->
+  <header class="banniere-artisan">
+    <div class="bandeau-superieur">
+      <div class="wrap bandeau-inner">
+        <span>Menuiserie • Ébénisterie • Agencement sur mesure</span>
+        <a class="lien-retour-demo" href="index.html">← Retour à l'accueil</a>
+      </div>
+    </div>
+
+    <div class="banniere-principale">
+      <div class="wrap identite-artisan">
+        <a class="bloc-marque" href="index.html" aria-label="Atelier Valmont — Accueil">
+          <img class="logo-banniere" src="image/logo-atelier-valmont.png" alt="Atelier Valmont">
+        </a>
+      </div>
+    </div>
+
+    <nav class="nav-artisan" aria-label="Navigation principale">
+      <div class="wrap nav-artisan-inner">
+        <a href="index.html">Accueil</a>
+        <a href="atelier.html">L'Atelier</a>
+        <a href="savoir-faire.html">Savoir-faire</a>
+        <a href="realisations.html">Chantiers &amp; créations</a>
+        <a href="estimation.html">Estimation</a>
+        <a href="coordonnees.html" aria-current="page">Coordonnées</a>
+        <a class="nav-cta" href="devis.html">Demander un devis</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Corps avec colonne latérale et contenu principal -->
+  <div class="corps-avec-menu">
+    <aside class="menu-gauche-sombre" aria-label="Repères de la page Coordonnées">
+      <div class="sidebar-logo-haut">
+        <a href="index.html" aria-label="Atelier Valmont — Accueil">
+          <img src="image/logo-gauche.jpg" alt="Logo Atelier Valmont" class="logo-sidebar-haut">
+        </a>
+      </div>
+
+      <ul class="menu-gauche-liste">
+        <li>
+          <a class="menu-gauche-btn is-actif" href="#infos-contact">
+            <span class="menu-gauche-label">Téléphone &amp; e-mail</span>
+            <span class="menu-gauche-desc">Ligne directe et adresse de l'atelier</span>
+          </a>
+        </li>
+        <li>
+          <a class="menu-gauche-btn" href="#formulaire-contact">
+            <span class="menu-gauche-label">Formulaire de contact</span>
+            <span class="menu-gauche-desc">Envoyer une demande d'échange</span>
+          </a>
+        </li>
+      </ul>
+
+      <div id="infos-atelier" class="bloc-infos-atelier">
+        <p class="bloc-infos-titre">L'atelier</p>
+        <div class="info-ligne">
+          <span class="info-intitule">Adresse</span>
+          <p class="info-valeur">14 route de la Scierie<br>88200 Remiremont</p>
+        </div>
+        <div class="info-ligne">
+          <span class="info-intitule">Téléphone</span>
+          <p class="info-valeur"><a href="tel:0329620000">03 29 62 •• ••</a></p>
+        </div>
+        <div class="info-ligne">
+          <span class="info-intitule">E-mail</span>
+          <p class="info-valeur"><a href="mailto:contact@atelier-valmont.fr">contact@atelier-valmont.fr</a></p>
+        </div>
+        <div class="info-ligne">
+          <span class="info-intitule">Horaires</span>
+          <p class="info-valeur">Lun – Ven : 8h00 – 18h00<br>Sam : sur rendez-vous</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="contenu-principal-droite">
+
+      <!-- COORDONNÉES DIRECTES -->
+      <section class="savoir-faire" id="infos-contact">
+        <div class="wrap">
+          <span class="eyebrow">Contact direct • Remiremont &amp; Vosges</span>
+          <h1>Coordonnées de l'atelier</h1>
+          <p>
+            Vous souhaitez poser une question, convenir d'un passage à l'atelier ou échanger sur un ouvrage sur mesure ? Joignez-nous directement par téléphone, par e-mail ou via le formulaire ci-dessous.
+          </p>
+
+          <div class="savoir-faire-grid">
+            <article class="carte-metier">
+              <div class="carte-metier-corps">
+                <span class="badge">Téléphone</span>
+                <h3>Appel &amp; prise de rendez-vous</h3>
+                <p>
+                  Ligne de l'atelier : <a href="tel:0329620000"><strong>03 29 62 •• ••</strong></a><br>
+                  Du lundi au vendredi de 8h00 à 18h00, et le samedi sur rendez-vous.
+                </p>
+                <div class="ouvrage-action">
+                  <a class="btn-secondaire" href="tel:0329620000">Appeler l'atelier</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="carte-metier">
+              <div class="carte-metier-corps">
+                <span class="badge">Courrier électronique</span>
+                <h3>Écrire à l'atelier</h3>
+                <p>
+                  Adresse e-mail : <a href="mailto:contact@atelier-valmont.fr"><strong>contact@atelier-valmont.fr</strong></a><br>
+                  Idéal pour transmettre vos premières idées, dimensions ou photos des lieux.
+                </p>
+                <div class="ouvrage-action">
+                  <a class="btn-secondaire" href="mailto:contact@atelier-valmont.fr">Envoyer un e-mail</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORMULAIRE DE PRISE DE CONTACT -->
+      <section id="formulaire-contact">
+        <div class="wrap">
+          <span class="eyebrow">Prise de contact</span>
+          <h2>Demande de prise de contact</h2>
+          <p>
+            Renseignez vos coordonnées et l'objet de votre message. Vous pouvez préparer votre récapitulatif en un clic ou ouvrir votre messagerie préremplie.
+          </p>
+
+          <form id="form-contact" novalidate>
+            <div class="grille-champs-2 champ-groupe">
+              <div>
+                <label class="champ-label" for="contact-nom">Nom et prénom *</label>
+                <input class="champ-input" id="contact-nom" name="nom" type="text" placeholder="Ex. : Camille Laurent" required>
+              </div>
+              <div>
+                <label class="champ-label" for="contact-telephone">Téléphone</label>
+                <input class="champ-input" id="contact-telephone" name="telephone" type="tel" placeholder="Ex. : 06 12 34 56 78">
+              </div>
+            </div>
+
+            <div class="grille-champs-2 champ-groupe">
+              <div>
+                <label class="champ-label" for="contact-email">Adresse e-mail *</label>
+                <input class="champ-input" id="contact-email" name="email" type="email" placeholder="Ex. : camille.laurent@exemple.fr" required>
+              </div>
+              <div>
+                <label class="champ-label" for="contact-sujet">Objet de la demande</label>
+                <select class="champ-select" id="contact-sujet" name="sujet">
+                  <option value="Question générale">Question générale</option>
+                  <option value="Prise de rendez-vous / visite">Prise de rendez-vous / visite à l'atelier</option>
+                  <option value="Projet d'agencement ou mobilier">Projet d'agencement ou de mobilier sur mesure</option>
+                  <option value="Restauration ou rénovation">Restauration ou rénovation d'un ouvrage</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="champ-groupe">
+              <label class="champ-label" for="contact-message">Votre message *</label>
+              <textarea class="champ-textarea" id="contact-message" name="message" placeholder="Précisez votre demande, vos disponibilités ou les grandes lignes de votre projet..." required></textarea>
+            </div>
+
+            <div class="ouvrage-action">
+              <button class="btn-ouvrage" type="submit">Préparer ma demande de contact</button>
+              <button class="btn-secondaire" type="reset" id="btn-reset-contact">Effacer</button>
+            </div>
+          </form>
+
+          <div class="recapitulatif-boite" id="recap-contact" hidden>
+            <h3>Récapitulatif de votre demande</h3>
+            <pre class="recapitulatif-pre" id="texte-recap-contact"></pre>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px;">
+              <button class="btn-ouvrage" type="button" id="btn-copier-recap">Copier le récapitulatif</button>
+              <a class="btn-secondaire" id="lien-mailto-recap" href="mailto:contact@atelier-valmont.fr" style="color: #211b16; border-color: rgba(123, 73, 26, .35);">Ouvrir dans ma messagerie</a>
+              <span class="feedback-copie" id="feedback-recap" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Atelier Valmont — Menuiserie &amp; ébénisterie sur mesure dans les Vosges.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const form = document.getElementById('form-contact');
+      const recapBox = document.getElementById('recap-contact');
+      const texteRecap = document.getElementById('texte-recap-contact');
+      const btnCopierRecap = document.getElementById('btn-copier-recap');
+      const feedbackRecap = document.getElementById('feedback-recap');
+      const lienMailto = document.getElementById('lien-mailto-recap');
+      const btnReset = document.getElementById('btn-reset-contact');
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        const nom = document.getElementById('contact-nom').value.trim();
+        const tel = document.getElementById('contact-telephone').value.trim() || 'Non renseigné';
+        const email = document.getElementById('contact-email').value.trim();
+        const sujet = document.getElementById('contact-sujet').value;
+        const message = document.getElementById('contact-message').value.trim();
+
+        if (!nom || !email || !message) {
+          recapBox.hidden = false;
+          texteRecap.textContent = 'Merci de renseigner au minimum votre nom, votre adresse e-mail et votre message.';
+          lienMailto.removeAttribute('href');
+          return;
+        }
+
+        const resume = [
+          'ATELIER VALMONT — DEMANDE DE PRISE DE CONTACT',
+          '--------------------------------------------',
+          'Nom / Prénom : ' + nom,
+          'Téléphone    : ' + tel,
+          'E-mail       : ' + email,
+          'Objet        : ' + sujet,
+          '',
+          'Message :',
+          message
+        ].join('\n');
+
+        texteRecap.textContent = resume;
+        recapBox.hidden = false;
+        feedbackRecap.textContent = '';
+
+        const subjectEncoded = encodeURIComponent('[Atelier Valmont] ' + sujet + ' — ' + nom);
+        const bodyEncoded = encodeURIComponent(resume);
+        lienMailto.setAttribute('href', 'mailto:contact@atelier-valmont.fr?subject=' + subjectEncoded + '&body=' + bodyEncoded);
+      });
+
+      btnCopierRecap.addEventListener('click', function () {
+        navigator.clipboard?.writeText(texteRecap.textContent).then(function () {
+          feedbackRecap.textContent = 'Récapitulatif copié dans le presse-papiers.';
+        }).catch(function () {
+          feedbackRecap.textContent = 'Sélectionnez le texte ci-dessus pour le copier.';
+        });
+      });
+
+      btnReset.addEventListener('click', function () {
+        recapBox.hidden = true;
+        feedbackRecap.textContent = '';
+      });
+    })();
+  </script>
+
+</body>
+</html>

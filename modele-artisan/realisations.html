@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chantiers &amp; créations — Atelier Valmont</title>
+  <meta name="description" content="Découvrez les chantiers et créations sur mesure de l'Atelier Valmont : mobilier en bois massif, bibliothèques, escaliers, aménagements sous combles et rénovations complètes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="modele-artisan.css">
+</head>
+<!-- Bouton retour en haut -->
+  <button type="button" class="btn-haut-page" id="btn-haut-page" aria-label="Remonter en haut de la page" title="Remonter en haut">
+    ↑
+  </button>
+
+  <script>
+    (function () {
+      const btnHaut = document.getElementById('btn-haut-page');
+      if (!btnHaut) return;
+
+      function basculerBoutonHaut() {
+        if (window.scrollY > 350) {
+          btnHaut.classList.add('is-visible');
+        } else {
+          btnHaut.classList.remove('is-visible');
+        }
+      }
+
+      window.addEventListener('scroll', basculerBoutonHaut, { passive: true });
+      basculerBoutonHaut();
+
+      btnHaut.addEventListener('click', function () {
+        const reduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({
+          top: 0,
+          behavior: reduit ? 'auto' : 'smooth'
+        });
+      });
+    })();
+  </script>
+<body>
+
+  <!-- En-tête commun -->
+  <header class="banniere-artisan">
+    <div class="bandeau-superieur">
+      <div class="wrap bandeau-inner">
+        <span>Menuiserie • Ébénisterie • Agencement sur mesure</span>
+        <a class="lien-retour-demo" href="index.html">← Retour à l'accueil</a>
+      </div>
+    </div>
+
+    <div class="banniere-principale">
+      <div class="wrap identite-artisan">
+        <a class="bloc-marque" href="index.html" aria-label="Atelier Valmont — Accueil">
+          <img class="logo-banniere" src="image/logo-atelier-valmont.png" alt="Atelier Valmont">
+        </a>
+      </div>
+    </div>
+
+    <nav class="nav-artisan" aria-label="Navigation principale">
+  <div class="wrap nav-artisan-inner">
+    <a href="index.html">Accueil</a>
+    <a href="atelier.html">L'Atelier</a>
+    <a href="savoir-faire.html">Savoir-faire</a>
+    <a href="realisations.html">Chantiers &amp; créations</a>
+    <a href="estimation.html">Estimation</a>
+    <a href="coordonnees.html">Coordonnées</a>
+    <a class="nav-cta" href="devis.html">Demander un devis</a>
+  </div>
+</nav>
+  </header>
+
+  <!-- Corps avec colonne latérale et contenu principal -->
+  <div class="corps-avec-menu">
+    <aside class="menu-gauche-sombre" aria-label="Repères de la page Chantiers et créations">
+      <span class="menu-gauche-tag">Portfolio</span>
+      <p class="menu-gauche-titre">Atelier Valmont</p>
+
+      <ul class="menu-gauche-liste">
+        <li>
+          <a class="menu-gauche-btn is-actif" href="#galerie-projets">
+            <span class="menu-gauche-label">02 • Nos réalisations</span>
+            <span class="menu-gauche-desc">8 projets filtrables par famille</span>
+          </a>
+        </li>
+        <li>
+          <a class="menu-gauche-btn" href="#coulisses-atelier">
+            <span class="menu-gauche-label">03 • Dans les coulisses</span>
+            <span class="menu-gauche-desc">De l'atelier à la pose sur chantier</span>
+          </a>
+        </li>
+        <li>
+          <a class="menu-gauche-btn" href="#projet-suivant">
+            <span class="menu-gauche-label">04 • Votre projet</span>
+            <span class="menu-gauche-desc">Imaginer un ouvrage sur mesure</span>
+          </a>
+        </li>
+      </ul>
+
+      <div id="infos-atelier" class="bloc-infos-atelier">
+        <p class="bloc-infos-titre">L'atelier</p>
+        <div class="info-ligne">
+          <span class="info-intitule">Adresse</span>
+          <p class="info-valeur">14 route de la Scierie<br>88200 Remiremont</p>
+        </div>
+        <div class="info-ligne">
+          <span class="info-intitule">Téléphone</span>
+          <p class="info-valeur"><a href="tel:0329620000">03 29 62 •• ••</a></p>
+        </div>
+        <div class="info-ligne">
+          <span class="info-intitule">E-mail</span>
+          <p class="info-valeur"><a href="mailto:contact@atelier-valmont.fr">contact@atelier-valmont.fr</a></p>
+        </div>
+        <div class="info-ligne">
+          <span class="info-intitule">Horaires</span>
+          <p class="info-valeur">Lun – Ven : 8h00 – 18h00<br>Sam : sur rendez-vous</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="contenu-principal-droite">
+
+      <!-- 01 — INTRODUCTION IMMERSIVE -->
+      <section class="hero" id="introduction">
+        <div class="wrap">
+          <div class="hero-intro-grid">
+            <div>
+              <span class="eyebrow">01 • Chantiers &amp; créations</span>
+              <h1>Des idées, du bois et des réalisations qui prennent vie.</h1>
+              <p class="hero-chapo">
+                Chaque projet est une rencontre entre une idée, un espace et un savoir-faire. De la pièce de mobilier unique à l'aménagement complet, nous imaginons et fabriquons des ouvrages adaptés aux envies et aux contraintes de chacun. Découvrez quelques réalisations de notre atelier.
+              </p>
+              <div class="hero-valeurs">
+                <div class="valeur-item">
+                  <strong>8 réalisations</strong>
+                  <span>Mobilier, agencement, escaliers et rénovations.</span>
+                </div>
+                <div class="valeur-item">
+                  <strong>Fiches en fenêtre</strong>
+                  <span>Détails et photos accessibles en un clic.</span>
+                </div>
+                <div class="valeur-item">
+                  <strong>Projet de démo</strong>
+                  <span>Exemples conçus pour illustrer l'atelier.</span>
+                </div>
+              </div>
+            </div>
+
+            <figure class="hero-visuel">
+              <img class="hero-photo" src="image/escalier.jpg" alt="Escalier sur mesure en bois massif et structure métallique">
+              <figcaption class="hero-legende">Exemples de démonstration illustrant les savoir-faire de l'Atelier Valmont.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 — GALERIE DE RÉALISATIONS -->
+      <section class="savoir-faire" id="galerie-projets">
+        <div class="wrap">
+          <span class="eyebrow">02 • Portfolio de l'atelier</span>
+          <h2>Nos réalisations</h2>
+          <p>
+            Explorez huit projets de démonstration classés par famille d'ouvrages. Filtrez par catégorie ou cliquez sur « Lire la fiche projet » pour ouvrir la fiche détaillée dans une fenêtre.
+          </p>
+
+          <!-- Filtres par catégorie -->
+          <div class="filtres-portfolio" role="toolbar" aria-label="Filtrer les réalisations par catégorie">
+            <button class="filtre-btn is-actif" type="button" data-filtre="tout">Tout (8)</button>
+            <button class="filtre-btn" type="button" data-filtre="mobilier">Mobilier</button>
+            <button class="filtre-btn" type="button" data-filtre="agencement">Agencement</button>
+            <button class="filtre-btn" type="button" data-filtre="escaliers">Escaliers</button>
+            <button class="filtre-btn" type="button" data-filtre="menuiserie">Menuiserie</button>
+            <button class="filtre-btn" type="button" data-filtre="chantier-complet">Chantier complet</button>
+          </div>
+
+          <!-- Grille asymétrique des 8 projets -->
+          <div class="portfolio-grid" id="grille-portfolio">
+
+            <!-- Projet 1 (Fiche détaillée modale) -->
+            <article class="chantier carte-vedette" data-categorie="mobilier">
+              <figure class="chantier-visuel">
+                <img class="chantier-photo" src="image/table.jpg" alt="Table familiale en chêne massif huilé">
+              </figure>
+              <div class="chantier-corps">
+                <span class="badge">Mobilier • Exemple de démo</span>
+                <h3>Table familiale en chêne massif</h3>
+                <p>
+                  Plateau épais en chêne de pays assemblé à plat-joint, chants légèrement adoucis et piètement robuste pensé pour réunir dix convives au quotidien.
+                </p>
+                <div class="ouvrage-action">
+                  <button class="btn-secondaire btn-ouvrir-fiche" type="button" data-projet="table">Lire la fiche projet</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Projet 2 (Fiche détaillée modale) -->
+            <article class="chantier" data-categorie="agencement">
+              <figure class="chantier-visuel">
+                <img class="chantier-photo" src="image/bibliotheque.jpg" alt="Bibliothèque murale toute hauteur en chêne naturel">
+              </figure>
+              <div class="chantier-corps">
+                <span class="badge">Agencement • Exemple de démo</span>
+                <h3>Bibliothèque toute hauteur</h3>
+                <p>
+                  Ensemble mural sur mesure intégrant niches ouvertes, rangements bas fermés et ajustement précis sous plafond.
+                </p>
+                <div class="ouvrage-action">
+                  <button class="btn-secondaire btn-ouvrir-fiche" type="button" data-projet="bibliotheque">Lire la fiche projet</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Projet 3 (Fiche détaillée modale) -->
+            <article class="chantier" data-categorie="escaliers">
+              <figure class="chantier-visuel">
+                <img class="chantier-photo" src="image/escalier2.jpg" alt="Escalier quart-tournant bois massif et garde-corps">
+              </figure>
+              <div class="chantier-corps">
+                <span class="badge">Escaliers • Exemple de démo</span>
+                <h3>Escalier bois et métal</h3>
+                <p>
+                  Marches épaisses en chêne massif associées à une structure acier thermolaquée et un garde-corps aérien.
+                </p>
+                <div class="ouvrage-action">
+                  <button class="btn-secondaire btn-ouvrir-fiche" type="button" data-projet="escalier">Lire la fiche projet</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Projet 4 -->
+            <article class="chantier" data-categorie="chantier-complet">
+              <figure class="chantier-visuel">
+                <img class="chantier-photo" src="image/comble.jpg" alt="Aménagement complet sous combles avec rangements sous pente">
+              </figure>
+              <div class="chantier-corps">
+                <span class="badge">Chantier complet • Exemple de démo</span>
+                <h3>Aménagement sous les toits</h3>
+                <p>
+                  Exploitation complète des rampants avec placards coulissants sur mesure, bureau intégré et habillage bois chaleureux.
+                </p>
+              </div>
+            </article>
+
+            <!-- Projet 5 -->
+            <article class="chantier" data-categorie="agencement">
+              <figure class="chantier-visuel">
+                <img class="chantier-photo" src="image/dressing.jpg" alt="Dressing intégré sur mesure avec éclairage doux">
+              </figure>
+              <div class="chantier-corps">
+                <span class="badge">Agencement • Exemple de démo</span>
+                <h3>Dressing intégré</h3>
+                <p>
+                  Façades toute hauteur, tiroirs à compartiments, penderies modulables et éclairage intégré dans les montants.
+                </p>
+              </div>
+            </article>
+
+            <!-- Projet 6 -->
+            <article class="chantier carte-vedette" data-categorie="mobilier">
+              <figure class="chantier-visuel">
+                <img class="chantier-photo" src="image/buffet.jpg" alt="Bureau et rangement en bois sombre avec poignées laiton">
+              </figure>
+              <div class="chantier-corps">
+                <span class="badge">Mobilier • Exemple de démo</span>
+                <h3>Bureau en noyer sur mesure</h3>
+                <p>
+                  Plan de travail ergonomique avec caisson à tiroirs assemblés à queue-d'aronde, passage de câbles discret et poignées en laiton brossé.
+                </p>
+              </div>
+            </article>
+
+            <!-- Projet 7 -->
+            <article class="chantier" data-categorie="menuiserie">
+              <figure class="chantier-visuel">
+                <img class="chantier-photo" src="image/renovation.jpg" alt="Portes intérieures et boiseries en chêne restaurées">
+              </figure>
+              <div class="chantier-corps">
+                <span class="badge">Menuiserie • Exemple de démo</span>
+                <h3>Portes intérieures en chêne</h3>
+                <p>
+                  Fabrication de blocs-portes à panneaux moulurés, chambranles ajustés aux murs anciens et quincaillerie patinée.
+                </p>
+              </div>
+            </article>
+
+            <!-- Projet 8 -->
+            <article class="chantier" data-categorie="chantier-complet">
+              <figure class="chantier-visuel">
+                <img class="chantier-photo" src="image/bibliotheque.jpg" alt="Salon entièrement aménagé avec mobilier et habillages coordonnés">
+              </figure>
+              <div class="chantier-corps">
+                <span class="badge">Chantier complet • Exemple de démo</span>
+                <h3>Salon entièrement aménagé</h3>
+                <p>
+                  Coordination complète d'une pièce de vie : meuble TV suspendu, habillage mural acoustique et table basse assortie.
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 — L'ATELIER EN IMAGES -->
+      <section id="coulisses-atelier">
+        <div class="wrap">
+          <span class="eyebrow">03 • Dans les coulisses</span>
+          <h2>De l'établi jusqu'à la pose chez vous</h2>
+          <p>
+            Chaque chantier présenté ci-dessus suit le même cheminement : sélection des bois, usinage précis, finitions soignées et installation sur place.
+          </p>
+
+          <div class="coulisses-bandeau">
+            <figure class="coulisse-vignette">
+              <img src="image/debit.jpg" alt="Préparation et mesure du bois à l'atelier">
+              <figcaption>1. Sélection &amp; débit</figcaption>
+            </figure>
+            <figure class="coulisse-vignette">
+              <img src="image/assemblage.jpg" alt="Usinage et assemblage des structures">
+              <figcaption>2. Assemblage</figcaption>
+            </figure>
+            <figure class="coulisse-vignette">
+              <img src="image/poncage.jpg" alt="Ponçage et finitions du bois">
+              <figcaption>3. Finitions</figcaption>
+            </figure>
+            <figure class="coulisse-vignette">
+              <img src="image/pose-reception.jpg" alt="Pose et mise à niveau d'une bibliothèque en bois massif chez le client">
+              <figcaption>4. Pose &amp; réception</figcaption>
+            </figure>
+          </div>
+
+          <div class="ouvrage-action">
+            <a class="btn-secondaire" href="savoir-faire.html">Découvrir nos 4 savoir-faire en détail</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 — UN PROJET SIMILAIRE ? -->
+      <section class="espace-bas" id="projet-suivant">
+        <div class="wrap">
+          <span class="eyebrow">04 • Votre projet commence ici</span>
+          <h2>Un projet similaire en tête ?</h2>
+          <div class="hero-intro-grid">
+            <div>
+              <p class="hero-chapo">
+                Vous avez un projet d'aménagement ou une envie de création sur mesure ? Échangeons autour de vos idées et imaginons ensemble un ouvrage qui vous ressemble.
+              </p>
+              <div class="ouvrage-action">
+                <a class="btn-ouvrage" href="devis.html">Demander un devis</a>
+                <a class="btn-secondaire" href="estimation.html">Faire une estimation en ligne</a>
+              </div>
+            </div>
+
+            <figure class="hero-visuel">
+              <img class="hero-photo" src="image/nego.jpg" alt="Échange autour d'un projet de menuiserie sur mesure">
+              <figcaption class="hero-legende">Un premier rendez-vous pour étudier vos plans, vos contraintes et vos envies.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Fenêtre modale Fiche Projet détaillée -->
+  <div class="modal-fiche-overlay" id="modal-fiche-projet" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-fiche-titre">
+    <div class="modal-fiche-boite">
+      <button class="modal-fiche-fermer" id="modal-fiche-fermer" type="button" aria-label="Fermer la fiche projet">Fermer ✕</button>
+
+      <div class="modal-fiche-entete">
+        <span class="badge" id="modal-fiche-badge">Projet • Exemple de démo</span>
+        <h3 id="modal-fiche-titre">Titre du projet</h3>
+      </div>
+
+      <div class="fiche-projet-grille">
+        <div class="fiche-etapes">
+          <div class="fiche-bloc">
+            <h4>Le besoin</h4>
+            <p id="modal-fiche-besoin"></p>
+          </div>
+          <div class="fiche-bloc">
+            <h4>La conception</h4>
+            <p id="modal-fiche-conception"></p>
+          </div>
+          <div class="fiche-bloc">
+            <h4>La fabrication</h4>
+            <p id="modal-fiche-fabrication"></p>
+          </div>
+          <div class="fiche-bloc">
+            <h4>La pose</h4>
+            <p id="modal-fiche-pose"></p>
+          </div>
+        </div>
+
+        <aside class="fiche-specs">
+          <h4>Les caractéristiques</h4>
+          <ul class="liste-prestations" id="modal-fiche-specs"></ul>
+
+          <div class="fiche-galerie-mini" id="modal-fiche-galerie"></div>
+        </aside>
+      </div>
+
+      <div class="ouvrage-action" style="margin-top: 20px;">
+        <a class="btn-ouvrage" href="devis.html">Demander un devis pour ce projet</a>
+        <button class="btn-secondaire" type="button" id="modal-fiche-retour">Retour aux réalisations</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Visionneuse plein écran (Lightbox) -->
+  <div class="lightbox-overlay" id="lightbox" aria-hidden="true" role="dialog" aria-label="Agrandissement de la photographie">
+    <button class="lightbox-fermer" id="lightbox-fermer" type="button" aria-label="Fermer l'aperçu">Fermer ✕</button>
+    <figure class="lightbox-contenu">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-legende"></figcaption>
+    </figure>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Atelier Valmont — Menuiserie &amp; ébénisterie sur mesure dans les Vosges (site de démonstration).</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 1. Données des 3 fiches projets détaillées (photo unique issue de la carte de base)
+      const FICHES_PROJETS = {
+        table: {
+          badge: "Ébénisterie & mobilier • Projet fictif de démonstration",
+          titre: "Table familiale en chêne massif",
+          besoin: "Concevoir une grande table de salle à manger capable de traverser les générations, offrant une belle largeur d'assise sans gêner les jambes des convives.",
+          conception: "Sélection de plateaux de chêne assortis pour harmoniser le veinage, dessin d'un piètement en retrait et calcul des jeux de dilatation du bois massif.",
+          fabrication: "Corroyage des plateaux, collage sous presse, usinage de traverses de renfort encastrées et protection haute résistance contre les taches du quotidien.",
+          pose: "Livraison, montage du piètement dans la pièce de destination et conseils d'entretien pour préserver la patine du bois.",
+          specs: [
+            "<strong>Essence :</strong> Chêne massif sélectionné (épaisseur 42 mm)",
+            "<strong>Finition :</strong> Vernis mat satiné haute protection",
+            "<strong>Type :</strong> Table familiale 8 à 10 couverts",
+            "<strong>Fabrication :</strong> Pièce unique sur mesure",
+            "<strong>Dimensions :</strong> L 240 × l 105 × H 76 cm"
+          ],
+          photo: { src: "image/table.jpg", alt: "Table familiale en chêne massif huilé", legende: "Table familiale en chêne massif" }
+        },
+        bibliotheque: {
+          badge: "Agencement intérieur • Projet fictif de démonstration",
+          titre: "Bibliothèque murale toute hauteur",
+          besoin: "Créer une bibliothèque occupant toute la hauteur du mur, capable d'accueillir une importante collection de livres tout en conservant une esthétique chaleureuse.",
+          conception: "Étude des dimensions et des faux-aplombs du mur, choix des essences, répartition des niches et intégration de soubassements fermés.",
+          fabrication: "Réalisation des différents éléments en atelier, ajustement des assemblages invisibles, ponçage fin et application d'une huile mate.",
+          pose: "Installation sur place, réglage précis des niveaux, pose des fileurs de finition et vérification complète de l'ensemble.",
+          specs: [
+            "<strong>Essence :</strong> Chêne massif et placage chêne sur mesure",
+            "<strong>Finition :</strong> Huile mate naturelle",
+            "<strong>Type :</strong> Bibliothèque intégrée toute hauteur",
+            "<strong>Fabrication :</strong> Sur mesure à l'atelier",
+            "<strong>Dimensions :</strong> L 340 × H 265 × P 38 cm"
+          ],
+          photo: { src: "image/bibliotheque.jpg", alt: "Bibliothèque murale toute hauteur en chêne naturel", legende: "Bibliothèque toute hauteur" }
+        },
+        escalier: {
+          badge: "Escaliers & ouvrages techniques • Projet fictif de démonstration",
+          titre: "Escalier quart-tournant bois et métal",
+          besoin: "Relier le rez-de-chaussée à l'étage dans une trémie contrainte, tout en préservant la circulation de la lumière dans la pièce.",
+          conception: "Prise de cotes précise sur place, balancement des marches tournantes pour un pas régulier et dessin d'un garde-corps sobre.",
+          fabrication: "Façonnage des marches en bois massif, montage à blanc en atelier et préparation des fixations.",
+          pose: "Installation de la structure, pose des marches, ajustements finaux et contrôle de la stabilité sur place.",
+          specs: [
+            "<strong>Essence :</strong> Bois massif &amp; structure métal / verre",
+            "<strong>Finition :</strong> Huile dure protectrice",
+            "<strong>Type :</strong> Escalier quart-tournant sur mesure",
+            "<strong>Fabrication :</strong> Conception &amp; pose à l'atelier",
+            "<strong>Hauteur franchie :</strong> 285 cm (15 marches)"
+          ],
+          photo: { src: "image/escalier2.jpg", alt: "Escalier quart-tournant bois massif et garde-corps", legende: "Escalier bois et métal" }
+        }
+      };
+
+      // 2. Filtrage des projets
+      const boutonsFiltre = document.querySelectorAll('.filtre-btn');
+      const cartesProjet = document.querySelectorAll('#grille-portfolio .chantier');
+
+      boutonsFiltre.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const cible = btn.getAttribute('data-filtre');
+
+          boutonsFiltre.forEach(function (b) { b.classList.remove('is-actif'); });
+          btn.classList.add('is-actif');
+
+          cartesProjet.forEach(function (carte) {
+            const cat = carte.getAttribute('data-categorie');
+            carte.style.display = (cible === 'tout' || cat === cible) ? '' : 'none';
+          });
+        });
+      });
+
+      // 3. Modale Fiche Projet
+      const modalFiche = document.getElementById('modal-fiche-projet');
+      const modalBadge = document.getElementById('modal-fiche-badge');
+      const modalTitre = document.getElementById('modal-fiche-titre');
+      const modalBesoin = document.getElementById('modal-fiche-besoin');
+      const modalConception = document.getElementById('modal-fiche-conception');
+      const modalFabrication = document.getElementById('modal-fiche-fabrication');
+      const modalPose = document.getElementById('modal-fiche-pose');
+      const modalSpecs = document.getElementById('modal-fiche-specs');
+      const modalGalerie = document.getElementById('modal-fiche-galerie');
+      const btnFermerFiche = document.getElementById('modal-fiche-fermer');
+      const btnRetourFiche = document.getElementById('modal-fiche-retour');
+
+      // 4. Visionneuse plein écran (Lightbox)
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxLegende = document.getElementById('lightbox-legende');
+      const btnFermerLightbox = document.getElementById('lightbox-fermer');
+
+      function ouvrirLightbox(src, alt) {
+        lightboxImg.src = src;
+        lightboxImg.alt = alt;
+        lightboxLegende.textContent = alt;
+        lightbox.classList.add('is-open');
+        lightbox.setAttribute('aria-hidden', 'false');
+      }
+
+      function fermerLightbox() {
+        lightbox.classList.remove('is-open');
+        lightbox.setAttribute('aria-hidden', 'true');
+        lightboxImg.src = '';
+      }
+
+      function ouvrirFiche(cleProjet) {
+        const data = FICHES_PROJETS[cleProjet];
+        if (!data) return;
+
+        modalBadge.textContent = data.badge;
+        modalTitre.textContent = data.titre;
+        modalBesoin.textContent = data.besoin;
+        modalConception.textContent = data.conception;
+        modalFabrication.textContent = data.fabrication;
+        modalPose.textContent = data.pose;
+
+        modalSpecs.innerHTML = data.specs.map(function (item) {
+          return '<li>' + item + '</li>';
+        }).join('');
+
+        modalGalerie.innerHTML =
+          '<figure class="mini-vue">' +
+            '<img class="img-zoomable" src="' + data.photo.src + '" alt="' + data.photo.alt + '">' +
+            '<figcaption>' + data.photo.legende + '</figcaption>' +
+          '</figure>';
+
+        const imgZoom = modalGalerie.querySelector('.img-zoomable');
+        if (imgZoom) {
+          imgZoom.addEventListener('click', function () {
+            ouvrirLightbox(imgZoom.src, imgZoom.alt);
+          });
+        }
+
+        modalFiche.classList.add('is-open');
+        modalFiche.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function fermerFiche() {
+        modalFiche.classList.remove('is-open');
+        modalFiche.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll('.btn-ouvrir-fiche').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          ouvrirFiche(btn.getAttribute('data-projet'));
+        });
+      });
+
+      btnFermerFiche.addEventListener('click', fermerFiche);
+      btnRetourFiche.addEventListener('click', fermerFiche);
+      modalFiche.addEventListener('click', function (e) {
+        if (e.target === modalFiche) fermerFiche();
+      });
+
+      btnFermerLightbox.addEventListener('click', fermerLightbox);
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) fermerLightbox();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          if (lightbox.classList.contains('is-open')) {
+            fermerLightbox();
+          } else if (modalFiche.classList.contains('is-open')) {
+            fermerFiche();
+          }
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>

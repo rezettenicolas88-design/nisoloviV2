@@ -3,22 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Nisolovi — Studio de création web</title>
-  <meta name="description" content="Nisolovi — Studio web indépendant dans les Vosges : création de sites vitrines, refonte et solutions numériques sur mesure.">
+  <title>Mes créations — Nisolovi</title>
+  <meta name="description" content="Découvrez les créations et projets web du studio Nisolovi : Atelier Valmont, vitrines artisans à venir (peinture, maçon, restaurateur, coiffeur) et pages événementielles.">
   <meta name="color-scheme" content="dark">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="page-accueil">
+<body class="page-creations">
 
-  <main class="hero" aria-label="Accueil Nisolovi">
-    <div class="hero-bg" aria-hidden="true">
-      <img src="image/hero.jpeg" alt="">
-    </div>
+  <div class="subpage-bg" aria-hidden="true">
+    <img src="image/hero.jpeg" alt="">
+  </div>
 
-    <header class="topbar">
+  <div class="subpage-shell">
+    <header class="subpage-header">
+      <a class="logo header-logo" href="./index.html" aria-label="Nisolovi — Accueil">
+        <img src="image/nisolovi_cream_on_transparent.png" alt="Nisolovi — Studio web indépendant">
+      </a>
+
+      <nav class="subpage-nav" aria-label="Navigation principale">
+        <a class="subpage-nav__link" href="./services.html">Mes <em>services</em></a>
+        <a class="subpage-nav__link is-active" href="./creations.html">Mes <em>créations</em></a>
+        <a class="subpage-nav__link" href="./contact.html">Me <em>contacter</em></a>
+      </nav>
+
       <div class="top-menu-wrap">
         <button class="icon-menu-btn" type="button" id="top-menu-btn" aria-expanded="false" aria-controls="top-dropdown" aria-label="Ouvrir le menu secondaire">
           <span class="burger-lines" aria-hidden="true">
@@ -29,49 +39,396 @@
         </button>
 
         <ul class="top-dropdown" id="top-dropdown" role="menu">
+          <li role="none"><a role="menuitem" href="./index.html"><span>Accueil</span><span aria-hidden="true">↗</span></a></li>
           <li role="none"><a role="menuitem" href="./qui-sommes-nous.html"><span>Qui sommes-nous</span><span aria-hidden="true">↗</span></a></li>
           <li role="none"><a role="menuitem" href="./contact.html"><span>Me contacter</span><span aria-hidden="true">↗</span></a></li>
         </ul>
       </div>
     </header>
 
-    <a class="logo" href="./index.html" aria-label="Nisolovi — Accueil">
-      <span>Ni</span><span>So</span><span>Lo</span><span>Vi</span>
-    </a>
+    <main class="subpage-main">
+      <div class="page-head">
+        <h1 class="page-title">
+          Mes <em>créations</em><span class="dot">.</span>
+        </h1>
+        <p class="page-lead">
+          Une galerie de réalisations, modèles en préparation et pages dédiées pour observer la manière dont chaque projet est structuré, mis en scène et rendu lisible.
+        </p>
+      </div>
 
-    <div class="hero-tagline-wrap">
-      <p class="hero-kicker">Nisolovi — Studio web indépendant</p>
-      <h1 class="hero-tagline">
-        <span class="step-line step-line--1">Des sites web</span>
-        <span class="step-line step-line--2">sur <em>mesure</em>,</span>
-        <span class="step-line step-line--3">pensés pour vous</span>
-        <span class="step-line step-line--4">et votre <em>activité</em><span class="dot">.</span></span>
-      </h1>
-      <p class="hero-subline">
-        Création de sites vitrines, refonte et solutions numériques dans les Vosges.
-      </p>
-      <p class="hero-motto">
-        L’essentiel, sans le <em>superflu</em><span class="dot">.</span>
-      </p>
-    </div>
+      <!-- 01 — ATELIER VALMONT -->
+      <section class="subpage-section" aria-labelledby="projet-phare-title">
+        <div class="section-heading">
+          <span class="section-heading__tag">01 — ATELIER VALMONT</span>
+          <h2 class="section-title" id="projet-phare-title">
+            ATELIER <em>VALMONT</em><span class="dot">.</span>
+          </h2>
+          <p class="section-desc">
+            Ébénisterie · Agencement · Mobilier sur mesure
+          </p>
+        </div>
 
-    <div class="hero-main">
-      <nav class="direct-nav" aria-label="Accès direct aux pages">
-        <a class="direct-link" href="./services.html">
-          <span class="direct-link__label">Mes <em>services</em></span>
-          <span class="direct-link__arrow" aria-hidden="true">↗</span>
+        <article class="creation-spotlight creation-spotlight--framed">
+          <div class="creation-spotlight__meta">
+            <span class="studio-card__tag">Ébénisterie · Agencement · Mobilier sur mesure</span>
+            <span class="project-status">Projet fictif — Site vitrine</span>
+          </div>
+
+          <div class="creation-spotlight__hero">
+            <div class="creation-spotlight__body">
+              <h3 class="creation-spotlight__title">
+                ATELIER <em>VALMONT</em>
+              </h3>
+              <p class="creation-spotlight__text">
+                Un atelier familial des Vosges, un savoir-faire artisanal et une passion du bois. Un site vitrine imaginé pour mettre en valeur l'identité de l'atelier, présenter ses réalisations et faire découvrir son univers.
+              </p>
+
+              <ul class="project-highlights">
+                <li>Une identité visuelle sobre et chaleureuse.</li>
+                <li>Une présentation claire des savoir-faire.</li>
+                <li>Une galerie dédiée aux réalisations.</li>
+                <li>Une navigation pensée pour ordinateur, tablette et mobile.</li>
+              </ul>
+            </div>
+
+            <figure class="creation-spotlight__media">
+              <img src="image/av4.jpg" alt="L'équipe et l'atelier Valmont dans les Vosges">
+              <figcaption class="creation-spotlight__caption">
+                L'équipe et l'atelier — un ancrage local et une fabrication à taille humaine.
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="creation-spotlight__footer">
+            <span class="studio-card__price">Projet fictif — Site vitrine</span>
+            <div class="creation-spotlight__actions">
+              <a class="cta-pill cta-pill--sm" href="./modele-artisan/index.html">
+                <span>Découvrir le <em>projet</em></span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <button class="secondary-pill" type="button" id="open-valmont-modal" aria-haspopup="dialog" aria-controls="valmont-modal">
+                <span>Détails &amp; notes</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 02 • SITES VITRINES & PROJETS À VENIR -->
+      <section class="subpage-section" aria-labelledby="vitrines-venir-title">
+        <div class="section-heading">
+          <span class="section-heading__tag">02 • Sites vitrines &amp; projets à venir</span>
+          <h2 class="section-title" id="vitrines-venir-title">
+            Déclinaisons métiers en <em>préparation</em><span class="dot">.</span>
+          </h2>
+          <p class="section-desc">
+            Chaque corps de métier a ses propres codes, ses preuves de qualité et ses questions fréquentes. Voici les prochains univers en cours de construction.
+          </p>
+        </div>
+
+        <ol class="editorial-services">
+          <li class="editorial-service">
+            <div class="editorial-service__link editorial-service__link--static">
+              <span class="editorial-service__num" aria-hidden="true">01</span>
+
+              <div class="editorial-service__content">
+                <span class="editorial-service__eyebrow">Projet à venir • Finitions &amp; décoration</span>
+                <h3 class="editorial-service__title">
+                  Artisan <em>peintre</em>
+                </h3>
+                <p class="editorial-service__lead">
+                  Mise en scène des chantiers intérieurs, extérieurs et revêtements.
+                </p>
+                <p class="editorial-service__text">
+                  Une structure pensée pour montrer l'avant/après, la netteté des finitions, les types de surfaces traitées et rassurer sur le déroulé d'un chantier.
+                </p>
+              </div>
+
+              <div class="editorial-service__aside">
+                <div class="screen-slot" aria-label="Emplacement imprim écran Peinture">
+                  <span>Imprim écran à venir</span>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="editorial-service">
+            <div class="editorial-service__link editorial-service__link--static">
+              <span class="editorial-service__num" aria-hidden="true">02</span>
+
+              <div class="editorial-service__content">
+                <span class="editorial-service__eyebrow">Projet à venir • Gros œuvre &amp; rénovation</span>
+                <h3 class="editorial-service__title">
+                  Entreprise de <em>maçonnerie</em>
+                </h3>
+                <p class="editorial-service__lead">
+                  Clarté des ouvrages, solidité du discours et repères de chantier.
+                </p>
+                <p class="editorial-service__text">
+                  Une présentation rigoureuse des travaux de structure, extensions, murets ou aménagements extérieurs, avec une lecture directe des domaines d'intervention.
+                </p>
+              </div>
+
+              <div class="editorial-service__aside">
+                <div class="screen-slot" aria-label="Emplacement imprim écran Maçon">
+                  <span>Imprim écran à venir</span>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="editorial-service">
+            <div class="editorial-service__link editorial-service__link--static">
+              <span class="editorial-service__num" aria-hidden="true">03</span>
+
+              <div class="editorial-service__content">
+                <span class="editorial-service__eyebrow">Projet à venir • Table &amp; accueil</span>
+                <h3 class="editorial-service__title">
+                  <em>Restaurateur</em>
+                </h3>
+                <p class="editorial-service__lead">
+                  Donner envie avant même de franchir la porte.
+                </p>
+                <p class="editorial-service__text">
+                  Un univers chaleureux et appétissant mettant en avant l'ambiance de la salle, l'esprit de la cuisine, les horaires, l'accès et la réservation.
+                </p>
+              </div>
+
+              <div class="editorial-service__aside">
+                <div class="screen-slot" aria-label="Emplacement imprim écran Restaurateur">
+                  <span>Imprim écran à venir</span>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="editorial-service">
+            <div class="editorial-service__link editorial-service__link--static">
+              <span class="editorial-service__num" aria-hidden="true">04</span>
+
+              <div class="editorial-service__content">
+                <span class="editorial-service__eyebrow">Projet à venir • Salon &amp; soin</span>
+                <h3 class="editorial-service__title">
+                  Salon de <em>coiffure</em>
+                </h3>
+                <p class="editorial-service__lead">
+                  Une atmosphère soignée, lisible et accessible en quelques secondes.
+                </p>
+                <p class="editorial-service__text">
+                  Un format pensé pour présenter l'identité du salon, les prestations, l'équipe ou l'esprit du lieu et faciliter la prise de rendez-vous depuis un mobile.
+                </p>
+              </div>
+
+              <div class="editorial-service__aside">
+                <div class="screen-slot" aria-label="Emplacement imprim écran Coiffeur">
+                  <span>Imprim écran à venir</span>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 03 • ÉVÉNEMENTIEL (JUSTE EN DESSOUS DES SITES VITRINES) -->
+      <section class="subpage-section" aria-labelledby="creations-event-title">
+        <div class="section-heading">
+          <span class="section-heading__tag">03 • Événementiel</span>
+          <h2 class="section-title" id="creations-event-title">
+            Pages dédiées &amp; formats <em>événementiels</em><span class="dot">.</span>
+          </h2>
+          <p class="section-desc">
+            Au-delà des vitrines permanentes, le studio conçoit également des pages ponctuelles accessibles d'un scan pour accompagner des moments clés.
+          </p>
+        </div>
+
+        <ol class="editorial-services">
+          <li class="editorial-service">
+            <div class="editorial-service__link editorial-service__link--static">
+              <span class="editorial-service__num" aria-hidden="true">01</span>
+
+              <div class="editorial-service__content">
+                <span class="editorial-service__eyebrow">Événementiel • Célébrations, rencontres &amp; QR code</span>
+                <h3 class="editorial-service__title">
+                  Espaces événementiels sur <em>mesure</em>
+                </h3>
+                <p class="editorial-service__lead">
+                  Un point d'entrée unique, clair et mobile pour vos invités.
+                </p>
+                <p class="editorial-service__text">
+                  Mariages, anniversaires, soirées associatives, expositions ou rencontres : un ton adapté à l'occasion, les informations essentielles réunies au même endroit et un accès immédiat par QR code.
+                </p>
+                <div class="editorial-service__inline-link">
+                  <a class="inline-action" href="./evenementiel.html">
+                    <span>Découvrir les univers événementiels</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="editorial-service__aside">
+                <div class="screen-slot" aria-label="Emplacement imprim écran Événementiel">
+                  <span>Imprim écran à venir</span>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <aside class="subpage-cta" aria-label="Échanger autour d'une création">
+        <div>
+          <h2 class="subpage-cta__title">
+            Un projet ou un métier à mettre en <em>avant</em><span class="dot"> ?</span>
+          </h2>
+          <p class="subpage-cta__text">
+            Échangeons simplement sur ce que vous souhaitez montrer et sur l'ambiance qui vous ressemble.
+          </p>
+        </div>
+        <a class="cta-pill" href="./contact.html">
+          <span>Me <em>contacter</em></span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <a class="direct-link" href="./creations.html">
-          <span class="direct-link__label">Mes <em>créations</em></span>
-          <span class="direct-link__arrow" aria-hidden="true">↗</span>
+      </aside>
+    </main>
+
+    <footer class="subpage-footer">
+      <span>© Nisolovi — Studio web indépendant • Hautes-Vosges</span>
+      <a href="./contact.html">Me contacter →</a>
+    </footer>
+  </div>
+
+  <!-- FENÊTRE POPUP — DÉTAILS DU PROJET (ATELIER VALMONT) -->
+  <div class="modal-backdrop" id="valmont-modal" role="dialog" aria-modal="true" aria-labelledby="valmont-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="studio-card__tag">DÉTAILS DU PROJET</span>
+          <h2 class="modal-title" id="valmont-modal-title">
+            ATELIER <em>VALMONT</em><span class="dot">.</span>
+          </h2>
+        </div>
+        <button class="modal-close" type="button" id="close-valmont-modal" aria-label="Fermer la fenêtre">
+          ✕
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-block modal-block--first">
+          <h3 class="modal-block__title">Un univers numérique à l'image du métier</h3>
+          <p class="modal-block__text">
+            Pour ce projet, l'objectif était de concevoir un site capable de retranscrire l'authenticité d'un atelier d'ébénisterie tout en valorisant la qualité de son travail.
+          </p>
+          <p class="modal-block__text">
+            L'idée : créer une présence en ligne élégante, immersive et structurée, qui laisse une place importante aux matières, aux textures et aux réalisations.
+          </p>
+        </div>
+
+        <div class="modal-block">
+          <h3 class="modal-block__title">Direction artistique</h3>
+          <p class="modal-block__text">
+            L'univers graphique repose sur une ambiance sombre et chaleureuse, inspirée directement du travail du bois.
+          </p>
+          <ul class="modal-list">
+            <li>Palette chromatique : bruns profonds, nuances naturelles et tons crème.</li>
+            <li>Typographie : association de caractères élégants et lisibles.</li>
+            <li>Photographies : mise en avant des matières, des gestes artisanaux et des pièces réalisées.</li>
+            <li>Composition : une mise en page aérée, alternant grands visuels et contenus éditoriaux.</li>
+          </ul>
+          <p class="modal-block__text">
+            Chaque élément participe à construire une identité cohérente, sans détourner l'attention du véritable sujet : le travail artisanal.
+          </p>
+        </div>
+
+        <div class="modal-block">
+          <h3 class="modal-block__title">Organisation et expérience utilisateur</h3>
+          <p class="modal-block__text">
+            Le site s'articule autour de plusieurs espaces complémentaires :
+          </p>
+
+          <div class="modal-grid">
+            <div class="modal-subcard">
+              <h4 class="modal-subcard__title">L'Atelier</h4>
+              <p class="modal-block__text">
+                Présentation de l'entreprise, de son histoire et de son identité familiale.
+              </p>
+            </div>
+            <div class="modal-subcard">
+              <h4 class="modal-subcard__title">Savoir-faire</h4>
+              <p class="modal-block__text">
+                Découverte des compétences, des techniques et des prestations proposées.
+              </p>
+            </div>
+            <div class="modal-subcard">
+              <h4 class="modal-subcard__title">Chantiers &amp; créations</h4>
+              <p class="modal-block__text">
+                Une galerie permettant de valoriser les projets, les étapes de fabrication et les réalisations finales.
+              </p>
+            </div>
+            <div class="modal-subcard">
+              <h4 class="modal-subcard__title">Demande de devis</h4>
+              <p class="modal-block__text">
+                Un espace dédié à la prise de contact et à la présentation d'un futur projet.
+              </p>
+            </div>
+          </div>
+
+          <figure class="modal-shot">
+            <img src="image/av1.jpg" alt="Aperçu de la section L'Atelier dans les Vosges sur le site Atelier Valmont">
+            <figcaption class="modal-shot__caption">L'Atelier · Vosges — Présentation du positionnement, des valeurs et de la démarche dès l'étude des plans.</figcaption>
+          </figure>
+
+          <figure class="modal-shot">
+            <img src="image/av2.jpg" alt="Aperçu de la section Métiers et façonnage avec escaliers, garde-corps et agencement sur-mesure">
+            <figcaption class="modal-shot__caption">Métiers &amp; façonnage — Mise en valeur des ouvrages en bois (escaliers, garde-corps, agencement sur-mesure).</figcaption>
+          </figure>
+
+          <figure class="modal-shot">
+            <img src="image/av3.jpg" alt="Aperçu du configurateur de demande d'ouvrage en 4 étapes sur le site Atelier Valmont">
+            <figcaption class="modal-shot__caption">Préparation de projet en 4 étapes — Parcours guidé pour cadrer la demande d'ouvrage avant échange.</figcaption>
+          </figure>
+
+          <p class="modal-block__text">
+            La navigation a été pensée pour permettre au visiteur de découvrir progressivement l'atelier, ses compétences et son travail.
+          </p>
+        </div>
+
+        <div class="modal-block">
+          <h3 class="modal-block__title">Conception et adaptation</h3>
+          <p class="modal-block__text">
+            Le site adopte une conception responsive afin de garantir une expérience de consultation confortable sur ordinateur, tablette et smartphone.
+          </p>
+          <p class="modal-block__text">
+            Une attention particulière a été portée à la hiérarchie des informations, à la lisibilité des contenus et à la mise en valeur des photographies.
+          </p>
+        </div>
+
+        <div class="modal-block">
+          <h3 class="modal-block__title">Le résultat</h3>
+          <p class="modal-block__text">
+            Un site vitrine à l'identité affirmée, conçu pour donner une véritable place au savoir-faire artisanal.
+          </p>
+          <p class="modal-block__text">
+            Un équilibre entre esthétique, contenu et simplicité de navigation, au service de l'image d'un atelier indépendant.
+          </p>
+        </div>
+
+        <div class="modal-credit">
+          <strong>ATELIER VALMONT</strong>
+          <span>Projet de démonstration — Conception graphique et intégration web par Nisolovi.</span>
+        </div>
+      </div>
+
+      <div class="modal-foot">
+        <a class="cta-pill cta-pill--sm" href="./modele-artisan/index.html">
+          <span>Découvrir le <em>projet</em></span>
+          <span aria-hidden="true">↗</span>
         </a>
-        <a class="direct-link direct-link--accent" href="./contact.html">
-          <span class="direct-link__label">Me <em>contacter</em></span>
-          <span class="direct-link__arrow" aria-hidden="true">↗</span>
-        </a>
-      </nav>
+        <button class="secondary-pill" type="button" id="close-valmont-modal-footer">
+          <span>Fermer</span>
+        </button>
+      </div>
     </div>
-  </main>
+  </div>
 
   <script>
     (function () {
@@ -79,25 +436,89 @@
       const dropdown = document.getElementById('top-dropdown');
 
       function setMenu(open) {
+        if (!btn || !dropdown) return;
         btn.setAttribute('aria-expanded', String(open));
         dropdown.classList.toggle('is-open', open);
       }
 
-      btn.addEventListener('click', function (e) {
-        e.stopPropagation();
-        const isOpen = btn.getAttribute('aria-expanded') === 'true';
-        setMenu(!isOpen);
-      });
+      if (btn && dropdown) {
+        btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          const isOpen = btn.getAttribute('aria-expanded') === 'true';
+          setMenu(!isOpen);
+        });
 
-      document.addEventListener('click', function (e) {
-        if (!e.target.closest('.top-menu-wrap')) {
-          setMenu(false);
+        document.addEventListener('click', function (e) {
+          if (!e.target.closest('.top-menu-wrap')) {
+            setMenu(false);
+          }
+        });
+      }
+
+      const openModalBtn = document.getElementById('open-valmont-modal');
+      const closeModalBtn = document.getElementById('close-valmont-modal');
+      const closeModalFooterBtn = document.getElementById('close-valmont-modal-footer');
+      const modal = document.getElementById('valmont-modal');
+      let lastFocused = null;
+      let closeTimer = null;
+
+      function openModal() {
+        if (!modal) return;
+        if (closeTimer) {
+          clearTimeout(closeTimer);
+          closeTimer = null;
         }
-      });
+        lastFocused = document.activeElement;
+        modal.style.display = 'grid';
+        void modal.offsetWidth;
+        modal.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+        if (closeModalBtn) closeModalBtn.focus();
+      }
+
+      function closeModal() {
+        if (!modal) return;
+        modal.classList.remove('is-open');
+        document.body.style.overflow = '';
+        closeTimer = setTimeout(function () {
+          if (!modal.classList.contains('is-open')) {
+            modal.style.display = 'none';
+          }
+        }, 220);
+        if (lastFocused && typeof lastFocused.focus === 'function') {
+          lastFocused.focus();
+        }
+      }
+
+      if (openModalBtn && modal) {
+        openModalBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          openModal();
+        });
+      }
+
+      if (closeModalBtn) {
+        closeModalBtn.addEventListener('click', closeModal);
+      }
+
+      if (closeModalFooterBtn) {
+        closeModalFooterBtn.addEventListener('click', closeModal);
+      }
+
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) {
+            closeModal();
+          }
+        });
+      }
 
       document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') {
           setMenu(false);
+          if (modal && modal.classList.contains('is-open')) {
+            closeModal();
+          }
         }
       });
     })();

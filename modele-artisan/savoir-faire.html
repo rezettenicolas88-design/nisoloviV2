@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savoir-faire — Atelier Valmont</title>
+  <meta name="description" content="Découvrez les quatre savoir-faire de l'Atelier Valmont : menuiserie intérieure, agencement sur mesure, ébénisterie et restauration dans les Vosges.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="modele-artisan.css">
+</head>
+<!-- Bouton retour en haut -->
+  <button type="button" class="btn-haut-page" id="btn-haut-page" aria-label="Remonter en haut de la page" title="Remonter en haut">
+    ↑
+  </button>
+
+  <script>
+    (function () {
+      const btnHaut = document.getElementById('btn-haut-page');
+      if (!btnHaut) return;
+
+      function basculerBoutonHaut() {
+        if (window.scrollY > 350) {
+          btnHaut.classList.add('is-visible');
+        } else {
+          btnHaut.classList.remove('is-visible');
+        }
+      }
+
+      window.addEventListener('scroll', basculerBoutonHaut, { passive: true });
+      basculerBoutonHaut();
+
+      btnHaut.addEventListener('click', function () {
+        const reduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({
+          top: 0,
+          behavior: reduit ? 'auto' : 'smooth'
+        });
+      });
+    })();
+  </script>
+<body>
+
+  <!-- En-tête commun -->
+  <header class="banniere-artisan">
+    <div class="bandeau-superieur">
+      <div class="wrap bandeau-inner">
+        <span>Menuiserie • Ébénisterie • Agencement sur mesure</span>
+        <a class="lien-retour-demo" href="index.html">← Retour à l'accueil</a>
+      </div>
+    </div>
+
+    <div class="banniere-principale">
+      <div class="wrap identite-artisan">
+        <a class="bloc-marque" href="index.html" aria-label="Atelier Valmont — Accueil">
+          <img class="logo-banniere" src="image/logo-atelier-valmont.png" alt="Atelier Valmont">
+        </a>
+      </div>
+    </div>
+
+<nav class="nav-artisan" aria-label="Navigation principale">
+  <div class="wrap nav-artisan-inner">
+    <a href="index.html">Accueil</a>
+    <a href="atelier.html">L'Atelier</a>
+    <a href="savoir-faire.html">Savoir-faire</a>
+    <a href="realisations.html">Chantiers &amp; créations</a>
+    <a href="estimation.html">Estimation</a>
+    <a href="coordonnees.html">Coordonnées</a>
+    <a class="nav-cta" href="devis.html">Demander un devis</a>
+  </div>
+</nav>
+  </header>
+
+  <!-- Corps avec colonne latérale et contenu principal -->
+  <div class="corps-avec-menu">
+    <aside class="menu-gauche-sombre" aria-label="Repères de la page Savoir-faire">
+      <span class="menu-gauche-tag">Rubriques</span>
+      <p class="menu-gauche-titre">Atelier Valmont</p>
+
+      <ul class="menu-gauche-liste">
+        <li>
+          <a class="menu-gauche-btn is-actif" href="#nos-metiers">
+            <span class="menu-gauche-label">Nos 4 savoir-faire</span>
+            <span class="menu-gauche-desc">Menuiserie, agencement, ébénisterie, restauration</span>
+          </a>
+        </li>
+        <li>
+          <a class="menu-gauche-btn" href="#les-gestes">
+            <span class="menu-gauche-label">Les gestes d'atelier</span>
+            <span class="menu-gauche-desc">Débit, usinage, ponçage &amp; finitions</span>
+          </a>
+        </li>
+        <li>
+          <a class="menu-gauche-btn" href="#la-methode">
+            <span class="menu-gauche-label">Notre méthode</span>
+            <span class="menu-gauche-desc">De la rencontre à la pose</span>
+          </a>
+        </li>
+      </ul>
+
+      <div id="infos-atelier" class="bloc-infos-atelier">
+        <p class="bloc-infos-titre">L'atelier</p>
+        <div class="info-ligne">
+          <span class="info-intitule">Adresse</span>
+          <p class="info-valeur">14 route de la Scierie<br>88200 Remiremont</p>
+        </div>
+        <div class="info-ligne">
+          <span class="info-intitule">Téléphone</span>
+          <p class="info-valeur"><a href="tel:0329620000">03 29 62 •• ••</a></p>
+        </div>
+        <div class="info-ligne">
+          <span class="info-intitule">E-mail</span>
+          <p class="info-valeur"><a href="mailto:contact@atelier-valmont.fr">contact@atelier-valmont.fr</a></p>
+        </div>
+        <div class="info-ligne">
+          <span class="info-intitule">Horaires</span>
+          <p class="info-valeur">Lun – Ven : 8h00 – 18h00<br>Sam : sur rendez-vous</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="contenu-principal-droite">
+
+      <!-- 01 — INTRODUCTION -->
+      <section class="hero" id="introduction">
+        <div class="wrap">
+          <div class="hero-intro-grid">
+            <div>
+              <span class="eyebrow">01 • Savoir-faire artisanal</span>
+              <h1>Le savoir-faire du bois, de la matière à l'ouvrage.</h1>
+              <p class="hero-chapo">
+                À l'Atelier Valmont, chaque projet est conçu, façonné et posé par notre équipe. Nous mettons quatre spécialités complémentaires au service de votre intérieur et de vos pièces uniques.
+              </p>
+              <div class="hero-valeurs">
+                <div class="valeur-item">
+                  <strong>Conception</strong>
+                  <span>Étude technique et relevés précis sur place.</span>
+                </div>
+                <div class="valeur-item">
+                  <strong>Fabrication</strong>
+                  <span>Usinage et assemblages traditionnels à l'atelier.</span>
+                </div>
+                <div class="valeur-item">
+                  <strong>Pose &amp; suivi</strong>
+                  <span>Installation soignée et ajustements finaux.</span>
+                </div>
+              </div>
+            </div>
+
+            <figure class="hero-visuel">
+              <img class="hero-photo" src="image/plan.jpg" alt="Étude d'un plan sur l'établi avec crayon et pièces en bois">
+              <figcaption class="hero-legende">Préparation et étude des plans avant la mise en fabrication.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 — LES 4 SAVOIR-FAIRE -->
+      <section class="savoir-faire" id="nos-metiers">
+        <div class="wrap">
+          <span class="eyebrow">02 • Nos spécialités</span>
+          <h2>Quatre métiers au cœur de l'atelier</h2>
+          <p>
+            Du gros œuvre intérieur à la pièce d'ébénisterie sur mesure, voici l'ensemble des ouvrages que nous réalisons et restaurons.
+          </p>
+
+          <div class="savoir-faire-grid">
+            <!-- 01 -->
+            <article class="carte-metier">
+              <figure class="carte-metier-visuel">
+                <img class="carte-metier-photo" src="image/escalier2.jpg" alt="Escalier en bois massif et garde-corps">
+              </figure>
+              <div class="carte-metier-corps">
+                <span class="badge">01 • Menuiserie intérieure</span>
+                <h3>Structurer et habiller vos espaces</h3>
+                <ul class="liste-prestations">
+                  <li>Escaliers droits et tournants</li>
+                  <li>Portes intérieures et blocs-portes</li>
+                  <li>Parquets et habillages muraux</li>
+                  <li>Mains courantes et garde-corps</li>
+                  <li>Habillages et finitions en bois</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 02 -->
+            <article class="carte-metier">
+              <figure class="carte-metier-visuel">
+                <img class="carte-metier-photo" src="image/dressing.jpg" alt="Agencement intérieur sur mesure et dressing en bois">
+              </figure>
+              <div class="carte-metier-corps">
+                <span class="badge">02 • Agencement intérieur sur mesure</span>
+                <h3>Optimiser chaque volume au millimètre</h3>
+                <ul class="liste-prestations">
+                  <li>Dressings et placards intégrés</li>
+                  <li>Bibliothèques murales</li>
+                  <li>Rangements sous escaliers</li>
+                  <li>Aménagements sous combles</li>
+                  <li>Bureaux et espaces professionnels</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 03 -->
+            <article class="carte-metier">
+              <figure class="carte-metier-visuel">
+                <img class="carte-metier-photo" src="image/buffet.jpg" alt="Meuble en bois massif avec poignées métalliques">
+              </figure>
+              <div class="carte-metier-corps">
+                <span class="badge">03 • Ébénisterie et mobilier</span>
+                <h3>Façonner des pièces durables et singulières</h3>
+                <ul class="liste-prestations">
+                  <li>Tables et bureaux en bois massif</li>
+                  <li>Buffets et meubles de rangement</li>
+                  <li>Consoles et meubles d'appoint</li>
+                  <li>Mobilier entièrement personnalisé</li>
+                  <li>Pièces uniques et créations originales</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- 04 -->
+            <article class="carte-metier">
+              <figure class="carte-metier-visuel">
+                <img class="carte-metier-photo" src="image/renovation.jpg" alt="Artisan travaillant au marteau sur une pièce en bois sculpté">
+              </figure>
+              <div class="carte-metier-corps">
+                <span class="badge">04 • Restauration et rénovation</span>
+                <h3>Préserver et adapter l'existant</h3>
+                <ul class="liste-prestations">
+                  <li>Réparation de mobilier ancien</li>
+                  <li>Rénovation de meubles en bois massif</li>
+                  <li>Remplacement d'éléments endommagés</li>
+                  <li>Restauration de boiseries</li>
+                  <li>Réfection et adaptation de pièces existantes</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 — LES GESTES (COULISSES DE L'ATELIER) -->
+      <section id="les-gestes">
+        <div class="wrap">
+          <span class="eyebrow">03 • Les gestes &amp; coulisses</span>
+          <h2>La maîtrise technique derrière chaque ouvrage</h2>
+          <p>
+            Quel que soit le métier mobilisé, la tenue dans le temps repose sur la précision des gestes exécutés à l'établi et sur machine.
+          </p>
+
+          <div class="savoir-faire-grid">
+            <article class="carte-metier">
+              <figure class="carte-metier-visuel">
+                <img class="carte-metier-photo" src="image/debit.jpg" alt="Contrôle de l'épaisseur d'une pièce de bois au pied à coulisse">
+              </figure>
+              <div class="carte-metier-corps">
+                <span class="badge">Débit &amp; contrôle</span>
+                <h3>Lire le fil et vérifier les cotes</h3>
+                <p>
+                  Sélection des bois, contrôle précis des épaisseurs et mise à dimension en respectant la matière.
+                </p>
+              </div>
+            </article>
+
+            <article class="carte-metier">
+              <figure class="carte-metier-visuel">
+                <img class="carte-metier-photo" src="image/assemblage.jpg" alt="Structure en bois assemblée sur l'établi devant la scie">
+              </figure>
+              <div class="carte-metier-corps">
+                <span class="badge">Usinage &amp; assemblages</span>
+                <h3>Dégauchir, calibrer, assembler</h3>
+                <p>
+                  Coupes nettes, usinage et assemblage des structures pour garantir solidité et équerrage.
+                </p>
+              </div>
+            </article>
+
+            <article class="carte-metier">
+              <figure class="carte-metier-visuel">
+                <img class="carte-metier-photo" src="image/poncage.jpg" alt="Artisan ponçant une pièce en bois sur ponceuse à bande">
+              </figure>
+              <div class="carte-metier-corps">
+                <span class="badge">Ponçage &amp; ajustements</span>
+                <h3>Soigner le toucher et les surfaces</h3>
+                <p>
+                  Travail de ponçage pour affiner la surface, lisser les aspérités et préparer la finition.
+                </p>
+              </div>
+            </article>
+
+            <article class="carte-metier">
+              <figure class="carte-metier-visuel">
+                <img class="carte-metier-photo" src="image/vernis.jpg" alt="Application d'une finition protectrice au pistolet en atelier">
+              </figure>
+              <div class="carte-metier-corps">
+                <span class="badge">Finitions protectrices</span>
+                <h3>Protéger l'ouvrage dans le temps</h3>
+                <p>
+                  Application d'une finition protectrice adaptée à l'usage quotidien de la pièce.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 — LA MÉTHODE -->
+      <section id="la-methode">
+        <div class="wrap">
+          <span class="eyebrow">04 • Notre méthode</span>
+          <h2>De la première rencontre à la pose</h2>
+          <p>
+            Un déroulement clair en cinq étapes pour avancer sereinement, avec des points de validation précis.
+          </p>
+
+          <ol class="frise-methode">
+            <li class="frise-etape">
+              <span class="frise-num">01</span>
+              <h3>Échange et besoin</h3>
+              <p>Nous écoutons vos envies, vos usages quotidiens et les contraintes de votre espace.</p>
+            </li>
+            <li class="frise-etape">
+              <span class="frise-num">02</span>
+              <h3>Mesures &amp; étude</h3>
+              <p>Relevés précis sur place, vérification des niveaux, des accès et faisabilité technique.</p>
+            </li>
+            <li class="frise-etape">
+              <span class="frise-num">03</span>
+              <h3>Conception &amp; accord</h3>
+              <p>Validation des proportions, des matériaux, des finitions et du chiffrage détaillé.</p>
+            </li>
+            <li class="frise-etape">
+              <span class="frise-num">04</span>
+              <h3>Fabrication à l'atelier</h3>
+              <p>Débit, usinage, montage à blanc et application des finitions dans notre atelier.</p>
+            </li>
+            <li class="frise-etape">
+              <span class="frise-num">05</span>
+              <h3>Pose &amp; finitions</h3>
+              <p>Installation soignée chez vous, réglages finaux et contrôle de qualité avant livraison.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 05 — CONCLUSION -->
+      <section class="espace-bas" id="conclusion">
+        <div class="wrap">
+          <span class="eyebrow">05 • Un projet à imaginer ensemble</span>
+          <h2>Parlons de votre ouvrage</h2>
+          <div class="hero-intro-grid">
+            <div>
+              <p class="hero-chapo">
+                Un escalier à concevoir, un espace sous combles à aménager, un meuble massif sur mesure ou une pièce ancienne à restaurer ? Contactez-nous pour étudier votre projet.
+              </p>
+              <div class="ouvrage-action">
+                <a class="btn-ouvrage" href="devis.html">Demander un devis</a>
+                <a class="btn-secondaire" href="estimation.html">Faire une estimation rapide</a>
+              </div>
+            </div>
+
+            <figure class="hero-visuel">
+              <img class="hero-photo" src="image/nego.jpg" alt="Échange et accord autour d'un projet avec l'Atelier Valmont">
+              <figcaption class="hero-legende">Un échange direct pour cadrer votre projet et passer à la fabrication.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Atelier Valmont — Menuiserie &amp; ébénisterie sur mesure dans les Vosges.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

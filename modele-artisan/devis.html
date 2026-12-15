@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demander un devis — Atelier Valmont | Prise de contact</title>
+  <meta name="description" content="Laissez vos coordonnées et les détails de votre projet afin que l'Atelier Valmont reprenne contact avec vous.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="modele-artisan.css">
+</head>
+<body>
+  <header class="banniere-artisan">
+    <div class="bandeau-superieur">
+      <div class="wrap bandeau-inner">
+        <span>Démo site vitrine artisan — Atelier Valmont (Vosges)</span>
+        <a href="index.html" class="lien-retour-demo">← Accueil de la démo</a>
+      </div>
+    </div>
+
+    <div class="banniere-principale">
+      <div class="wrap identite-artisan">
+        <a href="index.html" class="bloc-marque" aria-label="Atelier Valmont - Accueil">
+          <img src="image/logo-atelier-valmont.png" alt="Atelier Valmont — Ébénisterie familiale" class="logo-banniere">
+        </a>
+      </div>
+    </div>
+
+    <nav class="nav-artisan" aria-label="Navigation principale">
+      <div class="wrap nav-artisan-inner">
+        <a href="index.html">Accueil</a>
+        <a href="atelier.html">L'Atelier</a>
+        <a href="savoir-faire.html">Savoir-faire</a>
+        <a href="realisations.html">Chantiers &amp; créations</a>
+        <a href="estimation.html">Estimation</a>
+        <a href="#infos-atelier">Coordonnées</a>
+        <a href="devis.html" class="nav-cta" aria-current="page">Demander un devis</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="corps-avec-menu">
+    <aside class="menu-gauche-sombre" aria-label="Menu latéral et coordonnées de l'atelier">
+      <div class="menu-gauche-inner">
+        <div class="menu-gauche-entete">
+          <span class="menu-gauche-tag">Rubriques</span>
+          <p class="menu-gauche-titre">Atelier Valmont</p>
+        </div>
+
+        <ul class="menu-gauche-liste">
+          <li>
+            <a href="estimation.html" class="menu-gauche-btn">
+              <span class="menu-gauche-label">Simulateur d'estimation</span>
+              <span class="menu-gauche-desc">Préparer une configuration</span>
+            </a>
+          </li>
+          <li>
+            <a href="realisations.html" class="menu-gauche-btn">
+              <span class="menu-gauche-label">Chantiers &amp; créations</span>
+              <span class="menu-gauche-desc">Voir des exemples d'ouvrages</span>
+            </a>
+          </li>
+        </ul>
+
+        <div id="infos-atelier" class="bloc-infos-atelier" aria-label="Coordonnées et horaires de l'atelier">
+          <p class="bloc-infos-titre">L'atelier</p>
+
+          <div class="info-ligne">
+            <span class="info-intitule">Adresse</span>
+            <p class="info-valeur">14 route de la Scierie<br>88200 Remiremont</p>
+          </div>
+
+          <div class="info-ligne">
+            <span class="info-intitule">Téléphone</span>
+            <p class="info-valeur"><a href="tel:0329620000">03 29 62 •• ••</a></p>
+          </div>
+
+          <div class="info-ligne">
+            <span class="info-intitule">E-mail</span>
+            <p class="info-valeur"><a href="mailto:contact@atelier-valmont.fr">contact@atelier-valmont.fr</a></p>
+          </div>
+
+          <div class="info-ligne">
+            <span class="info-intitule">Horaires</span>
+            <p class="info-valeur">Lun – Ven : 8h00 – 18h00<br>Sam : sur rendez-vous</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="contenu-principal-droite">
+      <section class="espace-bas">
+        <div class="wrap configurateur-wrap">
+          <span class="eyebrow">Prise de contact</span>
+          <h1>Demander un devis ou être recontacté</h1>
+
+          <div class="encadre-intro-realisations">
+            <p>
+              Laissez vos coordonnées et quelques précisions sur votre projet. L'artisan vous recontacte ensuite pour échanger, affiner le besoin ou convenir d'une visite.
+            </p>
+          </div>
+
+          <form id="form-devis-contact" novalidate>
+            <div class="champ-groupe grille-champs-2">
+              <div>
+                <label for="devis-nom" class="champ-label">Nom et prénom *</label>
+                <input type="text" id="devis-nom" class="champ-input" placeholder="Ex. Julien Moreau" required>
+              </div>
+              <div>
+                <label for="devis-telephone" class="champ-label">Téléphone *</label>
+                <input type="tel" id="devis-telephone" class="champ-input" placeholder="Ex. 06 12 34 56 78">
+              </div>
+            </div>
+
+            <div class="champ-groupe grille-champs-2">
+              <div>
+                <label for="devis-email" class="champ-label">Adresse e-mail *</label>
+                <input type="email" id="devis-email" class="champ-input" placeholder="Ex. prenom.nom@exemple.fr">
+              </div>
+              <div>
+                <label for="devis-commune" class="champ-label">Commune / secteur du projet</label>
+                <input type="text" id="devis-commune" class="champ-input" placeholder="Ex. Remiremont, Saint-Nabord, Gérardmer…">
+              </div>
+            </div>
+
+            <div class="champ-groupe grille-champs-2">
+              <div>
+                <label for="devis-type" class="champ-label">Type de demande</label>
+                <select id="devis-type" class="champ-select">
+                  <option value="Escalier / garde-corps">Escalier / garde-corps</option>
+                  <option value="Agencement / dressing / rangement">Agencement / dressing / rangement</option>
+                  <option value="Mobilier en bois massif">Mobilier en bois massif</option>
+                  <option value="Restauration ou autre projet">Restauration ou autre projet</option>
+                  <option value="Simple rappel téléphonique">Simple rappel téléphonique</option>
+                </select>
+              </div>
+              <div>
+                <label for="devis-creneau" class="champ-label">Préférence de contact</label>
+                <select id="devis-creneau" class="champ-select">
+                  <option value="Par téléphone">Par téléphone</option>
+                  <option value="Par e-mail">Par e-mail</option>
+                  <option value="Indifférent (téléphone ou e-mail)">Indifférent (téléphone ou e-mail)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="champ-groupe">
+              <label for="devis-message" class="champ-label">Votre message / détails du projet</label>
+              <textarea id="devis-message" class="champ-textarea" placeholder="Indiquez brièvement ce que vous souhaitez réaliser, vos dimensions approximatives ou vos disponibilités pour être rappelé…"></textarea>
+            </div>
+
+            <div class="etape-actions">
+              <a href="estimation.html" class="btn-secondaire">Passer d'abord par l'estimation</a>
+              <button type="submit" class="btn-ouvrage">Envoyer la demande de contact</button>
+            </div>
+
+            <div id="confirmation-devis" class="encadre-intro-realisations" style="display:none;margin-top:18px;" role="status" aria-live="polite">
+              <p id="confirmation-devis-texte"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Atelier Valmont — Page de démonstration artisanale</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const form = document.getElementById("form-devis-contact");
+      const box = document.getElementById("confirmation-devis");
+      const txt = document.getElementById("confirmation-devis-texte");
+
+      if (form && box && txt) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const nom = document.getElementById("devis-nom").value.trim();
+          const tel = document.getElementById("devis-telephone").value.trim();
+          const mail = document.getElementById("devis-email").value.trim();
+
+          if (!nom || (!tel && !mail)) {
+            box.style.display = "block";
+            txt.textContent = "Merci d'indiquer au moins votre nom ainsi qu'un téléphone ou une adresse e-mail pour que l'atelier puisse vous recontacter.";
+            return;
+          }
+
+          box.style.display = "block";
+          txt.textContent = "Demande préparée pour " + nom + " (" + (tel || mail) + "). Sur un site en production, ce formulaire transmet directement vos coordonnées à l'artisan afin qu'il reprenne contact avec vous.";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
