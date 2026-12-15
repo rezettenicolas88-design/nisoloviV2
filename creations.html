@@ -3,32 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Mes créations — Nisolovi</title>
-  <meta name="description" content="Réalisations et projets web de Nisolovi dans les Vosges, à commencer par le site vitrine Atelier Valmont.">
+  <title>Nisolovi — Studio de création web</title>
+  <meta name="description" content="Nisolovi — Studio web indépendant dans les Vosges : création de sites vitrines, refonte et solutions numériques sur mesure.">
   <meta name="color-scheme" content="dark">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="page-interne">
+<body class="page-accueil">
 
-  <div class="subpage-bg" aria-hidden="true">
-    <img src="image/hero.jpeg" alt="">
-  </div>
+  <main class="hero" aria-label="Accueil Nisolovi">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="image/hero.jpeg" alt="">
+    </div>
 
-  <div class="subpage-shell">
-    <header class="subpage-header">
-      <a class="logo logo--compact" href="./index.html" aria-label="Nisolovi — Accueil">
-        <span>Ni</span><span>So</span><span>Lo</span><span>Vi</span>
-      </a>
-
-      <nav class="subpage-nav" aria-label="Navigation principale">
-        <a class="subpage-nav__link" href="./services.html">Mes <em>services</em></a>
-        <a class="subpage-nav__link is-active" href="./creations.html">Mes <em>créations</em></a>
-        <a class="subpage-nav__link" href="./contact.html">Me <em>contacter</em></a>
-      </nav>
-
+    <header class="topbar">
       <div class="top-menu-wrap">
         <button class="icon-menu-btn" type="button" id="top-menu-btn" aria-expanded="false" aria-controls="top-dropdown" aria-label="Ouvrir le menu secondaire">
           <span class="burger-lines" aria-hidden="true">
@@ -39,122 +29,49 @@
         </button>
 
         <ul class="top-dropdown" id="top-dropdown" role="menu">
-          <li role="none"><a role="menuitem" href="./index.html"><span>Accueil</span><span aria-hidden="true">↗</span></a></li>
           <li role="none"><a role="menuitem" href="./qui-sommes-nous.html"><span>Qui sommes-nous</span><span aria-hidden="true">↗</span></a></li>
           <li role="none"><a role="menuitem" href="./contact.html"><span>Me contacter</span><span aria-hidden="true">↗</span></a></li>
         </ul>
       </div>
     </header>
 
-    <main class="subpage-main">
-      <section class="page-head" aria-labelledby="titre-creations">
-        <p class="hero-kicker">Hautes-Vosges • Réalisations</p>
-        <h1 class="page-title" id="titre-creations">
-          Mes <em>créations</em><span class="dot">.</span>
-        </h1>
-        <p class="page-lead">
-          Des réalisations sobres, lisibles et ancrées dans le réel — conçues pour mettre en valeur un savoir-faire, un lieu ou une démarche sans surcharge inutile.
-        </p>
-      </section>
+    <a class="logo" href="./index.html" aria-label="Nisolovi — Accueil">
+      <span>Ni</span><span>So</span><span>Lo</span><span>Vi</span>
+    </a>
 
-      <section class="subpage-section" aria-labelledby="titre-projet-phare">
-        <div class="section-heading">
-          <span class="section-heading__tag">01 • Projet mis en avant</span>
-          <h2 class="section-title" id="titre-projet-phare">Atelier <em>Valmont</em></h2>
-        </div>
+    <div class="hero-tagline-wrap">
+      <p class="hero-kicker">Nisolovi — Studio web indépendant</p>
+      <h1 class="hero-tagline">
+        <span class="step-line step-line--1">Des sites web</span>
+        <span class="step-line step-line--2">sur <em>mesure</em>,</span>
+        <span class="step-line step-line--3">pensés pour vous</span>
+        <span class="step-line step-line--4">et votre <em>activité</em><span class="dot">.</span></span>
+      </h1>
+      <p class="hero-subline">
+        Création de sites vitrines, refonte et solutions numériques dans les Vosges.
+      </p>
+      <p class="hero-motto">
+        L’essentiel, sans le <em>superflu</em><span class="dot">.</span>
+      </p>
+    </div>
 
-        <article class="studio-card studio-card--featured">
-          <div class="featured-project__meta">
-            <span class="studio-card__tag">Site vitrine • Artisanat &amp; savoir-faire</span>
-            <span class="studio-card__price">Aperçu disponible</span>
-          </div>
-
-          <h3 class="studio-card__title">Une vitrine éditoriale pensée pour <em>Atelier Valmont</em></h3>
-
-          <p class="studio-card__text">
-            Un site vitrine conçu pour présenter l’univers, les pièces et la démarche d’Atelier Valmont avec clarté : hiérarchie soignée, lecture fluide sur ordinateur comme sur mobile et mise en avant des matières et du geste artisanal.
-          </p>
-
-          <ul class="project-highlights">
-            <li>Architecture éditoriale claire et navigation directe</li>
-            <li>Mise en valeur visuelle sobre sans effets superflus</li>
-            <li>Adapté à tous les formats d’écran et rapide au chargement</li>
-          </ul>
-
-          <div class="studio-card__footer">
-            <span class="project-status">Intégration &amp; mise en ligne en cours</span>
-            <a class="cta-pill cta-pill--sm" href="./atelier-valmont/">
-              Voir le site <em>Atelier Valmont</em> <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </article>
-      </section>
-
-      <section class="subpage-section" aria-labelledby="titre-autres-projets">
-        <div class="section-heading">
-          <span class="section-heading__tag">02 • Carnet en évolution</span>
-          <h2 class="section-title" id="titre-autres-projets">D’autres <em>chantiers</em> à venir</h2>
-          <p class="section-desc">
-            Cette rubrique s’enrichit au fil des projets : sites vitrines d’artisans ou commerçants, refontes et pages événementielles.
-          </p>
-        </div>
-
-        <div class="cards-grid">
-          <article class="studio-card">
-            <span class="studio-card__tag">Site vitrine</span>
-            <h3 class="studio-card__title">Artisans &amp; <em>commerces</em></h3>
-            <p class="studio-card__text">
-              Présentation claire d’un métier, d’un atelier ou d’une boutique locale, avec accès rapide aux informations utiles et à la prise de contact.
-            </p>
-            <div class="studio-card__footer">
-              <span class="project-status">Format vitrine</span>
-              <a class="inline-action" href="./services.html">Découvrir l’offre <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-
-          <article class="studio-card">
-            <span class="studio-card__tag">Modernisation</span>
-            <h3 class="studio-card__title">Refonte de <em>site</em></h3>
-            <p class="studio-card__text">
-              Travail sur la lisibilité, la structure et le confort sur smartphone pour redonner de la tenue à une présence web existante.
-            </p>
-            <div class="studio-card__footer">
-              <span class="project-status">Format refonte</span>
-              <a class="inline-action" href="./services.html#tarifs">Voir les repères <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-
-          <article class="studio-card">
-            <span class="studio-card__tag">Événementiel</span>
-            <h3 class="studio-card__title">Pages &amp; <em>QR code</em></h3>
-            <p class="studio-card__text">
-              Espaces dédiés à un mariage, une fête ou un rassemblement local, accessibles en un scan pour rassembler photos et messages.
-            </p>
-            <div class="studio-card__footer">
-              <span class="project-status">Format événement</span>
-              <a class="inline-action" href="./contact.html">Me parler d’un projet <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="subpage-cta" aria-labelledby="titre-cta-creations">
-        <div>
-          <p class="hero-kicker">Sur mesure &amp; proximité</p>
-          <h2 class="subpage-cta__title" id="titre-cta-creations">Envie d’un site à votre <em>image</em><span class="dot"> ?</span></h2>
-          <p class="subpage-cta__text">
-            Expliquez-moi votre activité ou votre idée : on construit ensemble quelque chose de simple et durable.
-          </p>
-        </div>
-        <a class="cta-pill" href="./contact.html">Me <em>contacter</em> <span aria-hidden="true">↗</span></a>
-      </section>
-    </main>
-
-    <footer class="subpage-footer">
-      <p>© 2026 Nisolovi — Studio de création web, Hautes-Vosges.</p>
-      <a href="./index.html">Retour à l’accueil ↗</a>
-    </footer>
-  </div>
+    <div class="hero-main">
+      <nav class="direct-nav" aria-label="Accès direct aux pages">
+        <a class="direct-link" href="./services.html">
+          <span class="direct-link__label">Mes <em>services</em></span>
+          <span class="direct-link__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="direct-link" href="./creations.html">
+          <span class="direct-link__label">Mes <em>créations</em></span>
+          <span class="direct-link__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="direct-link direct-link--accent" href="./contact.html">
+          <span class="direct-link__label">Me <em>contacter</em></span>
+          <span class="direct-link__arrow" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </div>
+  </main>
 
   <script>
     (function () {
