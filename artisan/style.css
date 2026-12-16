@@ -1,0 +1,317 @@
+:root {
+  --bg: #14100D;
+  --cream: #F3EDE2;
+  --cream-soft: rgba(243, 237, 226, 0.84);
+  --cream-muted: rgba(243, 237, 226, 0.56);
+  --brass: #C8A96E;
+  --brass-line: rgba(200, 169, 110, 0.34);
+  --brass-strong: rgba(200, 169, 110, 0.78);
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --ease: cubic-bezier(0.22, 0.78, 0.2, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  min-height: 100%;
+  background-color: var(--bg);
+  color: var(--cream);
+  font-family: var(--sans);
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 1px solid var(--brass);
+  outline-offset: 5px;
+}
+
+/* ==========================================================================
+   1. FOND PHOTOGRAPHIQUE TAMISÉ (OPTION A : ATELIER DANS LA PÉNOMBRE)
+   ========================================================================== */
+.atelier-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.atelier-backdrop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  filter: saturate(0.55) contrast(1.06) brightness(0.46);
+  transform: scale(1.02);
+}
+
+.atelier-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(22, 17, 13, 0.42) 0%, rgba(15, 11, 8, 0.88) 82%),
+    linear-gradient(180deg, rgba(16, 12, 9, 0.72) 0%, rgba(16, 12, 9, 0.35) 50%, rgba(16, 12, 9, 0.84) 100%);
+}
+
+/* ==========================================================================
+   2. MISE EN SCÈNE CENTRALE (SANS CADRE PÉRIPHÉRIQUE)
+   ========================================================================== */
+.atelier-stage {
+  position: relative;
+  z-index: 1;
+  min-height: 100svh;
+  max-width: 1040px;
+  margin-inline: auto;
+  padding: clamp(32px, 4.8vh, 56px) clamp(24px, 5vw, 56px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  gap: clamp(24px, 3.8vh, 42px);
+}
+
+/* EN-TÊTE GÉOGRAPHIQUE */
+.atelier-origin {
+  font-size: clamp(0.6rem, 0.76vw, 0.7rem);
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--cream-muted);
+}
+
+/* BLOC CENTRAL */
+.atelier-core {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 740px;
+}
+
+.maison-logo {
+  width: clamp(92px, 11vw, 136px);
+  height: auto;
+  display: block;
+  margin-bottom: clamp(18px, 2.6vh, 28px);
+  filter: drop-shadow(0 12px 26px rgba(0, 0, 0, 0.65));
+  transition: transform 0.6s var(--ease);
+}
+
+.atelier-core:hover .maison-logo {
+  transform: scale(1.03);
+}
+
+.maison-name {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(2rem, 4.3vw, 3.45rem);
+  letter-spacing: 0.22em;
+  line-height: 1.06;
+  color: var(--cream);
+  padding-left: 0.22em;
+  text-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);
+}
+
+.maison-craft {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: clamp(0.64rem, 0.8vw, 0.74rem);
+  font-weight: 400;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--brass);
+}
+
+.rule-short {
+  width: clamp(18px, 3vw, 34px);
+  height: 1px;
+  background: var(--brass-line);
+}
+
+.maison-motto {
+  margin-top: clamp(20px, 3vh, 28px);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(1.35rem, 2.1vw, 1.75rem);
+  line-height: 1.25;
+  color: var(--cream);
+}
+
+.maison-motto em {
+  font-style: italic;
+  color: var(--brass);
+}
+
+.maison-pitch {
+  margin-top: 10px;
+  max-width: 46ch;
+  font-size: clamp(0.84rem, 0.96vw, 0.94rem);
+  line-height: 1.65;
+  color: var(--cream-soft);
+}
+
+/* NAVIGATION DES 5 UNIVERS */
+.maison-nav {
+  margin-top: clamp(26px, 3.8vh, 40px);
+  width: min(820px, 100%);
+  padding-block: 14px;
+  border-top: 1px solid rgba(243, 237, 226, 0.14);
+  border-bottom: 1px solid rgba(243, 237, 226, 0.14);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 22px;
+}
+
+.maison-nav a {
+  position: relative;
+  padding: 4px 2px;
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--cream);
+  transition: color 0.28s var(--ease);
+}
+
+.maison-nav a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background: var(--brass);
+  transform: translateX(-50%);
+  transition: width 0.32s var(--ease);
+}
+
+.maison-nav a:hover {
+  color: var(--brass);
+}
+
+.maison-nav a:hover::after {
+  width: 100%;
+}
+
+.nav-dot {
+  color: var(--brass-strong);
+  font-size: 0.85rem;
+  user-select: none;
+}
+
+/* ==========================================================================
+   3. COORDONNÉES, RÉSEAUX & MENTIONS LÉGALES EN BAS
+   ========================================================================== */
+.atelier-bottom {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.maison-contact,
+.maison-legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 12px;
+}
+
+.maison-contact {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cream-soft);
+}
+
+.maison-legal {
+  font-size: 0.68rem;
+  letter-spacing: 0.05em;
+  color: var(--cream-muted);
+}
+
+.maison-contact a:hover,
+.maison-legal a:hover {
+  color: var(--brass);
+}
+
+.sep {
+  color: var(--brass);
+  user-select: none;
+}
+
+/* ==========================================================================
+   4. ADAPTATION MOBILE
+   ========================================================================== */
+@media (max-width: 720px) {
+  .atelier-stage {
+    padding: 28px 20px;
+    gap: 24px;
+  }
+
+  .atelier-origin {
+    letter-spacing: 0.18em;
+    line-height: 1.5;
+  }
+
+  .maison-name {
+    letter-spacing: 0.14em;
+    padding-left: 0.14em;
+  }
+
+  .maison-craft {
+    letter-spacing: 0.16em;
+    gap: 8px;
+  }
+
+  .rule-short {
+    width: 14px;
+  }
+
+  .maison-nav {
+    flex-direction: column;
+    gap: 10px;
+    padding-block: 14px;
+  }
+
+  .nav-dot {
+    display: none;
+  }
+
+  .maison-contact,
+  .maison-legal {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .maison-contact .sep,
+  .maison-legal .sep {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
