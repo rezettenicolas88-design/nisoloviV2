@@ -3,7 +3,6 @@
    ========================================================================== */
 :root {
   --ink-secondary: #D8CFC0;
-  --surface-card: rgba(24, 19, 15, 0.78);
   --surface-subtle: rgba(200, 169, 110, 0.06);
 }
 
@@ -112,47 +111,65 @@
   color: var(--ink-secondary);
 }
 
-/* 01 — Introduction immersive */
-.intro-media {
-  position: relative;
-  border: 1px solid var(--brass-line);
-  overflow: hidden;
-  min-height: clamp(380px, 52svh, 500px);
-  display: flex;
-  align-items: flex-end;
+/* 01 — Introduction en effet miroir (photo à gauche, texte à droite) */
+.sec-intro {
+  padding-top: clamp(16px, 3vw, 32px);
 }
 
-.intro-media img {
-  position: absolute;
-  inset: 0;
+.intro-mirror {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+  width: 100%;
+}
+
+.intro-fade-left {
+  position: relative;
+  margin: 0;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: none;
+  -webkit-mask-image:
+    linear-gradient(to left, transparent 0%, black 22%, black 92%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 14%, black 82%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to left, transparent 0%, black 22%, black 92%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 14%, black 82%, transparent 100%);
+  mask-composite: intersect;
+}
+
+.intro-fade-left img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: saturate(0.85) contrast(1.04) brightness(0.78);
+  object-position: center 15%;
+  display: block;
+  filter: saturate(0.86) contrast(1.05) brightness(0.86);
 }
 
-.intro-overlay {
+.intro-mirror-text {
   position: relative;
   z-index: 2;
-  max-width: 62ch;
-  padding: clamp(28px, 5vw, 48px);
-  background: linear-gradient(180deg, rgba(20, 16, 13, 0.08) 0%, rgba(20, 16, 13, 0.86) 42%, rgba(20, 16, 13, 0.96) 100%);
+  max-width: 52ch;
 }
 
-.intro-overlay h1 {
+.intro-mirror-text h1 {
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+  font-size: clamp(2.3rem, 4.4vw, 3.6rem);
   line-height: 1.06;
   color: var(--cream);
-  margin-bottom: 16px;
+  margin-bottom: 18px;
 }
 
 .intro-text {
   font-size: 0.96rem;
-  line-height: 1.7;
+  line-height: 1.75;
   color: var(--ink-secondary);
-  margin-top: 10px;
+  margin-top: 12px;
 }
 
 /* 02 — Maison à taille humaine : texte à gauche, photographie à droite */
@@ -258,7 +275,7 @@
   font-style: italic;
 }
 
-/* 03 — Outils et équipement */
+/* 03 — Outils et équipement : mise en page ouverte sans cadres */
 .tools-banner {
   margin-bottom: 28px;
   border: 1px solid var(--brass-line);
@@ -273,19 +290,18 @@
   filter: contrast(1.04) brightness(0.94);
 }
 
-.tools-grid {
+.tools-editorial {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: clamp(22px, 3.5vw, 36px) clamp(24px, 4vw, 44px);
 }
 
-.tool-card {
-  padding: 24px;
-  background: var(--surface-card);
-  border: 1px solid var(--brass-line);
+.tool-entry {
+  padding-top: 18px;
+  border-top: 1px solid var(--brass-line);
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
 }
 
 .tool-tag {
@@ -295,7 +311,7 @@
   color: var(--brass);
 }
 
-.tool-card h3 {
+.tool-entry h3 {
   font-family: var(--serif);
   font-size: 1.5rem;
   font-weight: 500;
@@ -307,78 +323,87 @@
   color: var(--brass);
 }
 
-.tool-card p:last-child {
+.tool-entry p:last-child {
   font-size: 0.9rem;
   line-height: 1.65;
   color: var(--ink-secondary);
 }
 
-/* 04 — De la matière au projet */
-.steps-list {
-  list-style: none;
+/* 04 — L'esprit du lieu & le rythme de la matière */
+.rythme-layout {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(28px, 4.5vw, 52px);
+  align-items: start;
 }
 
-.step-item {
-  display: flex;
-  gap: 18px;
-  align-items: flex-start;
-  padding: 22px 24px;
-  border-top: 1px solid var(--brass-strong);
-  background: var(--surface-subtle);
-}
-
-.step-num {
+.rythme-intro h2 {
   font-family: var(--serif);
-  font-size: 2rem;
-  line-height: 1;
-  color: var(--brass);
-  flex-shrink: 0;
-}
-
-.step-body h3 {
-  font-family: var(--serif);
-  font-size: 1.4rem;
-  font-weight: 500;
+  font-weight: 400;
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  line-height: 1.1;
   color: var(--cream);
+  margin-bottom: 16px;
+}
+
+.rythme-intro p {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+  margin-bottom: 14px;
+  max-width: 60ch;
+}
+
+.rythme-points {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  border-left: 1px solid var(--brass-line);
+  padding-left: clamp(20px, 3vw, 32px);
+}
+
+.rythme-note h3 {
+  font-family: var(--serif);
+  font-size: 1.38rem;
+  font-weight: 500;
+  color: var(--brass);
   margin-bottom: 6px;
 }
 
-.step-body p {
+.rythme-note p {
   font-size: 0.9rem;
   line-height: 1.65;
   color: var(--ink-secondary);
+  margin: 0;
 }
 
-/* 05 — Les essences de bois : vignettes nettes et contenues */
-.woods-grid {
+/* 05 — Les essences de bois : entrées éditoriales ouvertes sans cadres */
+.woods-editorial {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  gap: clamp(28px, 4vw, 44px);
 }
 
-.wood-card {
-  background: var(--surface-card);
-  border: 1px solid var(--brass-line);
-  overflow: hidden;
+.wood-entry {
+  border-top: 1px solid var(--brass-line);
+  padding-top: 18px;
   display: flex;
   flex-direction: column;
+  gap: 14px;
 }
 
-.wood-card img {
+.wood-entry img {
   width: 100%;
   height: 145px;
   object-fit: cover;
   filter: contrast(1.05) brightness(0.95);
+  border: 1px solid var(--brass-line);
 }
 
 .wood-body {
-  padding: 22px 24px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
 }
 
 .wood-index {
@@ -501,7 +526,8 @@
 
 /* Adaptations écrans intermédiaires et mobiles */
 @media (max-width: 900px) {
-  .human-grid {
+  .human-grid,
+  .rythme-layout {
     grid-template-columns: 1fr;
   }
 
@@ -513,6 +539,25 @@
   .pillars-publics {
     grid-template-columns: 1fr;
   }
+
+  .rythme-points {
+    border-left: none;
+    border-top: 1px solid var(--brass-line);
+    padding-left: 0;
+    padding-top: 22px;
+  }
+}
+
+@media (max-width: 860px) {
+  .intro-mirror {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .intro-fade-left {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%);
+  }
 }
 
 @media (max-width: 720px) {
@@ -520,13 +565,8 @@
     position: static;
   }
 
-  .tools-grid,
-  .steps-list,
-  .woods-grid {
+  .tools-editorial,
+  .woods-editorial {
     grid-template-columns: 1fr;
-  }
-
-  .intro-overlay {
-    padding: 24px 20px;
   }
 }

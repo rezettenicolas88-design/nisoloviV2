@@ -1,9 +1,8 @@
 /* ==========================================================================
-   SAVOIR-FAIRE — MISE EN PAGE PROPRE, STABLE & ÉDITORIALE
+   SAVOIR-FAIRE — MISE EN PAGE PROPRE, ASYMÉTRIQUE & ÉDITORIALE
    ========================================================================== */
 .page-savoir-faire {
   --ink-body: #D8CFC0;
-  --panel-bg: rgba(23, 18, 14, 0.82);
   --soft-bg: rgba(200, 169, 110, 0.06);
 }
 
@@ -119,52 +118,65 @@
   color: var(--ink-body);
 }
 
-/* 01 — Introduction immersive (hauteur strictement encadrée) */
-.sf-hero-box {
-  position: relative;
-  display: flex;
-  align-items: flex-end;
-  width: 100%;
-  min-height: clamp(360px, 50svh, 480px);
-  max-height: 480px;
-  overflow: hidden;
-  border: 1px solid var(--brass-line);
+/* 01 — Introduction asymétrique avec fondu (sans cadre) */
+.sf-intro {
+  padding-top: clamp(16px, 3vw, 32px);
 }
 
-.sf-hero-box > img {
-  position: absolute;
-  inset: 0;
+.sf-hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
   width: 100%;
-  height: 100%;
-  max-height: 480px;
-  object-fit: cover;
-  filter: saturate(0.88) contrast(1.04) brightness(0.76);
 }
 
-.sf-hero-panel {
+.sf-hero-text {
   position: relative;
   z-index: 2;
-  max-width: 64ch;
-  padding: clamp(28px, 5vw, 48px);
-  background: linear-gradient(180deg, rgba(20, 16, 13, 0.1) 0%, rgba(20, 16, 13, 0.88) 42%, rgba(20, 16, 13, 0.96) 100%);
+  max-width: 52ch;
 }
 
-.sf-hero-panel h1 {
+.sf-hero-text h1 {
   font-family: var(--serif);
   font-weight: 400;
-  font-size: clamp(2.1rem, 4.3vw, 3.45rem);
-  line-height: 1.08;
+  font-size: clamp(2.3rem, 4.4vw, 3.6rem);
+  line-height: 1.06;
   color: var(--cream);
-  margin-bottom: 14px;
+  margin-bottom: 18px;
 }
 
-.sf-hero-panel p {
+.sf-hero-text p {
   font-size: 0.96rem;
-  line-height: 1.7;
+  line-height: 1.75;
   color: var(--ink-body);
 }
 
-/* 02 — La maîtrise du geste */
+.sf-hero-fade {
+  position: relative;
+  margin: 0;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: none;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0%, black 22%, black 92%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 14%, black 82%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent 0%, black 22%, black 92%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 14%, black 82%, transparent 100%);
+  mask-composite: intersect;
+}
+
+.sf-hero-fade img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.86) contrast(1.05) brightness(0.86);
+}
+
+/* 02 — La maîtrise du geste : liste ouverte sans cadres */
 .sf-gestes-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.78fr);
@@ -172,32 +184,31 @@
   align-items: start;
 }
 
-.sf-tech-stack {
+.sf-tech-list {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  border-top: 1px solid var(--brass-line);
 }
 
-.sf-tech-card {
+.sf-tech-row {
   display: flex;
-  gap: 20px;
+  gap: 22px;
   align-items: flex-start;
-  padding: 20px 22px;
-  background: var(--panel-bg);
-  border: 1px solid var(--brass-line);
+  padding: clamp(18px, 2.5vw, 24px) 4px;
+  border-bottom: 1px solid var(--brass-line);
 }
 
 .sf-num {
   font-family: var(--serif);
-  font-size: 1.6rem;
+  font-size: 1.65rem;
   line-height: 1;
   color: var(--brass);
   flex-shrink: 0;
 }
 
-.sf-tech-card h3 {
+.sf-tech-row h3 {
   font-family: var(--serif);
-  font-size: 1.45rem;
+  font-size: 1.48rem;
   font-weight: 500;
   color: var(--cream);
   margin-bottom: 4px;
@@ -209,10 +220,11 @@
   margin-bottom: 8px;
 }
 
-.sf-tech-card p:last-child {
+.sf-tech-row p:last-child {
   font-size: 0.9rem;
   line-height: 1.65;
   color: var(--ink-body);
+  max-width: 58ch;
 }
 
 .sf-side-photo {
@@ -237,51 +249,45 @@
   font-style: italic;
 }
 
-/* 03 — De la conception à la réalisation */
+/* 03 — De la conception à la réalisation : filet supérieur sobre, sans boîte */
 .sf-steps-grid {
   list-style: none;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: clamp(24px, 3.5vw, 36px) clamp(24px, 4vw, 44px);
 }
 
-.sf-step-card {
-  padding: 24px;
-  background: var(--panel-bg);
-  border-top: 2px solid var(--brass);
-  border-right: 1px solid var(--brass-line);
-  border-bottom: 1px solid var(--brass-line);
-  border-left: 1px solid var(--brass-line);
+.sf-step-item {
+  padding-top: 18px;
+  border-top: 1px solid var(--brass-strong);
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.sf-step-card h3 {
+.sf-step-item h3 {
   font-family: var(--serif);
-  font-size: 1.38rem;
+  font-size: 1.4rem;
   font-weight: 500;
   color: var(--cream);
 }
 
-.sf-step-card p {
+.sf-step-item p {
   font-size: 0.9rem;
   line-height: 1.65;
   color: var(--ink-body);
 }
 
-/* 04 — L'exigence du détail */
-.sf-exigence-box {
-  padding: clamp(28px, 4vw, 44px);
-  background: var(--soft-bg);
-  border: 1px solid var(--brass-line);
+/* 04 — L'exigence du détail : bloc ouvert sans encadrement */
+.sf-exigence-open {
+  padding-block: clamp(12px, 2vw, 24px);
 }
 
 .sf-exigence-list {
   list-style: none;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px 28px;
+  gap: 16px 32px;
 }
 
 .sf-exigence-list li {
@@ -324,6 +330,7 @@
   width: 100%;
   height: 280px;
   object-fit: cover;
+  object-position: center;
   filter: contrast(1.04) brightness(0.95);
 }
 
@@ -412,6 +419,18 @@
   }
 }
 
+@media (max-width: 860px) {
+  .sf-hero-split {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .sf-hero-fade {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%);
+  }
+}
+
 @media (max-width: 720px) {
   .sf-header {
     position: static;
@@ -419,10 +438,5 @@
 
   .sf-steps-grid {
     grid-template-columns: 1fr;
-  }
-
-  .sf-hero-panel,
-  .sf-exigence-box {
-    padding: 24px 20px;
   }
 }

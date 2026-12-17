@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>L’atelier — Atelier Valmont · Hautes-Vosges</title>
-  <meta name="description" content="Découvrez les coulisses d’Atelier Valmont : maison familiale fondée en 2006 près de Remiremont, Julien et Claire Valmont, nos outils, nos étapes de fabrication et nos essences de bois.">
+  <meta name="description" content="Découvrez les coulisses d’Atelier Valmont : maison familiale fondée en 2006 près de Remiremont, Julien et Claire Valmont, nos outils, le rythme de la matière et nos essences de bois.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -39,11 +39,14 @@
 
   <main class="atelier-main">
 
-    <!-- 01 — INTRODUCTION IMMERSIVE (GRANDE PHOTOGRAPHIE + TITRE SUPERPOSÉ) -->
+    <!-- 01 — INTRODUCTION EN EFFET MIROIR (PHOTO À GAUCHE, TEXTE À DROITE) -->
     <section class="sec-intro" aria-labelledby="titre-intro">
-      <figure class="intro-media">
-        <img src="images/artisan1.jpg" alt="Vue d’ensemble de l’Atelier Valmont dans une ancienne scierie réhabilitée des Hautes-Vosges">
-        <div class="intro-overlay">
+      <div class="intro-mirror">
+        <figure class="intro-fade-left">
+          <img src="images/artisan1.jpg" alt="Vue d’ensemble de l’Atelier Valmont dans une ancienne scierie réhabilitée des Hautes-Vosges">
+        </figure>
+
+        <div class="intro-mirror-text">
           <span class="sec-num">01 — L’atelier</span>
           <h1 id="titre-intro">Un lieu, un métier, une passion.</h1>
           <p class="intro-text">
@@ -53,12 +56,12 @@
             Ici, chaque projet commence par une idée, une rencontre et une matière à découvrir. Notre atelier est avant tout un lieu de création où l’expérience artisanale rencontre les envies de ceux qui nous font confiance.
           </p>
         </div>
-      </figure>
+      </div>
     </section>
 
     <div class="brass-divider" aria-hidden="true"></div>
 
-    <!-- 02 — UNE MAISON À TAILLE HUMAINE (TEXTE À GAUCHE, PHOTOGRAPHIE À DROITE) -->
+    <!-- 02 — UNE MAISON À TAILLE HUMAINE -->
     <section class="sec-human" aria-labelledby="titre-humain">
       <div class="human-grid">
         <div class="human-copy">
@@ -113,7 +116,7 @@
 
     <div class="brass-divider" aria-hidden="true"></div>
 
-    <!-- 03 — LES OUTILS ET L'ÉQUIPEMENT (QUATRE PETITS BLOCS ILLUSTRÉS) -->
+    <!-- 03 — LES OUTILS ET L'ÉQUIPEMENT (MISE EN PAGE OUVERTE SANS CADRES) -->
     <section class="sec-tools" aria-labelledby="titre-outils">
       <div class="sec-head">
         <span class="sec-num">03 — Les outils et l’équipement</span>
@@ -127,29 +130,29 @@
         <img src="images/artisan3.jpg" alt="Établi, postes de préparation et équipements de l’atelier">
       </figure>
 
-      <div class="tools-grid">
-        <article class="tool-card">
+      <div class="tools-editorial">
+        <article class="tool-entry">
           <span class="tool-tag">01 · Gestes manuels</span>
           <h3>L’outillage traditionnel</h3>
           <p class="tool-items">Ciseaux à bois, rabots, maillets, scies à main.</p>
           <p>L’outillage traditionnel permet les ajustements précis, les finitions manuelles et le travail des détails.</p>
         </article>
 
-        <article class="tool-card">
+        <article class="tool-entry">
           <span class="tool-tag">02 · Préparation</span>
           <h3>Les machines d’atelier</h3>
           <p class="tool-items">Scie à format, dégauchisseuse, raboteuse.</p>
           <p>Les machines assurent le débit, le dégauchissage, le rabotage et la préparation des pièces avec régularité.</p>
         </article>
 
-        <article class="tool-card">
+        <article class="tool-entry">
           <span class="tool-tag">03 · Cohésion</span>
           <h3>L’assemblage</h3>
           <p class="tool-items">Serre-joints, presses, outils de traçage et de montage.</p>
           <p>Les outils d’assemblage permettent de réunir les différentes pièces et de garantir la stabilité de la construction.</p>
         </article>
 
-        <article class="tool-card">
+        <article class="tool-entry">
           <span class="tool-tag">04 · Révélation</span>
           <h3>La finition</h3>
           <p class="tool-items">Ponçage, application des huiles, cires et vernis.</p>
@@ -160,59 +163,50 @@
 
     <div class="brass-divider" aria-hidden="true"></div>
 
-    <!-- 04 — DE LA MATIÈRE AU PROJET (QUATRE ÉTAPES NUMÉROTÉES) -->
-    <section class="sec-process" aria-labelledby="titre-etapes">
-      <div class="sec-head">
-        <span class="sec-num">04 — De la matière au projet</span>
-        <h2 id="titre-etapes">Quatre étapes pour donner forme à vos idées.</h2>
+    <!-- 04 — L'ESPRIT DU LIEU & LE RYTHME DE LA MATIÈRE -->
+    <section class="sec-rythme" aria-labelledby="titre-rythme">
+      <div class="rythme-layout">
+        <div class="rythme-intro">
+          <span class="sec-num">04 — L’esprit du lieu</span>
+          <h2 id="titre-rythme">Un atelier façonné par son territoire et sa matière.</h2>
+          <p>
+            Installer un atelier de bois massif dans une ancienne scierie des Hautes-Vosges n’est pas anodin. Ici, l’humidité ambiante, les écarts de température entre l’hiver vosgien et l’été, et le temps de repos des plateaux font partie intégrante du métier.
+          </p>
+          <p>
+            Le bois vivant a besoin qu’on respecte ses équilibres : laisser reposer une planche après le débit, anticiper le jeu naturel d’un plateau large ou d’une façade, et choisir des finitions qui laissent respirer la fibre.
+          </p>
+        </div>
+
+        <div class="rythme-points">
+          <article class="rythme-note">
+            <h3>L’ancrage vosgien</h3>
+            <p>Un environnement attaché au bois, à la proximité et aux circuits courts, où chaque pièce prend racine dans un savoir-faire local.</p>
+          </article>
+
+          <article class="rythme-note">
+            <h3>Le temps d’acclimatation</h3>
+            <p>La matière s’adapte à l’atelier puis à son futur lieu de vie : un temps incompressible pour éviter les déformations prématurées.</p>
+          </article>
+
+          <article class="rythme-note">
+            <h3>Le respect du bois vivant</h3>
+            <p>Nœuds, nuances, contre-fils et variations de teinte ne sont pas effacés à tout prix : ils donnent à chaque ouvrage une présence singulière.</p>
+          </article>
+        </div>
       </div>
-
-      <ol class="steps-list">
-        <li class="step-item">
-          <span class="step-num">01</span>
-          <div class="step-body">
-            <h3>Écouter et comprendre</h3>
-            <p>Chaque réalisation commence par un échange. Nous prenons le temps de comprendre vos attentes, vos contraintes et l’utilisation prévue de votre futur meuble ou aménagement.</p>
-          </div>
-        </li>
-
-        <li class="step-item">
-          <span class="step-num">02</span>
-          <div class="step-body">
-            <h3>Imaginer et concevoir</h3>
-            <p>Les idées prennent forme à travers les dimensions, les proportions, les choix esthétiques et la sélection de l’essence de bois la plus adaptée.</p>
-          </div>
-        </li>
-
-        <li class="step-item">
-          <span class="step-num">03</span>
-          <div class="step-body">
-            <h3>Façonner et assembler</h3>
-            <p>Le bois est préparé, découpé, ajusté puis assemblé. Chaque élément est travaillé avec attention afin de respecter le dessin initial et les contraintes techniques.</p>
-          </div>
-        </li>
-
-        <li class="step-item">
-          <span class="step-num">04</span>
-          <div class="step-body">
-            <h3>Finaliser et protéger</h3>
-            <p>Le ponçage et les finitions viennent révéler la matière. La pièce est ensuite contrôlée afin de s’assurer de la qualité de son aspect et de son utilisation.</p>
-          </div>
-        </li>
-      </ol>
     </section>
 
     <div class="brass-divider" aria-hidden="true"></div>
 
-    <!-- 05 — LES ESSENCES DE BOIS (QUATRE FICHES AVEC PHOTOGRAPHIES DE MATIÈRE) -->
+    <!-- 05 — LES ESSENCES DE BOIS (FICHES ÉDITORIALES OUVERTES SANS CADRES) -->
     <section class="sec-woods" aria-labelledby="titre-essences">
       <div class="sec-head">
         <span class="sec-num">05 — Les essences de bois</span>
         <h2 id="titre-essences">Quatre bois de caractère au cœur de l’atelier.</h2>
       </div>
 
-      <div class="woods-grid">
-        <article class="wood-card">
+      <div class="woods-editorial">
+        <article class="wood-entry">
           <img src="images/chene.jpg" alt="Grain et nuance chaleureuse du chêne massif">
           <div class="wood-body">
             <span class="wood-index">01</span>
@@ -223,7 +217,7 @@
           </div>
         </article>
 
-        <article class="wood-card">
+        <article class="wood-entry">
           <img src="images/noyer.jpg" alt="Nuances brunes profondes et veinage expressif du noyer">
           <div class="wood-body">
             <span class="wood-index">02</span>
@@ -234,7 +228,7 @@
           </div>
         </article>
 
-        <article class="wood-card">
+        <article class="wood-entry">
           <img src="images/frene.jpg" alt="Teinte claire et veinage vivant du frêne">
           <div class="wood-body">
             <span class="wood-index">03</span>
@@ -245,7 +239,7 @@
           </div>
         </article>
 
-        <article class="wood-card">
+        <article class="wood-entry">
           <img src="images/sapin.jpg" alt="Nuance chaude et grain fin du merisier">
           <div class="wood-body">
             <span class="wood-index">04</span>
@@ -267,7 +261,7 @@
 
     <div class="brass-divider" aria-hidden="true"></div>
 
-    <!-- 06 — CONCLUSION (PHOTOGRAPHIE LARGE + TEXTE CENTRÉ) -->
+    <!-- 06 — CONCLUSION -->
     <section class="sec-outro" aria-labelledby="titre-conclusion">
       <figure class="outro-media">
         <img src="images/artisan4.jpg" alt="Détail de réalisation et finition soignée en bois massif">

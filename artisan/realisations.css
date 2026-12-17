@@ -1,0 +1,431 @@
+/* ==========================================================================
+   PAGE « RÉALISATIONS » — CARNET ÉDITORIAL, OUVERT & AÉRÉ
+   ========================================================================== */
+.page-realisations {
+  --ink-body: #D8CFC0;
+  --surface-tint: rgba(200, 169, 110, 0.05);
+}
+
+.page-realisations .atelier-backdrop img {
+  filter: saturate(0.45) contrast(1.04) brightness(0.28);
+}
+
+/* En-tête de navigation */
+.re-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 28px;
+  padding: 15px clamp(20px, 5vw, 56px);
+  background: rgba(20, 16, 13, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--brass-line);
+}
+
+.re-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  letter-spacing: 0.18em;
+  color: var(--cream);
+}
+
+.re-brand img {
+  width: 38px;
+  height: auto;
+  display: block;
+}
+
+.re-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+}
+
+.re-nav a {
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--cream-soft);
+  padding-block: 4px;
+  border-bottom: 1px solid transparent;
+  transition: color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.re-nav a:hover,
+.re-nav a.is-active {
+  color: var(--brass);
+  border-bottom-color: var(--brass);
+}
+
+/* Conteneur principal */
+.re-main {
+  position: relative;
+  z-index: 2;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding: clamp(28px, 4vw, 48px) clamp(20px, 5vw, 48px) clamp(52px, 8vw, 92px);
+}
+
+.re-section {
+  display: block;
+  width: 100%;
+}
+
+.re-rule {
+  width: min(220px, 45vw);
+  height: 1px;
+  margin: clamp(52px, 7.5vw, 92px) auto;
+  background: linear-gradient(90deg, transparent, var(--brass-strong), transparent);
+}
+
+.re-kicker {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--brass);
+  margin-bottom: 10px;
+}
+
+.re-sec-head {
+  max-width: 64ch;
+  margin-bottom: clamp(32px, 4.5vw, 48px);
+}
+
+.re-sec-head h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  line-height: 1.1;
+  color: var(--cream);
+  margin-bottom: 12px;
+}
+
+.re-sublead,
+.re-lead {
+  font-size: 0.96rem;
+  line-height: 1.75;
+  color: var(--ink-body);
+}
+
+/* 01 — Introduction */
+.re-intro {
+  padding-top: clamp(14px, 2.5vw, 28px);
+}
+
+.re-intro-top {
+  max-width: 62ch;
+  margin-bottom: clamp(28px, 4vw, 44px);
+}
+
+.re-intro-top h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.4rem, 4.8vw, 3.8rem);
+  line-height: 1.06;
+  color: var(--cream);
+  margin-bottom: 16px;
+}
+
+.re-hero-media {
+  margin: 0;
+}
+
+.re-hero-media img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 540px;
+  object-fit: cover;
+  border: 1px solid var(--brass-line);
+  filter: contrast(1.04) brightness(0.94);
+}
+
+.re-hero-media figcaption {
+  margin-top: 12px;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--cream-muted);
+  font-style: italic;
+}
+
+/* 02 — Galerie éditoriale (sans boîtes fermées) */
+.re-showcase {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(44px, 6vw, 72px);
+}
+
+.re-duo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(32px, 4.5vw, 52px) clamp(24px, 4vw, 44px);
+  align-items: start;
+}
+
+.re-piece {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.re-piece-media {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--brass-line);
+}
+
+.re-piece-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  filter: contrast(1.04) brightness(0.95);
+  transition: transform 0.6s var(--ease);
+}
+
+.re-piece--feature .re-piece-media img {
+  aspect-ratio: 16 / 9;
+  max-height: 460px;
+}
+
+.re-piece:hover .re-piece-media img {
+  transform: scale(1.018);
+}
+
+.re-piece-body {
+  padding-top: 14px;
+  border-top: 1px solid var(--brass-line);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.re-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brass);
+}
+
+.re-piece-body h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(1.55rem, 2.4vw, 2rem);
+  line-height: 1.15;
+  color: var(--cream);
+}
+
+.re-piece-body p:last-child {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--ink-body);
+  max-width: 58ch;
+}
+
+/* 03 — Le détail du travail */
+.re-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 44px);
+}
+
+.re-detail-item {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.re-detail-item img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--brass-line);
+  filter: contrast(1.04) brightness(0.95);
+}
+
+.re-detail-item figcaption {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--ink-body);
+  padding-top: 10px;
+  border-top: 1px solid var(--brass-line);
+}
+
+.re-detail-item strong {
+  color: var(--brass);
+  font-weight: 500;
+}
+
+/* 04 — Une réalisation racontée */
+.re-recit-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(32px, 5vw, 60px);
+  align-items: start;
+}
+
+.re-recit-header h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2rem, 3.6vw, 2.85rem);
+  line-height: 1.12;
+  color: var(--cream);
+  margin-bottom: 14px;
+}
+
+.re-recit-intro {
+  font-size: 0.94rem;
+  line-height: 1.72;
+  color: var(--ink-body);
+  margin-bottom: 24px;
+}
+
+.re-recit-photo {
+  margin: 0;
+}
+
+.re-recit-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--brass-line);
+  filter: contrast(1.04) brightness(0.95);
+}
+
+.re-recit-photo figcaption {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--cream-muted);
+  font-style: italic;
+}
+
+.re-recit-steps {
+  margin: 0;
+  border-top: 1px solid var(--brass-line);
+}
+
+.re-recit-step {
+  padding: clamp(16px, 2.2vw, 22px) 4px;
+  border-bottom: 1px solid var(--brass-line);
+}
+
+.re-recit-step dt {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--brass);
+  margin-bottom: 6px;
+}
+
+.re-recit-step dd {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--ink-body);
+  max-width: 56ch;
+}
+
+/* 05 — Conclusion et contact */
+.re-outro {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 62ch;
+  margin-inline: auto;
+}
+
+.re-outro h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.1rem, 3.8vw, 3rem);
+  line-height: 1.1;
+  color: var(--cream);
+  margin-bottom: 14px;
+}
+
+.re-outro p {
+  font-size: 0.96rem;
+  line-height: 1.75;
+  color: var(--ink-body);
+}
+
+.re-outro-actions {
+  margin-top: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px 26px;
+}
+
+.re-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 24px;
+  border: 1px solid var(--brass);
+  background: rgba(200, 169, 110, 0.14);
+  color: var(--cream);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  transition: background-color 0.25s var(--ease), color 0.25s var(--ease);
+}
+
+.re-btn-primary:hover {
+  background: var(--brass);
+  color: var(--bg);
+}
+
+.re-btn-link {
+  font-size: 0.85rem;
+  color: var(--brass);
+  border-bottom: 1px solid var(--brass-line);
+  padding-bottom: 3px;
+  transition: color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.re-btn-link:hover {
+  color: var(--cream);
+  border-color: var(--cream);
+}
+
+.re-footer {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 36px;
+}
+
+/* Adaptations écrans intermédiaires et mobiles */
+@media (max-width: 900px) {
+  .re-recit-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .re-duo,
+  .re-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .re-header {
+    position: static;
+  }
+}
