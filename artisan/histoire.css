@@ -1,0 +1,463 @@
+/* ==========================================================================
+   PAGE « HISTOIRE » — RÉCIT HUMAIN, OUVERT & CHALEUREUX
+   ========================================================================== */
+.page-histoire {
+  --ink-body: #D8CFC0;
+  --surface-tint: rgba(200, 169, 110, 0.05);
+}
+
+.page-histoire .atelier-backdrop img {
+  filter: saturate(0.42) contrast(1.04) brightness(0.28);
+}
+
+/* En-tête de navigation */
+.hi-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 28px;
+  padding: 15px clamp(20px, 5vw, 56px);
+  background: rgba(20, 16, 13, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--brass-line);
+}
+
+.hi-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  letter-spacing: 0.18em;
+  color: var(--cream);
+}
+
+.hi-brand img {
+  width: 38px;
+  height: auto;
+  display: block;
+}
+
+.hi-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+}
+
+.hi-nav a {
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--cream-soft);
+  padding-block: 4px;
+  border-bottom: 1px solid transparent;
+  transition: color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.hi-nav a:hover,
+.hi-nav a.is-active {
+  color: var(--brass);
+  border-bottom-color: var(--brass);
+}
+
+/* Conteneur principal */
+.hi-main {
+  position: relative;
+  z-index: 2;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding: clamp(28px, 4vw, 48px) clamp(20px, 5vw, 48px) clamp(52px, 8vw, 92px);
+}
+
+.hi-section {
+  display: block;
+  width: 100%;
+}
+
+.hi-rule {
+  width: min(220px, 45vw);
+  height: 1px;
+  margin: clamp(52px, 7.5vw, 92px) auto;
+  background: linear-gradient(90deg, transparent, var(--brass-strong), transparent);
+}
+
+.hi-kicker {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--brass);
+  margin-bottom: 10px;
+}
+
+.hi-sec-head {
+  max-width: 64ch;
+  margin-bottom: clamp(28px, 4vw, 40px);
+}
+
+.hi-sec-head h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  line-height: 1.1;
+  color: var(--cream);
+  margin-bottom: 12px;
+}
+
+.hi-lead {
+  font-size: 0.96rem;
+  line-height: 1.75;
+  color: var(--ink-body);
+}
+
+/* 01 — Introduction humaine */
+.hi-intro {
+  padding-top: clamp(14px, 2.5vw, 28px);
+}
+
+.hi-intro-copy {
+  max-width: 62ch;
+  margin-bottom: clamp(28px, 4vw, 44px);
+}
+
+.hi-intro-copy h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.4rem, 4.8vw, 3.8rem);
+  line-height: 1.06;
+  color: var(--cream);
+  margin-bottom: 16px;
+}
+
+.hi-hero-photo {
+  margin: 0;
+}
+
+.hi-hero-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 520px;
+  object-fit: cover;
+  border: 1px solid var(--brass-line);
+  filter: contrast(1.04) brightness(0.94);
+}
+
+.hi-hero-photo figcaption {
+  margin-top: 12px;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--cream-muted);
+  font-style: italic;
+}
+
+/* 02 — Les origines : photo à gauche, récit à droite + frise chronologique */
+.hi-split-story {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(28px, 4.5vw, 56px);
+  align-items: center;
+  margin-bottom: clamp(44px, 6vw, 68px);
+}
+
+.hi-story-photo {
+  margin: 0;
+}
+
+.hi-story-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--brass-line);
+  filter: contrast(1.05) brightness(0.92);
+}
+
+.hi-story-photo figcaption {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--cream-muted);
+  font-style: italic;
+}
+
+.hi-story-text h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2rem, 3.6vw, 2.85rem);
+  line-height: 1.12;
+  color: var(--cream);
+  margin-bottom: 16px;
+}
+
+.hi-story-text p {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--ink-body);
+  margin-bottom: 14px;
+  max-width: 58ch;
+}
+
+.hi-chronologie {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 32px);
+  padding-top: 24px;
+  border-top: 1px solid var(--brass-line);
+}
+
+.hi-chrono-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hi-chrono-mark {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--brass);
+  letter-spacing: 0.04em;
+}
+
+.hi-chrono-item h3 {
+  font-family: var(--serif);
+  font-size: 1.28rem;
+  font-weight: 400;
+  color: var(--cream);
+}
+
+.hi-chrono-item p {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--ink-body);
+}
+
+/* 03 — Un atelier, une âme : le bâtiment */
+.hi-lieu-photo {
+  margin: 0 0 28px;
+}
+
+.hi-lieu-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 500px;
+  object-fit: cover;
+  border: 1px solid var(--brass-line);
+  filter: contrast(1.04) brightness(0.93);
+}
+
+.hi-lieu-photo figcaption {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--cream-muted);
+  font-style: italic;
+}
+
+.hi-lieu-prose {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 3.5vw, 44px);
+}
+
+.hi-lieu-prose p {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--ink-body);
+  max-width: 56ch;
+}
+
+/* 04 — Julien et Claire : la transmission */
+.hi-portraits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 44px);
+  margin-bottom: clamp(28px, 4vw, 44px);
+}
+
+.hi-portrait-card {
+  margin: 0;
+}
+
+.hi-portrait-card img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  max-height: 460px;
+  object-fit: cover;
+  object-position: center top;
+  border: 1px solid var(--brass-line);
+  filter: contrast(1.04) brightness(0.95);
+}
+
+.hi-portrait-card figcaption {
+  margin-top: 10px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--brass);
+  font-style: italic;
+}
+
+.hi-commun-photo {
+  margin: 0 0 clamp(28px, 4vw, 40px);
+}
+
+.hi-commun-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 440px;
+  object-fit: cover;
+  border: 1px solid var(--brass-line);
+  filter: contrast(1.04) brightness(0.94);
+}
+
+.hi-commun-photo figcaption {
+  margin-top: 10px;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--cream-muted);
+  font-style: italic;
+}
+
+.hi-duo-copy {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 44px);
+  padding-top: 22px;
+  border-top: 1px solid var(--brass-line);
+  margin-bottom: 24px;
+}
+
+.hi-person-col h3 {
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  font-weight: 400;
+  color: var(--cream);
+  margin-bottom: 8px;
+}
+
+.hi-person-col p {
+  font-size: 0.92rem;
+  line-height: 1.72;
+  color: var(--ink-body);
+}
+
+.hi-complementarite {
+  font-size: 0.94rem;
+  line-height: 1.75;
+  color: var(--cream-soft);
+  max-width: 72ch;
+}
+
+/* 05 — Les valeurs de la maison */
+.hi-piliers {
+  margin: 0 0 clamp(32px, 4.5vw, 48px);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 32px);
+  padding-top: 22px;
+  border-top: 1px solid var(--brass-line);
+}
+
+.hi-pilier dt {
+  font-family: var(--serif);
+  font-size: 1.42rem;
+  font-weight: 400;
+  color: var(--brass);
+  margin-bottom: 6px;
+}
+
+.hi-pilier dd {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--ink-body);
+}
+
+.hi-closing-quote {
+  margin: 0 0 clamp(28px, 4vw, 40px);
+  padding: 20px 26px;
+  border-left: 2px solid var(--brass);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+  line-height: 1.45;
+  color: var(--cream);
+  max-width: 54ch;
+}
+
+.hi-outro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 26px;
+}
+
+.hi-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 24px;
+  border: 1px solid var(--brass);
+  background: rgba(200, 169, 110, 0.14);
+  color: var(--cream);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  transition: background-color 0.25s var(--ease), color 0.25s var(--ease);
+}
+
+.hi-btn-primary:hover {
+  background: var(--brass);
+  color: var(--bg);
+}
+
+.hi-btn-link {
+  font-size: 0.85rem;
+  color: var(--brass);
+  border-bottom: 1px solid var(--brass-line);
+  padding-bottom: 3px;
+  transition: color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.hi-btn-link:hover {
+  color: var(--cream);
+  border-color: var(--cream);
+}
+
+.hi-footer {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 36px;
+}
+
+/* Adaptations écrans intermédiaires et mobiles */
+@media (max-width: 900px) {
+  .hi-split-story {
+    grid-template-columns: 1fr;
+  }
+
+  .hi-chronologie,
+  .hi-piliers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .hi-header {
+    position: static;
+  }
+
+  .hi-lieu-prose,
+  .hi-portraits,
+  .hi-duo-copy,
+  .hi-chronologie,
+  .hi-piliers {
+    grid-template-columns: 1fr;
+  }
+}
