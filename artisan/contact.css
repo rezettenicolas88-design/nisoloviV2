@@ -1,0 +1,531 @@
+/* ==========================================================================
+   PAGE « CONTACT » — ACCUEILLANTE, CLAIRE & DIRECTEMENT ACTIONNABLE
+   ========================================================================== */
+.page-contact {
+  --ink-body: #DFD6C7;
+  --panel-warm: rgba(34, 27, 21, 0.78);
+  --field-bg: rgba(20, 16, 13, 0.72);
+}
+
+.page-contact .atelier-backdrop img {
+  filter: saturate(0.5) contrast(1.03) brightness(0.34);
+}
+
+/* En-tête de navigation */
+.co-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 28px;
+  padding: 15px clamp(20px, 5vw, 56px);
+  background: rgba(20, 16, 13, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--brass-line);
+}
+
+.co-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  letter-spacing: 0.18em;
+  color: var(--cream);
+}
+
+.co-brand img {
+  width: 38px;
+  height: auto;
+  display: block;
+}
+
+.co-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+}
+
+.co-nav a {
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--cream-soft);
+  padding-block: 4px;
+  border-bottom: 1px solid transparent;
+  transition: color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.co-nav a:hover,
+.co-nav a.is-active {
+  color: var(--brass);
+  border-bottom-color: var(--brass);
+}
+
+/* Conteneur principal */
+.co-main {
+  position: relative;
+  z-index: 2;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding: clamp(28px, 4vw, 48px) clamp(20px, 5vw, 48px) clamp(52px, 8vw, 92px);
+}
+
+.co-section {
+  display: block;
+  width: 100%;
+}
+
+.co-rule {
+  width: min(220px, 45vw);
+  height: 1px;
+  margin: clamp(48px, 7vw, 84px) auto;
+  background: linear-gradient(90deg, transparent, var(--brass-strong), transparent);
+}
+
+.co-kicker {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--brass);
+  margin-bottom: 10px;
+}
+
+.co-lead {
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: var(--ink-body);
+}
+
+/* 01 — Introduction */
+.co-intro {
+  padding-top: clamp(14px, 2.5vw, 28px);
+}
+
+.co-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(260px, 0.9fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: center;
+}
+
+.co-intro-copy {
+  max-width: 56ch;
+}
+
+.co-intro-copy h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.4rem, 4.8vw, 3.8rem);
+  line-height: 1.06;
+  color: var(--cream);
+  margin-bottom: 16px;
+}
+
+.co-intro-photo {
+  margin: 0;
+}
+
+.co-intro-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--brass-line);
+  filter: contrast(1.03) brightness(0.96);
+}
+
+.co-intro-photo figcaption {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--cream-muted);
+  font-style: italic;
+}
+
+/* 02 & 03 — Coordonnées à gauche, formulaire principal à droite */
+.co-workspace-grid {
+  display: grid;
+  grid-template-columns: minmax(270px, 0.82fr) minmax(0, 1.18fr);
+  gap: clamp(32px, 4.5vw, 56px);
+  align-items: start;
+}
+
+.co-coords h2,
+.co-form-head h2,
+.co-prepare-copy h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(1.95rem, 3.4vw, 2.75rem);
+  line-height: 1.12;
+  color: var(--cream);
+  margin-bottom: 14px;
+}
+
+.co-lieu-photo {
+  margin: 0 0 24px;
+}
+
+.co-lieu-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--brass-line);
+  filter: contrast(1.03) brightness(0.96);
+}
+
+.co-lieu-photo figcaption {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--cream-muted);
+  font-style: italic;
+}
+
+.co-coords-list {
+  margin: 0;
+  border-top: 1px solid var(--brass-line);
+}
+
+.co-coord-item {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--brass-line);
+}
+
+.co-coord-item dt {
+  font-size: 0.68rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--brass);
+  margin-bottom: 4px;
+}
+
+.co-coord-item dd {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: var(--cream);
+}
+
+.co-coord-item a {
+  color: var(--cream);
+  border-bottom: 1px solid transparent;
+  transition: color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.co-coord-item a:hover {
+  color: var(--brass);
+  border-bottom-color: var(--brass);
+}
+
+.co-demo-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  color: var(--cream-muted);
+  font-style: italic;
+}
+
+/* Panneau formulaire */
+.co-form-panel {
+  padding: clamp(24px, 3.6vw, 38px);
+  background: var(--panel-warm);
+  border: 1px solid var(--brass-line);
+}
+
+.co-form-head {
+  margin-bottom: 24px;
+}
+
+.co-form-head p {
+  font-size: 0.94rem;
+  line-height: 1.7;
+  color: var(--ink-body);
+}
+
+.co-hp {
+  position: absolute;
+  left: -9999px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.co-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.co-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.co-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.co-field label {
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  color: var(--cream);
+}
+
+.co-req {
+  color: var(--brass);
+}
+
+.co-opt {
+  font-size: 0.76rem;
+  color: var(--cream-muted);
+  letter-spacing: 0;
+}
+
+.co-field input[type="text"],
+.co-field input[type="email"],
+.co-field input[type="tel"],
+.co-field select,
+.co-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  background: var(--field-bg);
+  border: 1px solid var(--brass-line);
+  color: var(--cream);
+  font-family: inherit;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  transition: border-color 0.25s var(--ease), background-color 0.25s var(--ease);
+}
+
+.co-field input::placeholder,
+.co-field textarea::placeholder {
+  color: var(--cream-muted);
+  opacity: 0.72;
+}
+
+.co-field input:focus,
+.co-field select:focus,
+.co-field textarea:focus {
+  outline: none;
+  border-color: var(--brass);
+  background: rgba(24, 19, 15, 0.92);
+}
+
+.co-field textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.co-field input[type="file"] {
+  font-size: 0.84rem;
+  color: var(--ink-body);
+  padding-block: 4px;
+}
+
+.co-hint {
+  font-size: 0.78rem;
+  color: var(--cream-muted);
+}
+
+.co-form-actions {
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.co-submit {
+  align-self: flex-start;
+  padding: 13px 28px;
+  border: 1px solid var(--brass);
+  background: rgba(200, 169, 110, 0.18);
+  color: var(--cream);
+  font-family: inherit;
+  font-size: 0.74rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.25s var(--ease), color 0.25s var(--ease);
+}
+
+.co-submit:hover:not(:disabled) {
+  background: var(--brass);
+  color: var(--bg);
+}
+
+.co-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.co-privacy-note {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--cream-muted);
+}
+
+.co-privacy-note a {
+  color: var(--brass);
+  border-bottom: 1px solid var(--brass-line);
+}
+
+.co-status {
+  margin-top: 4px;
+  padding: 14px 16px;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  border-left: 2px solid var(--brass);
+}
+
+.co-status.is-success {
+  background: rgba(200, 169, 110, 0.12);
+  color: var(--cream);
+  border-left-color: var(--brass);
+}
+
+.co-status.is-error {
+  background: rgba(168, 76, 58, 0.16);
+  color: #F4DDD6;
+  border-left-color: #D47A6A;
+}
+
+/* 04 — Préparer son rendez-vous */
+.co-prepare-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.85fr);
+  gap: clamp(28px, 4.5vw, 52px);
+  align-items: center;
+}
+
+.co-prepare-copy p {
+  max-width: 60ch;
+}
+
+.co-prepare-list {
+  list-style: none;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--brass-line);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 60ch;
+}
+
+.co-prepare-list li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--ink-body);
+}
+
+.co-prepare-list li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--brass);
+}
+
+.co-prepare-list strong {
+  color: var(--cream);
+  font-weight: 500;
+}
+
+.co-prepare-photo {
+  margin: 0;
+}
+
+.co-prepare-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--brass-line);
+  filter: contrast(1.03) brightness(0.96);
+}
+
+.co-prepare-photo figcaption {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--cream-muted);
+  font-style: italic;
+}
+
+/* 05 — Une dernière invitation */
+.co-invite {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 64ch;
+  margin-inline: auto;
+}
+
+.co-invite h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.1rem, 3.8vw, 3rem);
+  line-height: 1.12;
+  color: var(--cream);
+}
+
+.co-invite-cta {
+  margin-top: 24px;
+}
+
+.co-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  padding: 13px 26px;
+  border: 1px solid var(--brass);
+  background: rgba(200, 169, 110, 0.16);
+  color: var(--cream);
+  font-size: 0.74rem;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  transition: background-color 0.25s var(--ease), color 0.25s var(--ease);
+}
+
+.co-btn-primary:hover {
+  background: var(--brass);
+  color: var(--bg);
+}
+
+.co-footer {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 36px;
+}
+
+/* Adaptations écrans intermédiaires et mobiles */
+@media (max-width: 900px) {
+  .co-intro-grid,
+  .co-workspace-grid,
+  .co-prepare-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .co-header {
+    position: static;
+  }
+
+  .co-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .co-form-panel {
+    padding: 22px 18px;
+  }
+}

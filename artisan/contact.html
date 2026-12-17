@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contact — Atelier Valmont · Hautes-Vosges</title>
+  <meta name="description" content="Échanger avec l’Atelier Valmont dans le secteur de Remiremont (Vosges) : coordonnées, formulaire de projet, préparation d’un premier rendez-vous et accompagnement sur mesure.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body class="page-contact">
+
+  <!-- FOND PHOTOGRAPHIQUE TAMISÉ -->
+  <div class="atelier-backdrop" aria-hidden="true">
+    <img src="images/atelier.jpg" alt="">
+  </div>
+
+  <!-- EN-TÊTE & NAVIGATION -->
+  <header class="co-header">
+    <a class="co-brand" href="index.html">
+      <img src="images/logo-mark.png" alt="Logo Atelier Valmont" width="42" height="40">
+      <span>ATELIER VALMONT</span>
+    </a>
+
+    <nav class="co-nav" aria-label="Navigation principale">
+      <a href="atelier.html">L’atelier</a>
+      <span class="nav-dot" aria-hidden="true">·</span>
+      <a href="savoir-faire.html">Savoir-faire</a>
+      <span class="nav-dot" aria-hidden="true">·</span>
+      <a href="realisations.html">Réalisations</a>
+      <span class="nav-dot" aria-hidden="true">·</span>
+      <a href="histoire.html">Histoire</a>
+      <span class="nav-dot" aria-hidden="true">·</span>
+      <a class="is-active" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="co-main">
+
+    <!-- PARTIE A — INTRODUCTION -->
+    <section class="co-section co-intro" aria-labelledby="co-titre-intro">
+      <div class="co-intro-grid">
+        <div class="co-intro-copy">
+          <span class="co-kicker">01 — Contact</span>
+          <h1 id="co-titre-intro">Parlons de votre projet.</h1>
+          <p class="co-lead">
+            Une idée, un besoin particulier ou simplement l’envie d’échanger autour d’un ouvrage ? L’atelier Valmont prend le temps de découvrir chaque projet et de vous accompagner dans sa réflexion.
+          </p>
+        </div>
+
+        <figure class="co-intro-photo">
+          <img src="images/contact1.jpg" alt="Établi et lumière douce dans l’atelier Valmont">
+          <figcaption>Un premier échange simple et attentif pour cerner vos usages et l’esprit du lieu.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="co-rule" aria-hidden="true"></div>
+
+    <!-- PARTIES B & C — COORDONNÉES À GAUCHE, FORMULAIRE À DROITE -->
+    <section class="co-section co-workspace" aria-labelledby="co-titre-formulaire">
+      <div class="co-workspace-grid">
+
+        <!-- PARTIE B — COORDONNÉES -->
+        <aside class="co-coords" aria-label="Coordonnées de l’atelier">
+          <span class="co-kicker">Atelier Valmont</span>
+          <h2>Coordonnées de l’atelier</h2>
+
+          <figure class="co-lieu-photo">
+            <img src="images/contact2.jpg" alt="Environnement vosgien dans le secteur de Remiremont">
+            <figcaption>Secteur de Remiremont, au cœur des Hautes-Vosges.</figcaption>
+          </figure>
+
+          <dl class="co-coords-list">
+            <div class="co-coord-item">
+              <dt>Localisation</dt>
+              <dd>Secteur de Remiremont, Vosges.</dd>
+            </div>
+
+            <div class="co-coord-item">
+              <dt>Téléphone</dt>
+              <dd><a href="tel:+33329000000">03 29 00 00 00</a> <span class="co-demo-tag">(numéro de démonstration)</span></dd>
+            </div>
+
+            <div class="co-coord-item">
+              <dt>Courriel</dt>
+              <dd><a href="mailto:contact@atelier-valmont.fr">contact@atelier-valmont.fr</a> <span class="co-demo-tag">(adresse de démonstration)</span></dd>
+            </div>
+
+            <div class="co-coord-item">
+              <dt>Disponibilité</dt>
+              <dd>Sur rendez-vous.</dd>
+            </div>
+          </dl>
+        </aside>
+
+        <!-- PARTIE C — FORMULAIRE DE CONTACT -->
+        <div class="co-form-panel">
+          <header class="co-form-head">
+            <span class="co-kicker">Votre message</span>
+            <h2 id="co-titre-formulaire">Présenter votre demande</h2>
+            <p>
+              Chaque projet commence par un échange. Présentez-nous votre idée, vos envies ou vos contraintes. Nous prendrons le temps d’étudier votre demande afin de vous apporter une première réponse adaptée.
+            </p>
+          </header>
+
+          <!--
+            Pour activer l'envoi réel : remplace TON_ID_FORMSPREE par l'identifiant de ton formulaire Formspree
+            (ex. https://formspree.io/f/xxxxxxxx), ou branche ton endpoint serveur / service d'envoi.
+          -->
+          <form
+            id="valmont-contact-form"
+            class="co-form"
+            action="https://formspree.io/f/TON_ID_FORMSPREE"
+            method="POST"
+            enctype="multipart/form-data"
+            novalidate
+          >
+            <!-- Honeypot anti-spam discret -->
+            <div class="co-hp" aria-hidden="true">
+              <label for="co-company">Ne pas remplir ce champ</label>
+              <input id="co-company" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="co-form-row">
+              <div class="co-field">
+                <label for="co-nom">Nom et prénom <span class="co-req" aria-hidden="true">*</span></label>
+                <input id="co-nom" name="nom_prenom" type="text" required autocomplete="name" placeholder="Ex. Camille Laurent">
+              </div>
+
+              <div class="co-field">
+                <label for="co-email">Adresse e-mail <span class="co-req" aria-hidden="true">*</span></label>
+                <input id="co-email" name="email" type="email" required autocomplete="email" placeholder="camille.laurent@exemple.fr">
+              </div>
+            </div>
+
+            <div class="co-form-row">
+              <div class="co-field">
+                <label for="co-telephone">Téléphone <span class="co-opt">(facultatif)</span></label>
+                <input id="co-telephone" name="telephone" type="tel" autocomplete="tel" placeholder="06 00 00 00 00">
+              </div>
+
+              <div class="co-field">
+                <label for="co-nature">Nature du projet</label>
+                <select id="co-nature" name="nature_projet">
+                  <option value="Mobilier sur mesure">Mobilier sur mesure</option>
+                  <option value="Agencement intérieur">Agencement intérieur</option>
+                  <option value="Rénovation / restauration">Rénovation / restauration</option>
+                  <option value="Ouvrage particulier">Ouvrage particulier</option>
+                  <option value="Autre demande">Autre demande</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="co-field">
+              <label for="co-message">Votre message <span class="co-req" aria-hidden="true">*</span></label>
+              <textarea
+                id="co-message"
+                name="message"
+                rows="6"
+                required
+                placeholder="Décrivez votre besoin, l’espace concerné, vos envies ou vos contraintes..."
+              ></textarea>
+            </div>
+
+            <div class="co-field">
+              <label for="co-fichiers">Pièces jointes <span class="co-opt">(facultatif — photos, croquis ou notes)</span></label>
+              <input id="co-fichiers" name="pieces_jointes" type="file" accept="image/*,.pdf" multiple>
+              <span class="co-hint">Formats acceptés : images ou PDF. Aucune obligation à ce stade.</span>
+            </div>
+
+            <div class="co-form-actions">
+              <button type="submit" class="co-submit">Envoyer ma demande</button>
+              <p class="co-privacy-note">
+                Les informations transmises servent uniquement à répondre à votre demande. Voir notre <a href="politique-confidentialite.html">politique de confidentialité</a>.
+              </p>
+            </div>
+
+            <div id="co-status" class="co-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="co-rule" aria-hidden="true"></div>
+
+    <!-- PARTIE D — PRÉPARER SON RENDEZ-VOUS -->
+    <section class="co-section co-prepare" aria-labelledby="co-titre-prepare">
+      <div class="co-prepare-grid">
+        <div class="co-prepare-copy">
+          <span class="co-kicker">02 — Préparer le premier échange</span>
+          <h2 id="co-titre-prepare">Un projet se dessine ensemble.</h2>
+          <p class="co-lead">
+            Si vous souhaitez préparer notre première discussion, quelques repères simples peuvent aider à cadrer l’échange — sans que cela ne soit une obligation. Même une idée encore floue mérite d’être partagée.
+          </p>
+
+          <ul class="co-prepare-list">
+            <li><strong>Quelques photographies de l’espace concerné :</strong> pour apprécier la lumière, les volumes et les abords.</li>
+            <li><strong>Des dimensions approximatives :</strong> un ordre de grandeur suffit pour situer l’ouvrage.</li>
+            <li><strong>Des inspirations ou exemples :</strong> une ambiance, un meuble aimé ou un détail qui vous attire.</li>
+            <li><strong>Une première idée du résultat souhaité :</strong> l’usage au quotidien, la place dans la pièce ou la sensation recherchée.</li>
+          </ul>
+        </div>
+
+        <figure class="co-prepare-photo">
+          <img src="images/contact3.jpg" alt="Esquisse au crayon et notes sur établi avant fabrication">
+          <figcaption>Croquis, mesures et premières notes posent les bases d’un échange concret.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="co-rule" aria-hidden="true"></div>
+
+    <!-- PARTIE E — UNE DERNIÈRE INVITATION -->
+    <section class="co-section co-invite" aria-labelledby="co-titre-invite">
+      <span class="co-kicker">03 — Prendre contact</span>
+      <h2 id="co-titre-invite">Les belles réalisations commencent souvent par une conversation.</h2>
+      <div class="co-invite-cta">
+        <a class="co-btn-primary" href="#co-nom">Présenter mon projet</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer class="atelier-bottom co-footer">
+    <div class="maison-contact">
+      <a href="tel:+33329000000">03 29 00 00 00</a>
+      <span class="sep" aria-hidden="true">·</span>
+      <a href="mailto:contact@atelier-valmont.fr">contact@atelier-valmont.fr</a>
+      <span class="sep" aria-hidden="true">·</span>
+      <span>Hautes-Vosges</span>
+    </div>
+
+    <div class="maison-legal">
+      <a href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <span class="sep" aria-hidden="true">·</span>
+      <a href="#" target="_blank" rel="noopener noreferrer">Pinterest</a>
+      <span class="sep" aria-hidden="true">·</span>
+      <span>© 2026 Atelier Valmont</span>
+      <span class="sep" aria-hidden="true">·</span>
+      <a href="mentions-legales.html">Mentions légales</a>
+      <span class="sep" aria-hidden="true">·</span>
+      <a href="politique-confidentialite.html">Confidentialité</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const form = document.getElementById('valmont-contact-form');
+      const statusEl = document.getElementById('co-status');
+      const nomInput = document.getElementById('co-nom');
+      if (!form || !statusEl) return;
+
+      const inviteBtn = document.querySelector('.co-invite .co-btn-primary');
+      if (inviteBtn && nomInput) {
+        inviteBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          nomInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          setTimeout(function () {
+            nomInput.focus({ preventScroll: true });
+          }, 350);
+        });
+      }
+
+      function showMessage(type, text) {
+        statusEl.hidden = false;
+        statusEl.className = 'co-status is-' + type;
+        statusEl.textContent = text;
+      }
+
+      form.addEventListener('submit', async function (event) {
+        event.preventDefault();
+
+        const nom = form.nom_prenom.value.trim();
+        const email = form.email.value.trim();
+        const message = form.message.value.trim();
+        const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+        if (!nom) {
+          showMessage('error', 'Merci d’indiquer votre nom et prénom afin que nous sachions à qui répondre.');
+          nomInput.focus();
+          return;
+        }
+
+        if (!emailValid) {
+          showMessage('error', 'Merci de saisir une adresse e-mail valide pour que nous puissions vous recontacter.');
+          form.email.focus();
+          return;
+        }
+
+        if (!message) {
+          showMessage('error', 'Merci d’écrire quelques mots sur votre projet ou votre demande avant l’envoi.');
+          form.message.focus();
+          return;
+        }
+
+        const actionUrl = form.getAttribute('action') || '';
+        if (actionUrl.includes('TON_ID_FORMSPREE')) {
+          showMessage(
+            'error',
+            'Le formulaire est prêt visuellement, mais aucun identifiant d’envoi n’a encore été configuré. Remplacez TON_ID_FORMSPREE dans contact.html pour activer la réception des messages.'
+          );
+          return;
+        }
+
+        const submitBtn = form.querySelector('.co-submit');
+        const originalLabel = submitBtn ? submitBtn.textContent : '';
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Envoi en cours...';
+        }
+
+        try {
+          const formData = new FormData(form);
+          const response = await fetch(actionUrl, {
+            method: 'POST',
+            body: formData,
+            headers: {
+              Accept: 'application/json'
+            }
+          });
+
+          if (response.ok) {
+            form.reset();
+            showMessage(
+              'success',
+              'Votre message a bien été transmis à l’Atelier Valmont. Nous étudions votre demande et reviendrons vers vous dès que possible.'
+            );
+          } else {
+            showMessage(
+              'error',
+              'L’envoi n’a pas pu aboutir pour le moment. Vous pouvez réessayer dans un instant ou écrire directement à contact@atelier-valmont.fr.'
+            );
+          }
+        } catch (err) {
+          showMessage(
+            'error',
+            'Une erreur réseau est survenue lors de l’envoi. Vérifiez votre connexion ou contactez l’atelier par téléphone ou courriel.'
+          );
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalLabel;
+          }
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
