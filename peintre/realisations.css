@@ -1,0 +1,854 @@
+/* ==========================================================================
+   PIGMENT — realisations.css (Indépendant)
+   Palette Candy Pop : Rose bonbon, Jaune acidulé, Violet pop, Crème, Prune
+   ========================================================================== */
+
+:root {
+  --c-pink: #FF4F87;
+  --c-yellow: #FFD52A;
+  --c-violet: #773FEA;
+  --c-peach: #FF713D;
+  --c-mint: #39D6B0;
+  --c-cream: #FFF5E7;
+  --c-prune: #29232A;
+  --c-charcoal: #15171D;
+
+  --font-display: 'Syne', system-ui, sans-serif;
+  --font-body: 'Space Grotesk', system-ui, sans-serif;
+
+  --container: 1220px;
+  --transition: 0.25s ease;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--c-cream);
+  color: var(--c-prune);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: min(var(--container), 92%);
+  margin-inline: auto;
+}
+
+/* ==========================================================================
+   HEADER & NAVIGATION
+   ========================================================================== */
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background-color: rgba(21, 23, 29, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 3px solid var(--c-pink);
+  color: var(--c-cream);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.08em;
+}
+
+.brand-mark {
+  width: 16px;
+  height: 16px;
+  background: conic-gradient(
+    var(--c-pink) 0 90deg,
+    var(--c-yellow) 90deg 180deg,
+    var(--c-mint) 180deg 270deg,
+    var(--c-violet) 270deg 360deg
+  );
+}
+
+.site-nav ul {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.site-nav a {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #C9CCD8;
+  transition: color var(--transition);
+}
+
+.site-nav a:hover,
+.site-nav a.is-active {
+  color: var(--c-yellow);
+}
+
+.site-nav .nav-cta {
+  padding: 0.55rem 1.15rem;
+  background-color: var(--c-mint);
+  color: var(--c-charcoal);
+  font-weight: 700;
+}
+
+.site-nav .nav-cta:hover {
+  background-color: var(--c-yellow);
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background-color: var(--c-cream);
+}
+
+/* ==========================================================================
+   BOUTONS & BADGES
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.95rem 1.65rem;
+  border: 2px solid var(--c-prune);
+  transition: transform var(--transition), background-color var(--transition), color var(--transition);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-yellow {
+  background-color: var(--c-yellow);
+  color: var(--c-prune);
+  box-shadow: 6px 6px 0 var(--c-prune);
+}
+
+.btn-yellow:hover {
+  background-color: var(--c-cream);
+}
+
+.btn-prune {
+  background-color: var(--c-prune);
+  color: var(--c-cream);
+  padding: 1.1rem 2rem;
+  font-size: 1rem;
+  box-shadow: 6px 6px 0 var(--c-yellow);
+}
+
+.btn-prune:hover {
+  background-color: var(--c-cream);
+  color: var(--c-prune);
+}
+
+.r-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  padding: 0.28rem 0.75rem;
+  background-color: var(--c-cream);
+  color: var(--c-prune);
+  border: 2px solid var(--c-prune);
+  margin-bottom: 1rem;
+}
+
+.badge-yellow { background-color: var(--c-yellow); color: var(--c-prune); }
+.badge-violet { background-color: var(--c-violet); color: var(--c-cream); }
+
+/* ==========================================================================
+   SECTION 01 — HERO (Rose bonbon)
+   ========================================================================== */
+
+.r-hero {
+  background-color: var(--c-pink);
+  color: var(--c-prune);
+  padding: 132px 0 5.5rem;
+  border-bottom: 3px solid var(--c-prune);
+}
+
+.r-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.r-kicker {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  margin-bottom: 0.75rem;
+}
+
+.r-hero-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.6rem, 5.8vw, 4.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.15rem;
+  animation: fadeUp 0.55s ease forwards;
+}
+
+.r-hero-desc {
+  font-size: 1.08rem;
+  max-width: 520px;
+  font-weight: 500;
+  margin-bottom: 2rem;
+}
+
+.r-hero-media {
+  position: relative;
+}
+
+.hero-shape-yellow {
+  position: absolute;
+  inset: -16px -16px 16px 16px;
+  background-color: var(--c-yellow);
+  border: 3px solid var(--c-prune);
+  z-index: 0;
+}
+
+.r-hero-media img {
+  position: relative;
+  z-index: 1;
+  aspect-ratio: 4 / 5;
+  border: 3px solid var(--c-prune);
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   SECTIONS COMMUNES
+   ========================================================================== */
+
+.r-section {
+  padding: clamp(4.5rem, 8vw, 7rem) 0;
+  border-bottom: 3px solid var(--c-prune);
+}
+
+.sec-cream { background-color: var(--c-cream); color: var(--c-prune); }
+.sec-prune { background-color: var(--c-prune); color: var(--c-cream); }
+.sec-yellow { background-color: var(--c-yellow); color: var(--c-prune); }
+
+/* ==========================================================================
+   SECTION 02 — GALERIE ÉDITORIALE (4 univers)
+   ========================================================================== */
+
+.universe-block + .universe-block {
+  margin-top: clamp(4.5rem, 7vw, 6.5rem);
+}
+
+.universe-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  max-width: 720px;
+  margin-bottom: 2.25rem;
+}
+
+.u-num {
+  flex-shrink: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.2rem;
+  padding: 0.4rem 0.7rem;
+  background-color: var(--c-yellow);
+  color: var(--c-prune);
+  border: 2px solid var(--c-prune);
+}
+
+.u-pink { background-color: var(--c-pink); }
+.u-violet { background-color: var(--c-violet); color: var(--c-cream); }
+.u-mint { background-color: var(--c-mint); }
+
+.universe-head h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+  line-height: 1.08;
+  margin-bottom: 0.4rem;
+}
+
+.universe-head p {
+  color: #4A424D;
+  font-size: 1rem;
+}
+
+/* Cartes photo façon affiche */
+.gal-card {
+  position: relative;
+  overflow: hidden;
+  border: 3px solid var(--c-prune);
+  box-shadow: 9px 9px 0 var(--c-yellow);
+  cursor: pointer;
+  background-color: var(--c-prune);
+}
+
+.gal-card:focus-visible {
+  outline: 4px solid var(--c-violet);
+  outline-offset: 4px;
+}
+
+.gal-card img {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.35s ease;
+}
+
+.gal-card:hover img {
+  transform: scale(1.04);
+}
+
+.gal-card figcaption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 1rem 1.1rem;
+  background: linear-gradient(transparent, rgba(21, 23, 29, 0.9));
+  color: var(--c-cream);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.gal-card:hover figcaption,
+.gal-card:focus-visible figcaption {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gal-card figcaption span {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.gal-card figcaption small {
+  font-size: 0.78rem;
+  color: var(--c-yellow);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* Composition A : 1 grande + 2 secondaires */
+.comp-a {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 1.75rem;
+}
+
+.comp-a.comp-flip {
+  grid-template-columns: 1fr 1.45fr;
+}
+
+.comp-a.comp-flip .is-large {
+  order: 2;
+}
+
+.comp-a .is-large {
+  aspect-ratio: 4 / 3;
+}
+
+.comp-a-side {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.comp-a-side .gal-card {
+  aspect-ratio: 16 / 10;
+  box-shadow: 7px 7px 0 var(--c-pink);
+}
+
+/* Composition B : 3 asymétriques */
+.comp-b {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 1fr;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+.comp-b .gal-card {
+  aspect-ratio: 4 / 3;
+  box-shadow: 8px 8px 0 var(--c-violet);
+}
+
+.comp-b .is-tall {
+  aspect-ratio: 3 / 4;
+  box-shadow: 10px 10px 0 var(--c-pink);
+}
+
+/* Composition Duo */
+.comp-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.comp-duo .gal-card {
+  aspect-ratio: 16 / 10;
+  box-shadow: 9px 9px 0 var(--c-mint);
+}
+
+/* ==========================================================================
+   SECTION 03 — FOCUS PROJETS (Prune sombre)
+   ========================================================================== */
+
+.sec-head-light {
+  max-width: 720px;
+  margin-bottom: 3rem;
+}
+
+.sec-head-light h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.06;
+  margin-bottom: 0.75rem;
+}
+
+.demo-note {
+  color: #D4CFD6;
+  font-size: 0.95rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.project-card {
+  background-color: var(--c-cream);
+  color: var(--c-prune);
+  border: 3px solid var(--c-charcoal);
+  display: flex;
+  flex-direction: column;
+}
+
+.p-pink { box-shadow: 8px 8px 0 var(--c-pink); }
+.p-mint { box-shadow: 8px 8px 0 var(--c-mint); }
+.p-yellow { box-shadow: 8px 8px 0 var(--c-yellow); }
+
+.project-img img {
+  aspect-ratio: 16 / 10;
+  border-bottom: 3px solid var(--c-prune);
+}
+
+.project-body {
+  padding: 1.5rem 1.5rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.proj-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--c-violet);
+}
+
+.proj-demo {
+  font-size: 0.78rem;
+  font-style: italic;
+  color: #5E5561;
+}
+
+.project-body h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.32rem;
+  line-height: 1.15;
+}
+
+.project-body p {
+  font-size: 0.95rem;
+}
+
+.proj-meta {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 2px dashed rgba(41, 35, 42, 0.2);
+  font-weight: 700;
+  font-size: 0.84rem !important;
+}
+
+/* ==========================================================================
+   SECTION 04 — CRÉATIVITÉ (Jaune acidulé)
+   ========================================================================== */
+
+.creative-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.creative-content h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.1rem, 4.4vw, 3.3rem);
+  line-height: 1.02;
+  margin-bottom: 1.15rem;
+}
+
+.creative-content p {
+  font-size: 1.06rem;
+  font-weight: 500;
+  margin-bottom: 0.95rem;
+}
+
+.creative-poster {
+  position: relative;
+  padding: 1.5rem;
+}
+
+.poster-shape {
+  position: absolute;
+  z-index: 0;
+  border: 3px solid var(--c-prune);
+}
+
+.shape-pink {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background-color: var(--c-pink);
+  top: 0;
+  left: 0;
+}
+
+.shape-violet {
+  width: 150px;
+  height: 70px;
+  background-color: var(--c-violet);
+  bottom: 0;
+  right: 0;
+}
+
+.poster-main {
+  position: relative;
+  z-index: 1;
+  aspect-ratio: 4 / 3;
+  border: 3px solid var(--c-prune);
+  box-shadow: 10px 10px 0 var(--c-prune);
+}
+
+.poster-mini {
+  position: absolute;
+  z-index: 2;
+  width: 34%;
+  aspect-ratio: 4 / 3;
+  border: 3px solid var(--c-prune);
+}
+
+.mini-1 {
+  bottom: -10px;
+  left: 12px;
+  box-shadow: 5px 5px 0 var(--c-pink);
+}
+
+.mini-2 {
+  top: -6px;
+  right: 12px;
+  box-shadow: 5px 5px 0 var(--c-mint);
+}
+
+/* ==========================================================================
+   SECTION 05 — APPEL À CONTACT
+   ========================================================================== */
+
+.cta-band {
+  background: linear-gradient(110deg, var(--c-pink) 0%, var(--c-peach) 100%);
+  color: var(--c-prune);
+  padding: clamp(4rem, 7vw, 6rem) 0;
+}
+
+.cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.cta-kicker {
+  display: inline-block;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.85rem;
+  background-color: var(--c-cream);
+  border: 2px solid var(--c-prune);
+  padding: 0.2rem 0.65rem;
+  margin-bottom: 0.75rem;
+}
+
+.cta-text h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.1rem, 4.8vw, 3.5rem);
+  line-height: 1.02;
+  margin-bottom: 0.6rem;
+}
+
+.cta-text p {
+  font-size: 1.08rem;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   PIED DE PAGE
+   ========================================================================== */
+
+.site-footer {
+  background-color: var(--c-charcoal);
+  color: var(--c-cream);
+  border-top: 4px solid var(--c-yellow);
+  padding: 4rem 0 2rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr 1.1fr 0.9fr;
+  gap: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(255, 245, 231, 0.14);
+}
+
+.footer-brand p,
+.footer-note {
+  color: #C9CCD8;
+  margin-top: 0.65rem;
+  font-size: 0.94rem;
+}
+
+.site-footer h3 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  margin-bottom: 0.9rem;
+  color: var(--c-mint);
+}
+
+.footer-links li,
+.footer-social li {
+  margin-bottom: 0.45rem;
+}
+
+.footer-links a,
+.footer-contact a,
+.footer-social a {
+  color: #C9CCD8;
+  font-size: 0.94rem;
+  transition: color var(--transition);
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: var(--c-yellow);
+}
+
+.footer-social a:hover {
+  color: var(--c-pink);
+}
+
+.footer-contact p {
+  margin-bottom: 0.4rem;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 1.75rem;
+  font-size: 0.85rem;
+  color: #C9CCD8;
+}
+
+.footer-legal {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-legal a:hover {
+  color: var(--c-pink);
+}
+
+/* ==========================================================================
+   LIGHTBOX
+   ========================================================================== */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background-color: rgba(21, 23, 29, 0.94);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lb-figure {
+  max-width: min(920px, 86vw);
+  text-align: center;
+}
+
+.lb-figure img {
+  max-height: 76vh;
+  width: auto;
+  max-width: 100%;
+  margin-inline: auto;
+  border: 3px solid var(--c-yellow);
+}
+
+.lb-figure figcaption {
+  margin-top: 1rem;
+  color: var(--c-cream);
+  font-weight: 600;
+}
+
+.lb-close,
+.lb-nav {
+  position: absolute;
+  background-color: var(--c-yellow);
+  color: var(--c-prune);
+  border: 2px solid var(--c-prune);
+  font-weight: 800;
+  font-size: 1.2rem;
+  width: 46px;
+  height: 46px;
+  cursor: pointer;
+}
+
+.lb-close { top: 20px; right: 20px; }
+.lb-prev { left: 20px; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 20px; top: 50%; transform: translateY(-50%); }
+
+/* ==========================================================================
+   RESPONSIVE
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  .r-hero-grid,
+  .comp-a,
+  .comp-a.comp-flip,
+  .comp-b,
+  .comp-duo,
+  .projects-grid,
+  .creative-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .comp-a.comp-flip .is-large {
+    order: 0;
+  }
+
+  .poster-mini {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .site-nav {
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background-color: var(--c-charcoal);
+    border-bottom: 3px solid var(--c-pink);
+    padding: 1.5rem 4%;
+    display: none;
+  }
+
+  .site-nav.is-open {
+    display: block;
+  }
+
+  .site-nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.15rem;
+  }
+
+  .lb-prev { left: 10px; }
+  .lb-next { right: 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .r-hero-title, .btn, .gal-card img, .gal-card figcaption {
+    animation: none;
+    transition: none;
+  }
+}
