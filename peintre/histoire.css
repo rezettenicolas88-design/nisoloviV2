@@ -1,0 +1,602 @@
+/* ==========================================================================
+   PIGMENT — histoire.css (Indépendant)
+   Page « À propos » : ton éditorial, humain et lumineux
+   ========================================================================== */
+
+:root {
+  --c-pink: #FF4F87;
+  --c-yellow: #FFD52A;
+  --c-violet: #773FEA;
+  --c-peach: #FF713D;
+  --c-mint: #39D6B0;
+  --c-cream: #FFF5E7;
+  --c-prune: #29232A;
+  --c-charcoal: #15171D;
+
+  --font-display: 'Syne', system-ui, sans-serif;
+  --font-body: 'Space Grotesk', system-ui, sans-serif;
+
+  --container: 1220px;
+  --transition: 0.25s ease;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--c-cream);
+  color: var(--c-prune);
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: min(var(--container), 92%);
+  margin-inline: auto;
+}
+
+/* ==========================================================================
+   HEADER & NAVIGATION
+   ========================================================================== */
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background-color: rgba(21, 23, 29, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 3px solid var(--c-pink);
+  color: var(--c-cream);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.08em;
+}
+
+.brand-mark {
+  width: 16px;
+  height: 16px;
+  background: conic-gradient(
+    var(--c-pink) 0 90deg,
+    var(--c-yellow) 90deg 180deg,
+    var(--c-mint) 180deg 270deg,
+    var(--c-violet) 270deg 360deg
+  );
+}
+
+.site-nav ul {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.site-nav a {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #C9CCD8;
+  transition: color var(--transition);
+}
+
+.site-nav a:hover,
+.site-nav a.is-active {
+  color: var(--c-yellow);
+}
+
+.site-nav .nav-cta {
+  padding: 0.55rem 1.15rem;
+  background-color: var(--c-mint);
+  color: var(--c-charcoal);
+  font-weight: 700;
+}
+
+.site-nav .nav-cta:hover {
+  background-color: var(--c-yellow);
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background-color: var(--c-cream);
+}
+
+/* ==========================================================================
+   BADGES & BOUTONS
+   ========================================================================== */
+
+.tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  padding: 0.28rem 0.75rem;
+  border: 2px solid var(--c-prune);
+  margin-bottom: 1rem;
+}
+
+.tag-mint { background-color: var(--c-mint); color: var(--c-prune); }
+.tag-yellow { background-color: var(--c-yellow); color: var(--c-prune); }
+.tag-prune { background-color: var(--c-prune); color: var(--c-cream); }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 1.05rem 1.9rem;
+  border: 2px solid var(--c-prune);
+  transition: transform var(--transition), background-color var(--transition), color var(--transition);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-prune {
+  background-color: var(--c-prune);
+  color: var(--c-cream);
+  box-shadow: 6px 6px 0 var(--c-yellow);
+}
+
+.btn-prune:hover {
+  background-color: var(--c-cream);
+  color: var(--c-prune);
+}
+
+/* ==========================================================================
+   SECTION 01 — HERO (Présentation)
+   ========================================================================== */
+
+.a-hero {
+  background-color: var(--c-cream);
+  padding: 132px 0 5.5rem;
+  border-bottom: 3px solid var(--c-prune);
+}
+
+.a-hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(2.5rem, 6vw, 5rem);
+  align-items: center;
+}
+
+.a-kicker {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--c-violet);
+  margin-bottom: 0.85rem;
+}
+
+.a-hero-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.5rem, 5.2vw, 4.1rem);
+  line-height: 1.03;
+  letter-spacing: -0.025em;
+  margin-bottom: 1.25rem;
+  animation: fadeIn 0.55s ease forwards;
+}
+
+.hl-pink {
+  color: var(--c-pink);
+}
+
+.a-lead {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--c-prune);
+  margin-bottom: 0.9rem;
+}
+
+.a-body {
+  font-size: 1.04rem;
+  color: #463E48;
+  max-width: 560px;
+  margin-bottom: 1.2rem;
+}
+
+.a-hand-note {
+  font-family: 'Caveat', cursive;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--c-violet);
+}
+
+.a-hero-media {
+  position: relative;
+}
+
+.a-hero-media img {
+  position: relative;
+  z-index: 2;
+  aspect-ratio: 4 / 5;
+  border: 3px solid var(--c-prune);
+  box-shadow: 12px 12px 0 var(--c-pink);
+}
+
+.blob {
+  position: absolute;
+  z-index: 1;
+}
+
+.blob-mint {
+  width: 145px;
+  height: 145px;
+  background-color: var(--c-mint);
+  border-radius: 50%;
+  top: -22px;
+  left: -26px;
+}
+
+.blob-yellow {
+  width: 110px;
+  height: 46px;
+  background-color: var(--c-yellow);
+  border: 2px solid var(--c-prune);
+  bottom: -16px;
+  right: 26px;
+  z-index: 3;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   SECTIONS COMMUNES
+   ========================================================================== */
+
+.a-section {
+  padding: clamp(4.5rem, 8vw, 6.8rem) 0;
+  border-bottom: 3px solid var(--c-prune);
+}
+
+.sec-cream { background-color: var(--c-cream); color: var(--c-prune); }
+.sec-violet { background-color: var(--c-violet); color: var(--c-cream); }
+.sec-mint { background-color: var(--c-mint); color: var(--c-prune); }
+
+/* ==========================================================================
+   SECTION 02 — HISTOIRE
+   ========================================================================== */
+
+.story-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: clamp(2.5rem, 6vw, 4.5rem);
+  align-items: center;
+}
+
+.story-media img {
+  aspect-ratio: 4 / 3;
+  border: 3px solid var(--c-prune);
+  box-shadow: -12px 12px 0 var(--c-yellow);
+}
+
+.story-content h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+  line-height: 1.08;
+  margin-bottom: 1.15rem;
+}
+
+.story-content p {
+  font-size: 1.05rem;
+  color: #463E48;
+  margin-bottom: 1rem;
+}
+
+/* ==========================================================================
+   SECTION 03 — VISION DU MÉTIER
+   ========================================================================== */
+
+.vision-head {
+  margin-bottom: 2.75rem;
+}
+
+.vision-head h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.05;
+}
+
+.vision-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.vision-card {
+  background-color: var(--c-cream);
+  color: var(--c-prune);
+  border: 3px solid var(--c-prune);
+  padding: 2rem;
+  transition: transform var(--transition);
+}
+
+.vision-card:hover {
+  transform: translateY(-4px);
+}
+
+.v-pink { box-shadow: 8px 8px 0 var(--c-pink); }
+.v-yellow { box-shadow: 8px 8px 0 var(--c-yellow); }
+.v-mint { box-shadow: 8px 8px 0 var(--c-mint); }
+
+.v-num {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.7rem;
+  color: var(--c-violet);
+  margin-bottom: 0.75rem;
+}
+
+.vision-card h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.38rem;
+  line-height: 1.15;
+  margin-bottom: 0.65rem;
+}
+
+.vision-card p {
+  font-size: 0.98rem;
+  color: #3E3640;
+}
+
+/* ==========================================================================
+   SECTION 04 — UN ARTISAN, PAS UNE USINE
+   ========================================================================== */
+
+.aside-box {
+  max-width: 780px;
+  text-align: center;
+}
+
+.aside-box h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2rem, 4.2vw, 3.1rem);
+  line-height: 1.06;
+  margin-bottom: 1.25rem;
+}
+
+.aside-lead {
+  font-size: 1.16rem;
+  font-weight: 600;
+  margin-bottom: 0.9rem;
+}
+
+.aside-box p {
+  font-size: 1.04rem;
+}
+
+/* ==========================================================================
+   SECTION 05 — APPEL À CONTACT
+   ========================================================================== */
+
+.cta-band {
+  background: linear-gradient(110deg, var(--c-pink) 0%, var(--c-peach) 100%);
+  color: var(--c-prune);
+  padding: clamp(4rem, 7vw, 6rem) 0;
+}
+
+.cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.cta-kicker {
+  display: inline-block;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.82rem;
+  background-color: var(--c-cream);
+  border: 2px solid var(--c-prune);
+  padding: 0.22rem 0.65rem;
+  margin-bottom: 0.75rem;
+}
+
+.cta-text h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.9rem, 4.2vw, 3.1rem);
+  line-height: 1.06;
+  max-width: 640px;
+}
+
+/* ==========================================================================
+   PIED DE PAGE
+   ========================================================================== */
+
+.site-footer {
+  background-color: var(--c-charcoal);
+  color: var(--c-cream);
+  border-top: 4px solid var(--c-yellow);
+  padding: 4rem 0 2rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr 1.1fr 0.9fr;
+  gap: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(255, 245, 231, 0.14);
+}
+
+.footer-brand p,
+.footer-note {
+  color: #C9CCD8;
+  margin-top: 0.65rem;
+  font-size: 0.94rem;
+}
+
+.site-footer h3 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  margin-bottom: 0.9rem;
+  color: var(--c-mint);
+}
+
+.footer-links li,
+.footer-social li {
+  margin-bottom: 0.45rem;
+}
+
+.footer-links a,
+.footer-contact a,
+.footer-social a {
+  color: #C9CCD8;
+  font-size: 0.94rem;
+  transition: color var(--transition);
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: var(--c-yellow);
+}
+
+.footer-social a:hover {
+  color: var(--c-pink);
+}
+
+.footer-contact p {
+  margin-bottom: 0.4rem;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 1.75rem;
+  font-size: 0.85rem;
+  color: #C9CCD8;
+}
+
+.footer-legal {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-legal a:hover {
+  color: var(--c-pink);
+}
+
+/* ==========================================================================
+   RESPONSIVE
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  .a-hero-grid,
+  .story-grid,
+  .vision-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .blob-mint {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .site-nav {
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background-color: var(--c-charcoal);
+    border-bottom: 3px solid var(--c-pink);
+    padding: 1.5rem 4%;
+    display: none;
+  }
+
+  .site-nav.is-open {
+    display: block;
+  }
+
+  .site-nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.15rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .a-hero-title,
+  .btn,
+  .vision-card {
+    animation: none;
+    transition: none;
+  }
+}
