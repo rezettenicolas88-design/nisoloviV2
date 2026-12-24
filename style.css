@@ -2197,3 +2197,29 @@ button {
     max-height: 86px !important;
   }
 }
+
+/* ==========================================================================
+   LIGNE CLIQUABLE DÉMO (PIGMENT)
+   ========================================================================== */
+.editorial-service__link:not(.editorial-service__link--static) {
+  cursor: pointer;
+}
+
+.editorial-service__link:not(.editorial-service__link--static):hover .editorial-service__num {
+  opacity: .75;
+  color: var(--acid);
+  transform: translateX(4px);
+}
+
+.editorial-service__link:not(.editorial-service__link--static):hover .editorial-service__title {
+  color: var(--acid);
+}
+
+.editorial-service__link:not(.editorial-service__link--static):hover .screen-slot {
+  border-color: var(--acid);
+  background: rgba(183, 203, 99, .14);
+}
+
+.editorial-service__link:not(.editorial-service__link--static):hover .screen-slot span {
+  color: var(--acid);
+}
