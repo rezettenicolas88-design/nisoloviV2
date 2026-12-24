@@ -945,3 +945,19 @@ ul {
     transform: none !important;
   }
 }
+
+@media (max-width: 680px) {
+  .creation-spotlight,
+  .creation-spotlight__hero,
+  .creation-spotlight__body,
+  .creation-spotlight__media {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .creation-spotlight__title,
+  .section-title {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}
