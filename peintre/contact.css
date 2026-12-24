@@ -1,0 +1,678 @@
+/* ==========================================================================
+   PIGMENT — contact.css (Indépendant)
+   Palette Candy Pop : Crème vanillée + Prune sombre + accents francs
+   ========================================================================== */
+
+:root {
+  --c-pink: #FF4F87;
+  --c-yellow: #FFD52A;
+  --c-violet: #773FEA;
+  --c-peach: #FF713D;
+  --c-mint: #39D6B0;
+  --c-cream: #FFF5E7;
+  --c-prune: #29232A;
+  --c-charcoal: #15171D;
+
+  --font-display: 'Syne', system-ui, sans-serif;
+  --font-body: 'Space Grotesk', system-ui, sans-serif;
+
+  --container: 1220px;
+  --transition: 0.25s ease;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--c-cream);
+  color: var(--c-prune);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: min(var(--container), 92%);
+  margin-inline: auto;
+}
+
+:focus-visible {
+  outline: 3px solid var(--c-violet);
+  outline-offset: 3px;
+}
+
+/* ==========================================================================
+   HEADER & NAVIGATION
+   ========================================================================== */
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background-color: rgba(21, 23, 29, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 3px solid var(--c-pink);
+  color: var(--c-cream);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.08em;
+}
+
+.brand-mark {
+  width: 16px;
+  height: 16px;
+  background: conic-gradient(
+    var(--c-pink) 0 90deg,
+    var(--c-yellow) 90deg 180deg,
+    var(--c-mint) 180deg 270deg,
+    var(--c-violet) 270deg 360deg
+  );
+}
+
+.site-nav ul {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.site-nav a {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #C9CCD8;
+  transition: color var(--transition);
+}
+
+.site-nav a:hover,
+.site-nav a.is-active {
+  color: var(--c-yellow);
+}
+
+.site-nav .nav-cta {
+  padding: 0.55rem 1.15rem;
+  background-color: var(--c-mint);
+  color: var(--c-charcoal);
+  font-weight: 700;
+}
+
+.site-nav .nav-cta:hover,
+.site-nav .nav-cta.is-active {
+  background-color: var(--c-yellow);
+  color: var(--c-charcoal);
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background-color: var(--c-cream);
+}
+
+/* ==========================================================================
+   BOUTONS & BADGES
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.98rem;
+  padding: 1rem 1.75rem;
+  border: 2px solid var(--c-prune);
+  cursor: pointer;
+  transition: transform var(--transition), background-color var(--transition), color var(--transition);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-yellow {
+  background-color: var(--c-yellow);
+  color: var(--c-prune);
+  box-shadow: 5px 5px 0 var(--c-prune);
+}
+
+.btn-yellow:hover {
+  background-color: var(--c-mint);
+}
+
+.btn-prune {
+  background-color: var(--c-prune);
+  color: var(--c-cream);
+  padding: 1.05rem 1.9rem;
+  box-shadow: 6px 6px 0 var(--c-yellow);
+}
+
+.btn-prune:hover {
+  background-color: var(--c-cream);
+  color: var(--c-prune);
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  padding: 0.28rem 0.75rem;
+  border: 2px solid var(--c-prune);
+  margin-bottom: 0.9rem;
+}
+
+.tag-yellow { background-color: var(--c-yellow); color: var(--c-prune); }
+.tag-mint { background-color: var(--c-mint); color: var(--c-prune); }
+
+/* ==========================================================================
+   SECTION 01 — ACCROCHE
+   ========================================================================== */
+
+.c-hero {
+  background-color: var(--c-cream);
+  padding: 132px 0 4.5rem;
+  border-bottom: 3px solid var(--c-prune);
+}
+
+.c-hero-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.c-kicker {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--c-violet);
+  margin-bottom: 0.75rem;
+}
+
+.c-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.6rem, 5.5vw, 4.4rem);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.15rem;
+}
+
+.hl-pink {
+  color: var(--c-pink);
+}
+
+.c-lead {
+  font-size: 1.08rem;
+  color: #463E48;
+  max-width: 600px;
+}
+
+.swatch-card {
+  background-color: #FFFFFF;
+  border: 3px solid var(--c-prune);
+  box-shadow: 10px 10px 0 var(--c-pink);
+  padding: 1.5rem;
+}
+
+.swatch-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-bottom: 0.9rem;
+}
+
+.swatch-bars {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+.swatch-bars i {
+  display: block;
+  height: 54px;
+  background-color: var(--sw);
+  border: 2px solid var(--c-prune);
+}
+
+.swatch-note {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #463E48;
+}
+
+/* ==========================================================================
+   SECTION 02 & 03 — COORDONNÉES + FORMULAIRE
+   ========================================================================== */
+
+.c-section {
+  padding: clamp(4.2rem, 7vw, 6.2rem) 0;
+  border-bottom: 3px solid var(--c-prune);
+}
+
+.sec-cream { background-color: var(--c-cream); }
+.sec-violet { background-color: var(--c-violet); color: var(--c-cream); }
+
+.c-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(2rem, 4.5vw, 3.5rem);
+  align-items: start;
+}
+
+.coord-panel h2,
+.form-panel h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  line-height: 1.08;
+  margin-bottom: 1.5rem;
+}
+
+.coord-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.coord-item {
+  background-color: #FFFFFF;
+  border: 3px solid var(--c-prune);
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.c-pink { box-shadow: 6px 6px 0 var(--c-pink); }
+.c-mint { box-shadow: 6px 6px 0 var(--c-mint); }
+.c-violet { box-shadow: 6px 6px 0 var(--c-violet); }
+
+.coord-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #5A515D;
+}
+
+.coord-value {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+a.coord-value:hover {
+  color: var(--c-pink);
+}
+
+.coord-item small {
+  font-size: 0.85rem;
+  color: #5A515D;
+}
+
+.coord-map-link {
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--c-violet);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.form-panel {
+  background-color: #FFFFFF;
+  border: 3px solid var(--c-prune);
+  box-shadow: 12px 12px 0 var(--c-yellow);
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.pigment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.field label {
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.opt {
+  font-weight: 400;
+  color: #5A515D;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 0.98rem;
+  color: var(--c-prune);
+  background-color: var(--c-cream);
+  border: 2px solid var(--c-prune);
+  padding: 0.8rem 0.95rem;
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--c-violet);
+  background-color: #FFFFFF;
+}
+
+.rgpd-note {
+  font-size: 0.86rem;
+  color: #463E48;
+}
+
+.rgpd-note a {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.form-feedback {
+  padding: 1rem 1.15rem;
+  border: 2px solid var(--c-prune);
+  font-size: 0.94rem;
+  font-weight: 500;
+}
+
+.form-feedback.is-demo {
+  background-color: var(--c-yellow);
+}
+
+.form-feedback.is-success {
+  background-color: var(--c-mint);
+}
+
+.form-feedback.is-error {
+  background-color: var(--c-pink);
+  color: var(--c-prune);
+}
+
+.form-feedback a {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   SECTION 04 — TOUCHE HUMAINE
+   ========================================================================== */
+
+.human-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.human-copy h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+  line-height: 1.08;
+  margin-bottom: 1rem;
+}
+
+.human-copy p {
+  font-size: 1.06rem;
+  color: rgba(255, 245, 231, 0.92);
+  max-width: 540px;
+}
+
+.human-media img {
+  aspect-ratio: 4 / 3;
+  border: 3px solid var(--c-prune);
+  box-shadow: 10px 10px 0 var(--c-mint);
+}
+
+/* ==========================================================================
+   SECTION 05 — DERNIÈRE INVITATION
+   ========================================================================== */
+
+.cta-band {
+  background: linear-gradient(110deg, var(--c-pink) 0%, var(--c-peach) 100%);
+  color: var(--c-prune);
+  padding: clamp(3.8rem, 6.5vw, 5.5rem) 0;
+}
+
+.cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.cta-kicker {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-bottom: 0.5rem;
+}
+
+.cta-text h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.9rem, 4vw, 2.95rem);
+  line-height: 1.06;
+  margin-bottom: 0.65rem;
+}
+
+.cta-coords {
+  font-weight: 700;
+  font-size: 0.98rem;
+}
+
+.cta-coords a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   PIED DE PAGE
+   ========================================================================== */
+
+.site-footer {
+  background-color: var(--c-charcoal);
+  color: var(--c-cream);
+  border-top: 4px solid var(--c-yellow);
+  padding: 4rem 0 2rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr 1.1fr 0.9fr;
+  gap: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(255, 245, 231, 0.14);
+}
+
+.footer-brand p,
+.footer-note {
+  color: #C9CCD8;
+  margin-top: 0.65rem;
+  font-size: 0.94rem;
+}
+
+.site-footer h3 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  margin-bottom: 0.9rem;
+  color: var(--c-mint);
+}
+
+.footer-links li,
+.footer-social li {
+  margin-bottom: 0.45rem;
+}
+
+.footer-links a,
+.footer-contact a,
+.footer-social a {
+  color: #C9CCD8;
+  font-size: 0.94rem;
+  transition: color var(--transition);
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: var(--c-yellow);
+}
+
+.footer-social a:hover {
+  color: var(--c-pink);
+}
+
+.footer-contact p {
+  margin-bottom: 0.4rem;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 1.75rem;
+  font-size: 0.85rem;
+  color: #C9CCD8;
+}
+
+.footer-legal {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-legal a:hover {
+  color: var(--c-pink);
+}
+
+/* ==========================================================================
+   RESPONSIVE
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  .c-hero-grid,
+  .c-layout,
+  .human-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .site-nav {
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background-color: var(--c-charcoal);
+    border-bottom: 3px solid var(--c-pink);
+    padding: 1.5rem 4%;
+    display: none;
+  }
+
+  .site-nav.is-open {
+    display: block;
+  }
+
+  .site-nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.15rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn, .field input, .field select, .field textarea {
+    transition: none;
+  }
+}
